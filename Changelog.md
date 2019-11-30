@@ -1,4 +1,22 @@
-
+# Playtest 1.5
+## Major changes
+- Make a lot of the environment destroyable and drop loot ([`f39eae9`](https://github.com/abc013/WarriorsSnuggery/commit/f39eae9ccf62bfd0a7324575e166466d551b6e02), [`c27e6b9`](https://github.com/abc013/WarriorsSnuggery/commit/c27e6b9ff7c34da392839c35ce35285bdac37248), [`6c047d8`](https://github.com/abc013/WarriorsSnuggery/commit/6c047d8fca6ed3f764dfeeb677dfd2b0317feffa))
+- Added the `WAVES` Gamemode in which the player has to defeat a number of waves before victory ([`e75b303`](https://github.com/abc013/WarriorsSnuggery/commit/e75b303c1fd6c403556762107555449fb00addb3))
+- Added sound ([`23bdce3`](https://github.com/abc013/WarriorsSnuggery/commit/23bdce3a3c6c67ca724462abb292f75e81e59103))
+- Added raycasting physics ([`c5c4259`](https://github.com/abc013/WarriorsSnuggery/commit/c5c42597ec8b8daf0a0cf461c18fdcbc260b2d08)) and use them for beamweapons ([`0536b46`](https://github.com/abc013/WarriorsSnuggery/commit/0536b4679e942f9b87ae173a7158106656e8dc4d))
+- Added a new condition system, making it possible to activate traits on certain conditions based on the actor or the map ([`8c7b556`](https://github.com/abc013/WarriorsSnuggery/commit/8c7b556e1ef3c11aa9cc18f00f5e37c065cf2083)), and is also capable of chaining conditions in `AND` and `OR` expressions ([`bd0c3df`](https://github.com/abc013/WarriorsSnuggery/commit/bd0c3df17d2bb24e9c4beea612d8de34fc5ad5f3))
+## Minor changes
+- Buffed the actors respective to the changes ([`5a74311`](https://github.com/abc013/WarriorsSnuggery/commit/5a74311a1c85f1feda91264235b6091872cff655))
+- Fixed shroud not being updated properly when switching actors ([`6a7eb0b`](https://github.com/abc013/WarriorsSnuggery/commit/6a7eb0b01be4c89b62569eb096e512f2fd51d384))
+- Make acceleration instant in most cases ([`795a754`](https://github.com/abc013/WarriorsSnuggery/commit/795a7542640811cfc751aec445537ae424a07132))
+- Set the AI search radius to its view ([`e55cf2b`](https://github.com/abc013/WarriorsSnuggery/commit/e55cf2bc4d74185c78074ecc1b44992ebe98f41f))
+- Updated some map pieces ([`32e4d58`](https://github.com/abc013/WarriorsSnuggery/commit/32e4d586aae741514ac6a46447252c2119d16207), [`7386ba2`](https://github.com/abc013/WarriorsSnuggery/commit/7386ba2120c1446f47ecc84a78e37b36d05fa236))
+- Added moneybags ([`a0c7702`](https://github.com/abc013/WarriorsSnuggery/commit/a0c77020dcf2c59e4a347dcdfdcbd3f0531e3ed7))
+- Added a new maptype ([`e2a72b2`](https://github.com/abc013/WarriorsSnuggery/commit/e2a72b2713d2dd6ffa0450d270cfbe8d9fc66a8d))
+- Fixed walls appearing too late after discovering them ([`c1b04c4`](https://github.com/abc013/WarriorsSnuggery/commit/c1b04c48ae6d2e9379f13ee87503e95086803a90))
+- Fixed a bug in `PatrolGenerator` which is now generating actors all over the map ([`b16fe3a`](https://github.com/abc013/WarriorsSnuggery/commit/b16fe3af4f7064b4cd8538f7f3c2ba8ef8721b29))
+- Pieces are now cached, thus reducing loading time ([`ce069dc`](https://github.com/abc013/WarriorsSnuggery/commit/ce069dcf586d0f6c7ceeb20413f3eaa4d6fe2ddf))
+- Maps can now be saved anywhere in the maps folders ([`7ff3473`](https://github.com/abc013/WarriorsSnuggery/commit/7ff34737a97a5f1c0ea2fed6be0ad3efa68af35c))
 
 # Playtest 1.5pre
 ## Important Changes
