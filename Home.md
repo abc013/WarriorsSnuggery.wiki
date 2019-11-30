@@ -1,12 +1,14 @@
 # Welcome to Warrior's Snuggery!
-## Current Version: 1.5 (Playtest)
 !!!
 Please note that the wiki is a work in progress.
 !!!
-
-For installing Warrior's Snuggery, please read [the readme](https://github.com/abc013/WarriorsSnuggery/blob/master/README.md).
+## Current version: playtest 1.5
+[Download here](https://github.com/abc013/WarriorsSnuggery/releases/tag/1.5)
+## Building WS
+For building Warrior's Snuggery, please read [the readme](https://github.com/abc013/WarriorsSnuggery/blob/master/README.md).
+## Changelog
 The changelog can be viewed [here](https://github.com/abc013/WarriorsSnuggery/wiki/Changelog).
-
+## Modding Guide
 A modding guide for the wiki is planned as well.
 
 # Please note that you run this software at your own risk!
