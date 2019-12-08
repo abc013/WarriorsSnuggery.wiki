@@ -1,3 +1,13 @@
+# Future Milestone (_unreleased_)
+## Major changes
+- Reworked settings tab to show volume sliders ([`775b54c`](https://github.com/abc013/WarriorsSnuggery/commit/775b54c95b6aedae47718c908eda876848599855), [`8480810`](https://github.com/abc013/WarriorsSnuggery/commit/84808100e1f2131094e2818ff9ae731a253ec465))
+- Added several more conditions ([`9bc8675`](https://github.com/abc013/WarriorsSnuggery/commit/9bc8675979567f87adca9c553bbb433c42fe6978))
+## Minor changes
+- Added Beamweapon buildup and cooldown animation possibility ([`05b5a5f`](https://github.com/abc013/WarriorsSnuggery/commit/05b5a5f788b81b4b0c8c9fa360add88c5e13cd44))
+- Updated medium and small slimes ([`4f9f0bb`](https://github.com/abc013/WarriorsSnuggery/commit/4f9f0bb6b585cc46da6de55e52c7cbaa9a0fe2c2))
+- Fixed that SpawnOnDamage ignores the count parameter ([`b7dd4f6`](https://github.com/abc013/WarriorsSnuggery/commit/b7dd4f6e0f81d8502fae37b37e50beba172aacba))
+- Let bot children inherit the target of their parent as well ([`080ff97`](https://github.com/abc013/WarriorsSnuggery/commit/080ff97bf90c406b5ab99c2ced85c9f41f6d1aba))
+
 # Playtest 1.5
 ## Major changes
 - Make a lot of the environment destroyable and drop loot ([`f39eae9`](https://github.com/abc013/WarriorsSnuggery/commit/f39eae9ccf62bfd0a7324575e166466d551b6e02), [`c27e6b9`](https://github.com/abc013/WarriorsSnuggery/commit/c27e6b9ff7c34da392839c35ce35285bdac37248), [`6c047d8`](https://github.com/abc013/WarriorsSnuggery/commit/6c047d8fca6ed3f764dfeeb677dfd2b0317feffa))
