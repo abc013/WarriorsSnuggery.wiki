@@ -1,5 +1,6 @@
 # Future Milestone (_unreleased_)
 ## Major changes
+- Added wall health and damage, let them show their damagestate as well ([`f2d5d77`](https://github.com/abc013/WarriorsSnuggery/commit/f2d5d77ba705d67e620189c121fb926feb86fec6))
 - Reworked settings tab to show volume sliders ([`775b54c`](https://github.com/abc013/WarriorsSnuggery/commit/775b54c95b6aedae47718c908eda876848599855), [`8480810`](https://github.com/abc013/WarriorsSnuggery/commit/84808100e1f2131094e2818ff9ae731a253ec465))
 - Added several more conditions ([`9bc8675`](https://github.com/abc013/WarriorsSnuggery/commit/9bc8675979567f87adca9c553bbb433c42fe6978))
 ## Minor changes
