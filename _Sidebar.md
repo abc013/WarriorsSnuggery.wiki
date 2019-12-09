@@ -1,6 +1,6 @@
 * [[Home]] 
 * [[Changelog]] 
 * [[Modding Guide]] 
-  * [[Types and Constant]]
+  * [[Types and Constants]]
   * [[Conditions]]
   * [[Rules]]
