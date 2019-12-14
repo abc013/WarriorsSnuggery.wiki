@@ -49,6 +49,8 @@ an actor.
 
 Of course, there are different data types and constants, which are listed up [here](https://github.com/abc013/WarriorsSnuggery/wiki/Types-and-Constants). Conditions, which are used for rules as well, are displayed [here](https://github.com/abc013/WarriorsSnuggery/wiki/Conditions).
 
+## [Rules and documentation](https://github.com/abc013/WarriorsSnuggery/wiki/Rules)
+
 ## Example
 
 In the following lines, we will look into the "heal" actor of the game. On the left side of the table, the original code is given. On the right side, each line will be explained briefly.
