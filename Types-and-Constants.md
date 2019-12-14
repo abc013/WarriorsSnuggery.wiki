@@ -14,3 +14,5 @@
 | Tile scale | tile unit per cell. | `1/cell` |
 | Game scale | physical units per call. | `1024/cell` |
 | Ticks | game loops per second. | `60/sec` |
+
+![](https://i.imgur.com/Dx4ufQq.png)
