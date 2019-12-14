@@ -1,5 +1,6 @@
 # Future Milestone (_unreleased_)
 ## Major changes
+- Reworked Weapons ([`a1a571a`](https://github.com/abc013/WarriorsSnuggery/commit/a1a571aab7d83c28878e54893f9f845036c3fa15), [`0e4a6ea`](https://github.com/abc013/WarriorsSnuggery/commit/0e4a6ea4a930a3db1cd30e17c8363fb34e91b8ab), [`59250a0`](https://github.com/abc013/WarriorsSnuggery/commit/59250a0eedf0b8ea2c3caba358c39fe5612204b8))
 - Added Weapon 3D collision logic ([`886d986`](https://github.com/abc013/WarriorsSnuggery/commit/886d986812f8a7c5d5022f2eaf17eba4778b317e), [`44c0bec`](https://github.com/abc013/WarriorsSnuggery/commit/44c0bec863b57e401fd93de2ade6030b2004629b))
 - Added wall health and damage, let them show their damagestate as well ([`f2d5d77`](https://github.com/abc013/WarriorsSnuggery/commit/f2d5d77ba705d67e620189c121fb926feb86fec6))
 - Reworked settings tab to show volume sliders ([`775b54c`](https://github.com/abc013/WarriorsSnuggery/commit/775b54c95b6aedae47718c908eda876848599855), [`8480810`](https://github.com/abc013/WarriorsSnuggery/commit/84808100e1f2131094e2818ff9ae731a253ec465))
