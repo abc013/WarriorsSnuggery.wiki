@@ -1,9 +1,12 @@
 # Future Milestone (_unreleased_)
 ## Major changes
+- Added Weapon 3D collision logic ([`886d986`](https://github.com/abc013/WarriorsSnuggery/commit/886d986812f8a7c5d5022f2eaf17eba4778b317e), [`44c0bec`](https://github.com/abc013/WarriorsSnuggery/commit/44c0bec863b57e401fd93de2ade6030b2004629b))
 - Added wall health and damage, let them show their damagestate as well ([`f2d5d77`](https://github.com/abc013/WarriorsSnuggery/commit/f2d5d77ba705d67e620189c121fb926feb86fec6))
 - Reworked settings tab to show volume sliders ([`775b54c`](https://github.com/abc013/WarriorsSnuggery/commit/775b54c95b6aedae47718c908eda876848599855), [`8480810`](https://github.com/abc013/WarriorsSnuggery/commit/84808100e1f2131094e2818ff9ae731a253ec465))
 - Added several more conditions ([`9bc8675`](https://github.com/abc013/WarriorsSnuggery/commit/9bc8675979567f87adca9c553bbb433c42fe6978))
 ## Minor changes
+- Made far shadows slightly visible ([`ae1e931`](https://github.com/abc013/WarriorsSnuggery/commit/ae1e9316558a13fdd940482d633187b35eb3ef2a))
+- Removed the modding guide ([`277f54b`](https://github.com/abc013/WarriorsSnuggery/commit/277f54befdf529f897f08285d47d18d85d0c7820))
 - Added Beamweapon buildup and cooldown animation possibility ([`05b5a5f`](https://github.com/abc013/WarriorsSnuggery/commit/05b5a5f788b81b4b0c8c9fa360add88c5e13cd44))
 - Updated medium and small slimes ([`4f9f0bb`](https://github.com/abc013/WarriorsSnuggery/commit/4f9f0bb6b585cc46da6de55e52c7cbaa9a0fe2c2))
 - Fixed that SpawnOnDamage ignores the count parameter ([`b7dd4f6`](https://github.com/abc013/WarriorsSnuggery/commit/b7dd4f6e0f81d8502fae37b37e50beba172aacba))
