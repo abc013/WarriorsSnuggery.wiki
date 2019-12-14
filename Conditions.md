@@ -1,0 +1,27 @@
+Conditions are parameters that are changed dynamically ingame depending on the gametype or the actors themselves. They can be combined with ORs (`||`) or ANDs (`&&`), to achieve more complex systems. Every condition can be negated by putting an `!` in front of it.
+## List of constant conditions
+| Name      | Description |
+|---------|------|
+| `True` | Always true. |
+| `False` | Always false. |
+## List of conditions depending on the game
+| Name      | Description |
+|---------|------|
+| `Enemies` | There are enemies on the map. |
+| `MissionKillEnemies` | The mission is to kill all enemies. |
+| `MissionFindExit` | The mission is to find the exit. |
+| `MissionWaves` | The mission is to survive waves. |
+| `IsMenu` | Determines whether the current map is a menu. |
+## List of conditions depending on the actors
+| Name      | Description |
+|---------|------|
+| `IsFriendly` | Actor is in the same team as the player. |
+| `IsNeutral` | Actor is neutral. |
+| `IsEnemy` | Actor is a enemy. |
+| `IsPlayer` | Actor is the player. |
+| `IsBot` | Actor is a bot. |
+| `IsIdling` | Actor is idling. |
+| `IsMoving` | Actor is moving. |
+| `IsAttacking` | Actor is attacking. |
+| `IsAlive` | Actor is alive. (if the Actor has no health, this condition is always `true`.) |
+| `IsDamaged` | Actor is alive. (if the Actor has no health, this condition is always `false`.) |
