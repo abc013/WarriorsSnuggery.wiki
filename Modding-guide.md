@@ -29,17 +29,16 @@ The following examples show...
 ... a tile and ...
 ```
 slime_small=
-	Part@Sprite=
+	Part@AnimatedSprite=
 		Name=slime_mini
 		Dimensions=4,4
-		Random=true
-		Condition=ALL
 		UseAsPreview=true
+		Tick=20
 […]
 	Part@Mobility=
 		Speed=13
-		Acceleration=6
-		Deceleration=3
+		Acceleration=2
+		Deceleration=2
 	Part@Health=
 		MaxHealth=200
 […]
