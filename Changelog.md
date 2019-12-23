@@ -1,11 +1,13 @@
 # Future Milestone (_unreleased_)
 ## Major changes
-- Reworked Weapons ([`a1a571a`](https://github.com/abc013/WarriorsSnuggery/commit/a1a571aab7d83c28878e54893f9f845036c3fa15), [`0e4a6ea`](https://github.com/abc013/WarriorsSnuggery/commit/0e4a6ea4a930a3db1cd30e17c8363fb34e91b8ab), [`59250a0`](https://github.com/abc013/WarriorsSnuggery/commit/59250a0eedf0b8ea2c3caba358c39fe5612204b8))
+- Player can now target actors directly or deactivate automatic target matching by pressing the left shift key while firing ([`9c87c40`](https://github.com/abc013/WarriorsSnuggery/commit/9c87c403c1460ab230915d9b1b36dfb09583c1e5))
+- Reworked Weapons ([`a1a571a`](https://github.com/abc013/WarriorsSnuggery/commit/a1a571aab7d83c28878e54893f9f845036c3fa15), [`0e4a6ea`](https://github.com/abc013/WarriorsSnuggery/commit/0e4a6ea4a930a3db1cd30e17c8363fb34e91b8ab), [`59250a0`](https://github.com/abc013/WarriorsSnuggery/commit/59250a0eedf0b8ea2c3caba358c39fe5612204b8), [`bf52778`](https://github.com/abc013/WarriorsSnuggery/commit/bf5277829861abec20a19941d1aaa419af88b919), [`e458a29`](https://github.com/abc013/WarriorsSnuggery/commit/e458a29b167d8109276bc58d52f24ffe1b3561b0))
 - Added Weapon 3D collision logic ([`886d986`](https://github.com/abc013/WarriorsSnuggery/commit/886d986812f8a7c5d5022f2eaf17eba4778b317e), [`44c0bec`](https://github.com/abc013/WarriorsSnuggery/commit/44c0bec863b57e401fd93de2ade6030b2004629b))
 - Added wall health and damage, let them show their damagestate as well ([`f2d5d77`](https://github.com/abc013/WarriorsSnuggery/commit/f2d5d77ba705d67e620189c121fb926feb86fec6))
 - Reworked settings tab to show volume sliders ([`775b54c`](https://github.com/abc013/WarriorsSnuggery/commit/775b54c95b6aedae47718c908eda876848599855), [`8480810`](https://github.com/abc013/WarriorsSnuggery/commit/84808100e1f2131094e2818ff9ae731a253ec465))
 - Added several more conditions ([`9bc8675`](https://github.com/abc013/WarriorsSnuggery/commit/9bc8675979567f87adca9c553bbb433c42fe6978))
 ## Minor changes
+- Fixed visibility of objects spawning at the edge of the map ([`48b6502`](https://github.com/abc013/WarriorsSnuggery/commit/48b6502c124049e7358805a0d6061aaf12cc2f0d))
 - Made far shadows slightly visible ([`ae1e931`](https://github.com/abc013/WarriorsSnuggery/commit/ae1e9316558a13fdd940482d633187b35eb3ef2a))
 - Removed the modding guide ([`277f54b`](https://github.com/abc013/WarriorsSnuggery/commit/277f54befdf529f897f08285d47d18d85d0c7820))
 - Added Beamweapon buildup and cooldown animation possibility ([`05b5a5f`](https://github.com/abc013/WarriorsSnuggery/commit/05b5a5f788b81b4b0c8c9fa360add88c5e13cd44))
