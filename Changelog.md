@@ -7,6 +7,7 @@
 - Reworked settings tab to show volume sliders ([`775b54c`](https://github.com/abc013/WarriorsSnuggery/commit/775b54c95b6aedae47718c908eda876848599855), [`8480810`](https://github.com/abc013/WarriorsSnuggery/commit/84808100e1f2131094e2818ff9ae731a253ec465))
 - Added several more conditions ([`9bc8675`](https://github.com/abc013/WarriorsSnuggery/commit/9bc8675979567f87adca9c553bbb433c42fe6978))
 ## Minor changes
+- Damage no longer spreads over walls ([`47ded95`](https://github.com/abc013/WarriorsSnuggery/commit/47ded95f06b75c61409c37f3c2f32899c20e2cdb))
 - Added Smudgelayer which allows smudge to stay longer ([`8112e1b`](https://github.com/abc013/WarriorsSnuggery/commit/8112e1b7b76bf1a6b574b7dc12e5d9eb028262b8))
 - Player is able to see the targeted actor ([`33a51ea`](https://github.com/abc013/WarriorsSnuggery/commit/33a51ea3a89d383339ca13ae4d30664551e1c8ce))
 - Fixed visibility of objects spawning at the edge of the map ([`48b6502`](https://github.com/abc013/WarriorsSnuggery/commit/48b6502c124049e7358805a0d6061aaf12cc2f0d))
