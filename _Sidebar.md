@@ -4,3 +4,4 @@
   * [[Types and Constants]]
   * [[Conditions]]
   * [[Rules]]
+* [[Cheat commands]]
