@@ -50,6 +50,8 @@ Of course, there are different data types and constants, which are listed up [he
 
 ## [Rules and documentation](https://github.com/abc013/WarriorsSnuggery/wiki/Rules)
 
+## [Testing and Cheats](https://github.com/abc013/WarriorsSnuggery/wiki/Cheat-commands)
+
 ## Example
 
 In the following lines, we will look into the "heal" actor of the game. On the left side of the table, the original code is given. On the right side, each line will be explained briefly.
