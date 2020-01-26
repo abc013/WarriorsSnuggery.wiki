@@ -9,6 +9,7 @@
 - Reworked settings tab to show volume sliders ([`775b54c`](https://github.com/abc013/WarriorsSnuggery/commit/775b54c95b6aedae47718c908eda876848599855), [`8480810`](https://github.com/abc013/WarriorsSnuggery/commit/84808100e1f2131094e2818ff9ae731a253ec465))
 - Added several more conditions ([`9bc8675`](https://github.com/abc013/WarriorsSnuggery/commit/9bc8675979567f87adca9c553bbb433c42fe6978))
 ## Minor changes
+- Restructured the project a bit, making the settings.yaml (former WS.yaml) removable [`7b8e786`](https://github.com/abc013/WarriorsSnuggery/commit/7b8e786693ff0c717542a8fbde7e639665b60ea2)
 - Added new stuff ([`ea09b68`](https://github.com/abc013/WarriorsSnuggery/commit/ea09b68c9cf0510e41924badac8053e62c3bc142))
 - Rewrote GL render system to gain huge performance improvements ([`28e9341`](https://github.com/abc013/WarriorsSnuggery/commit/28e93419121ae7d75a2a83ca73e99ad814e7d2e4), [`d7af339`](https://github.com/abc013/WarriorsSnuggery/commit/d7af339cbd5242a0023536a2d8dc6c72fee72bce), [`05a8a17`](https://github.com/abc013/WarriorsSnuggery/commit/05a8a17e567b6ef7548c36168a80ec193900a174) and others)
 - Improved performance ([`f52f14c`](https://github.com/abc013/WarriorsSnuggery/commit/f52f14c354295574b4b8f12c41b9ff3a43e4c8ec), [`972f677`](https://github.com/abc013/WarriorsSnuggery/commit/972f67790bef300f57322f528136f6ae5ac5212a), [`3b28286`](https://github.com/abc013/WarriorsSnuggery/commit/3b282863babf3eeaec34888aeb90c2365f11848c))
