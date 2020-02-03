@@ -1,5 +1,6 @@
 # Future Milestone (_unreleased_)
 ## Major changes
+- Improved Bot behavior, making multiple behaviors possible ([`eedd7f4`](https://github.com/abc013/WarriorsSnuggery/commit/eedd7f4192b106743684135a29ff7fa5c4ebcc93))
 - Added the possibility to push actors ([`650bf10`](https://github.com/abc013/WarriorsSnuggery/commit/650bf107f8aa025cf5a63ff38bd2ab8c942e5ea0)) via Warheads ([`368c65c`](https://github.com/abc013/WarriorsSnuggery/commit/368c65c98700c0a4bfeb6c23c708ada8ba87a446))
 - Added selector for the actor bar, which can be used while pressing the `shift`-key ([`c01d426`](https://github.com/abc013/WarriorsSnuggery/commit/c01d42692c9ff32dcf64641d280a972d9984e848))
 - Game now autotargets actors, which can be deactivated by pressing the left shift key while attacking ([`9c87c40`](https://github.com/abc013/WarriorsSnuggery/commit/9c87c403c1460ab230915d9b1b36dfb09583c1e5), [`408824f`](https://github.com/abc013/WarriorsSnuggery/commit/408824f8657eefadb2c5672de69e20418e873a5b), [`fa5d2d4`](https://github.com/abc013/WarriorsSnuggery/commit/fa5d2d49e10f6af161d350ca3cf5883dee633657))
@@ -9,6 +10,7 @@
 - Reworked settings tab to show volume sliders ([`775b54c`](https://github.com/abc013/WarriorsSnuggery/commit/775b54c95b6aedae47718c908eda876848599855), [`8480810`](https://github.com/abc013/WarriorsSnuggery/commit/84808100e1f2131094e2818ff9ae731a253ec465))
 - Added several more conditions ([`9bc8675`](https://github.com/abc013/WarriorsSnuggery/commit/9bc8675979567f87adca9c553bbb433c42fe6978))
 ## Minor changes
+- Removed `Part@`-prefix before parts. However, it is possible to add names to parts by putting it into a suffix like `Part@Name`([`4c85631`](https://github.com/abc013/WarriorsSnuggery/commit/4c85631210bd0a23f3673d41c7cae720a7d0a277))
 - Restructured the project a bit, making the settings.yaml (former WS.yaml) removable ([`7b8e786`](https://github.com/abc013/WarriorsSnuggery/commit/7b8e786693ff0c717542a8fbde7e639665b60ea2), [`55a5297`](https://github.com/abc013/WarriorsSnuggery/commit/55a52975aef8a42a1e58f4d82e2424fafd74d194))
 - Added new stuff ([`ea09b68`](https://github.com/abc013/WarriorsSnuggery/commit/ea09b68c9cf0510e41924badac8053e62c3bc142))
 - Rewrote GL render system to gain huge performance improvements ([`28e9341`](https://github.com/abc013/WarriorsSnuggery/commit/28e93419121ae7d75a2a83ca73e99ad814e7d2e4), [`d7af339`](https://github.com/abc013/WarriorsSnuggery/commit/d7af339cbd5242a0023536a2d8dc6c72fee72bce), [`05a8a17`](https://github.com/abc013/WarriorsSnuggery/commit/05a8a17e567b6ef7548c36168a80ec193900a174) and others)
