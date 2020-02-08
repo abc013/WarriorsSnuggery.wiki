@@ -1,5 +1,5 @@
-# Welcome to Warrior's Snuggery!
 ![logo](https://i.imgur.com/Is8gUOz.png)
+# Welcome!
 ## Current version: playtest 1.5
 [Download here](https://github.com/abc013/WarriorsSnuggery/releases/tag/1.5)
 ## Building WS
