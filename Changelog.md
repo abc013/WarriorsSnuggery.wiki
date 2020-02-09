@@ -10,6 +10,7 @@
 - Reworked settings tab to show volume sliders ([`775b54c`](https://github.com/abc013/WarriorsSnuggery/commit/775b54c95b6aedae47718c908eda876848599855), [`8480810`](https://github.com/abc013/WarriorsSnuggery/commit/84808100e1f2131094e2818ff9ae731a253ec465))
 - Added several more conditions ([`9bc8675`](https://github.com/abc013/WarriorsSnuggery/commit/9bc8675979567f87adca9c553bbb433c42fe6978))
 ## Minor changes
+- Make the shroud disappear smoothly ([`88952e2`](https://github.com/abc013/WarriorsSnuggery/commit/88952e299bc8be52aab9eb805ce7edbc39f39c7c))
 - Overhaul editor UI, now explaining the functionality of buttons ([`70557fc`](https://github.com/abc013/WarriorsSnuggery/commit/70557fcfa0c1b2179846262a647d36ef3cf54152), [`b9dca27`](https://github.com/abc013/WarriorsSnuggery/commit/b9dca27aedd57d420abb207734dc623770f532dd))
 - Removed `Part@`-prefix before parts. However, it is possible to add names to parts by putting it into a suffix like `Part@Name`([`4c85631`](https://github.com/abc013/WarriorsSnuggery/commit/4c85631210bd0a23f3673d41c7cae720a7d0a277))
 - Restructured the project a bit, making the settings.yaml (former WS.yaml) removable ([`7b8e786`](https://github.com/abc013/WarriorsSnuggery/commit/7b8e786693ff0c717542a8fbde7e639665b60ea2), [`55a5297`](https://github.com/abc013/WarriorsSnuggery/commit/55a52975aef8a42a1e58f4d82e2424fafd74d194))
