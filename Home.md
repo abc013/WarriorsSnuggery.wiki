@@ -1,5 +1,8 @@
 ![logo](https://i.imgur.com/Is8gUOz.png)
 # Welcome!
+## About the game
+The game is just about killing enemies and getting to the next level. You have different characters you can play ingame and switch anytime (if you got money for that), also having different weapons.
+The game is moddable in large part.
 ## Current version: playtest 1.5
 [Download here](https://github.com/abc013/WarriorsSnuggery/releases/tag/1.5)
 ## Building WS
