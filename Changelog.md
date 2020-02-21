@@ -1,4 +1,4 @@
-# Future Milestone (_unreleased_)
+# Release 1.0
 ## Major changes
 - Improved Bot behavior, making multiple behaviors possible ([`eedd7f4`](https://github.com/abc013/WarriorsSnuggery/commit/eedd7f4192b106743684135a29ff7fa5c4ebcc93), [`8900540`](https://github.com/abc013/WarriorsSnuggery/commit/8900540a4088ef9b8ebb381a1bfdacb118e15fd0), [`2a7e0dc`](https://github.com/abc013/WarriorsSnuggery/commit/2a7e0dc57c842ba60a0e4738324aa30e82825cc2))
 - Added the possibility to push actors ([`650bf10`](https://github.com/abc013/WarriorsSnuggery/commit/650bf107f8aa025cf5a63ff38bd2ab8c942e5ea0)) via Warheads ([`368c65c`](https://github.com/abc013/WarriorsSnuggery/commit/368c65c98700c0a4bfeb6c23c708ada8ba87a446))
