@@ -1,6 +1,10 @@
 # Release 2.1 (Current Milestone)
 ## Major changes
+
 ## Minor changes
+- Floats now use points instead of commas for decimal separator ([`5ae54aa`](https://github.com/abc013/WarriorsSnuggery/commit/5ae54aa46175412c3f3186360c1f9398f5cafe48))
+- Implemented support for falloff curves ([`70ad977`](https://github.com/abc013/WarriorsSnuggery/commit/70ad9778730fa5427c1cb82783c6c5265683c7c9), [`b64df52`](https://github.com/abc013/WarriorsSnuggery/commit/b64df52c56c4120e97c00d4eb5d73f14a95cdc67))
+- Add possibility for instantly dissolving smudge ([`6fcbe13`](https://github.com/abc013/WarriorsSnuggery/commit/6fcbe139f8a7682d2647c35c16cfda55a22931e0))
 
 # Release 2.0
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/r1.0)
