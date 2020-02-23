@@ -1,5 +1,9 @@
+# Release 2.1 (Current Milestone)
+## Major changes
+## Minor changes
+
 # Release 2.0
-## [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/r1.0)
+### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/r1.0)
 ## Major changes
 - Improved Bot behavior, making multiple behaviors possible ([`eedd7f4`](https://github.com/abc013/WarriorsSnuggery/commit/eedd7f4192b106743684135a29ff7fa5c4ebcc93), [`8900540`](https://github.com/abc013/WarriorsSnuggery/commit/8900540a4088ef9b8ebb381a1bfdacb118e15fd0), [`2a7e0dc`](https://github.com/abc013/WarriorsSnuggery/commit/2a7e0dc57c842ba60a0e4738324aa30e82825cc2))
 - Added the possibility to push actors ([`650bf10`](https://github.com/abc013/WarriorsSnuggery/commit/650bf107f8aa025cf5a63ff38bd2ab8c942e5ea0)) via Warheads ([`368c65c`](https://github.com/abc013/WarriorsSnuggery/commit/368c65c98700c0a4bfeb6c23c708ada8ba87a446))
@@ -32,7 +36,7 @@
 - Let bot children inherit the target of their parent as well ([`080ff97`](https://github.com/abc013/WarriorsSnuggery/commit/080ff97bf90c406b5ab99c2ced85c9f41f6d1aba))
 
 # Playtest 1.5
-## [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/1.5)
+### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/1.5)
 ## Major changes
 - Make a lot of the environment destroyable and drop loot ([`f39eae9`](https://github.com/abc013/WarriorsSnuggery/commit/f39eae9ccf62bfd0a7324575e166466d551b6e02), [`c27e6b9`](https://github.com/abc013/WarriorsSnuggery/commit/c27e6b9ff7c34da392839c35ce35285bdac37248), [`6c047d8`](https://github.com/abc013/WarriorsSnuggery/commit/6c047d8fca6ed3f764dfeeb677dfd2b0317feffa))
 - Added the `WAVES` Gamemode in which the player has to defeat a number of waves before victory ([`e75b303`](https://github.com/abc013/WarriorsSnuggery/commit/e75b303c1fd6c403556762107555449fb00addb3))
