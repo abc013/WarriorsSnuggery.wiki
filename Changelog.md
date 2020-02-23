@@ -1,4 +1,4 @@
-# Release 1.0
+# Release 2.0
 ## [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/r1.0)
 ## Major changes
 - Improved Bot behavior, making multiple behaviors possible ([`eedd7f4`](https://github.com/abc013/WarriorsSnuggery/commit/eedd7f4192b106743684135a29ff7fa5c4ebcc93), [`8900540`](https://github.com/abc013/WarriorsSnuggery/commit/8900540a4088ef9b8ebb381a1bfdacb118e15fd0), [`2a7e0dc`](https://github.com/abc013/WarriorsSnuggery/commit/2a7e0dc57c842ba60a0e4738324aa30e82825cc2))
