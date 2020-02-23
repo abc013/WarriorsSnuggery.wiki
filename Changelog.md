@@ -2,6 +2,7 @@
 ## Major changes
 
 ## Minor changes
+- Performance optimization ([`dfe6636`](https://github.com/abc013/WarriorsSnuggery/commit/dfe6636a3fa444324df0f38b04355b138e06d48a))
 - Improved text input, now supporting many more characters and preventing some crashes ([`0f2cce4`](https://github.com/abc013/WarriorsSnuggery/commit/0f2cce45e08dc3cc7849d8df0ac49e60ace833bb), [`60c665f`](https://github.com/abc013/WarriorsSnuggery/commit/60c665f8067b752c9476aa8c69ec6d69f60ad40c))
 - Floats now use points instead of commas for decimal separator ([`5ae54aa`](https://github.com/abc013/WarriorsSnuggery/commit/5ae54aa46175412c3f3186360c1f9398f5cafe48))
 - Implemented support for falloff curves ([`70ad977`](https://github.com/abc013/WarriorsSnuggery/commit/70ad9778730fa5427c1cb82783c6c5265683c7c9), [`b64df52`](https://github.com/abc013/WarriorsSnuggery/commit/b64df52c56c4120e97c00d4eb5d73f14a95cdc67))
