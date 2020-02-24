@@ -3,7 +3,7 @@
 ## About the game
 The game is just about killing enemies and getting to the next level. You have different characters you can play ingame and switch anytime (if you got money for that), also having different weapons.
 The game is moddable in large part.
-## Current version: release 1.0
+## Current version: Release 2.0
 [Download here](https://github.com/abc013/WarriorsSnuggery/releases/tag/r1.0)
 ## Building WS
 For building Warrior's Snuggery, please read [the readme](https://github.com/abc013/WarriorsSnuggery/blob/master/README.md).
