@@ -2,6 +2,7 @@
 ## Major changes
 - Added a ton of new pieces and improved random maps ([`d1771c0`](https://github.com/abc013/WarriorsSnuggery/commit/d1771c050f2c72c64c10d49e8cc5e54a8e5740ca))
 ## Minor changes
+- Improved functionality of CollectablePart ([`60c2954`](https://github.com/abc013/WarriorsSnuggery/commit/60c2954c6935389835b4ed0c7f59d1963f0f45db))
 - Fixed some crashes ([`4809e17`](https://github.com/abc013/WarriorsSnuggery/commit/4809e17da288561426c15080aee338fdefa2bd39), [`b699b4d`](https://github.com/abc013/WarriorsSnuggery/commit/b699b4ddfa85184d197d3def6c092e19b954d2a3))
 - Performance and memory optimizations ([`dfe6636`](https://github.com/abc013/WarriorsSnuggery/commit/dfe6636a3fa444324df0f38b04355b138e06d48a), [`2ac8c2b`](https://github.com/abc013/WarriorsSnuggery/commit/2ac8c2bd8eddb56ab8aaeea9266dc3c26477685c), [`64a0089`](https://github.com/abc013/WarriorsSnuggery/commit/64a0089eb6318830bdc5b21adb3d2acd6621e0bf), [`12c4de9`](https://github.com/abc013/WarriorsSnuggery/commit/12c4de9ed1ce33766f0d17f2053ecab664b9e1d5), [`bc1799a`](https://github.com/abc013/WarriorsSnuggery/commit/bc1799a0bcb9ca943d9c6fc28f1bb9afe4831507), [`80bf01a`](https://github.com/abc013/WarriorsSnuggery/commit/80bf01a58d31c3a74dce8f5538d4359114338549))
 - Improved text input, now supporting many more characters and preventing some crashes ([`0f2cce4`](https://github.com/abc013/WarriorsSnuggery/commit/0f2cce45e08dc3cc7849d8df0ac49e60ace833bb), [`60c665f`](https://github.com/abc013/WarriorsSnuggery/commit/60c665f8067b752c9476aa8c69ec6d69f60ad40c))
