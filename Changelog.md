@@ -2,6 +2,7 @@
 ## Major changes
 - Added a ton of new pieces and improved random maps ([`d1771c0`](https://github.com/abc013/WarriorsSnuggery/commit/d1771c050f2c72c64c10d49e8cc5e54a8e5740ca))
 ## Minor changes
+- Added terrain overlays ([`68e8b76`](https://github.com/abc013/WarriorsSnuggery/commit/68e8b7622cef0d6c324f5f6aec6ba2c8969d7260))
 - Implemented a new screenshot function (`ctrl`+`p`), screenshots will be saved in the `logs` folder ([`c4bead4`](https://github.com/abc013/WarriorsSnuggery/commit/c4bead41afc7001ff8dd7b2e40653d63a0d0a225))
 - Improved some map generators, now taking map size into account ([`f0b4a73`](https://github.com/abc013/WarriorsSnuggery/commit/f0b4a731be5c0f1dc6ef532697ce955ffd2e79b2))
 - Improved functionality of CollectablePart ([`60c2954`](https://github.com/abc013/WarriorsSnuggery/commit/60c2954c6935389835b4ed0c7f59d1963f0f45db))
