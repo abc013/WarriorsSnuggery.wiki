@@ -1,7 +1,7 @@
 # Release 2.1 (Current Milestone)
 ## Major changes
 - Added a ton of new pieces and improved random maps ([`d1771c0`](https://github.com/abc013/WarriorsSnuggery/commit/d1771c050f2c72c64c10d49e8cc5e54a8e5740ca))
-- Added a new actor and improved hitpoint-damage balance and other gameplay-related stuff ([`8c03676`](https://github.com/abc013/WarriorsSnuggery/commit/8c0367608fc792d0eb9341e67a1b37b23692c089), [`aaaf24c`](https://github.com/abc013/WarriorsSnuggery/commit/aaaf24c41140ccec60aa370d88545c1d22ccd489))
+- Added new actors and improved hitpoint-damage balance and other gameplay-related stuff ([`8c03676`](https://github.com/abc013/WarriorsSnuggery/commit/8c0367608fc792d0eb9341e67a1b37b23692c089), [`aaaf24c`](https://github.com/abc013/WarriorsSnuggery/commit/aaaf24c41140ccec60aa370d88545c1d22ccd489), [`9d3c0ab`](https://github.com/abc013/WarriorsSnuggery/commit/9d3c0ab6f7382c09e3818e83e3fa5916d72eb745))
 ## Minor changes
 - Added terrain overlays ([`68e8b76`](https://github.com/abc013/WarriorsSnuggery/commit/68e8b7622cef0d6c324f5f6aec6ba2c8969d7260))
 - Implemented a new screenshot function (`ctrl`+`p`), screenshots will be saved in the `logs` folder ([`c4bead4`](https://github.com/abc013/WarriorsSnuggery/commit/c4bead41afc7001ff8dd7b2e40653d63a0d0a225))
