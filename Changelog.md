@@ -1,7 +1,8 @@
 # Release 2.1 (Current Milestone)
 ## Major changes
+- Updated headquarters ([`a4c5ecf`](https://github.com/abc013/WarriorsSnuggery/commit/a4c5ecfa242b7eb81b33b0fcb926fbcbb26fa2a8))
 - Added a ton of new pieces and improved random maps ([`d1771c0`](https://github.com/abc013/WarriorsSnuggery/commit/d1771c050f2c72c64c10d49e8cc5e54a8e5740ca))
-- Added new actors or redesigned old ones and improved hitpoint-damage balance and other gameplay-related stuff ([`8c03676`](https://github.com/abc013/WarriorsSnuggery/commit/8c0367608fc792d0eb9341e67a1b37b23692c089), [`aaaf24c`](https://github.com/abc013/WarriorsSnuggery/commit/aaaf24c41140ccec60aa370d88545c1d22ccd489), [`9d3c0ab`](https://github.com/abc013/WarriorsSnuggery/commit/9d3c0ab6f7382c09e3818e83e3fa5916d72eb745), [`5c52670`](https://github.com/abc013/WarriorsSnuggery/commit/5c5267065199032ad551ebe8195a534d027de80e))
+- Added new actors or redesigned old ones and improved hitpoint-damage balance and other gameplay-related stuff ([`8c03676`](https://github.com/abc013/WarriorsSnuggery/commit/8c0367608fc792d0eb9341e67a1b37b23692c089), [`aaaf24c`](https://github.com/abc013/WarriorsSnuggery/commit/aaaf24c41140ccec60aa370d88545c1d22ccd489), [`9d3c0ab`](https://github.com/abc013/WarriorsSnuggery/commit/9d3c0ab6f7382c09e3818e83e3fa5916d72eb745), [`5c52670`](https://github.com/abc013/WarriorsSnuggery/commit/5c5267065199032ad551ebe8195a534d027de80e), [`a4c5ecf`](https://github.com/abc013/WarriorsSnuggery/commit/a4c5ecfa242b7eb81b33b0fcb926fbcbb26fa2a8))
 ## Minor changes
 - Improved UI to show logo on startup and display maximum waves as well as screenshot info ([`f106ca6`](https://github.com/abc013/WarriorsSnuggery/commit/f106ca68d3eb2f99efd9da340a198c7c67c7aa5e))
 - Added terrain overlays ([`68e8b76`](https://github.com/abc013/WarriorsSnuggery/commit/68e8b7622cef0d6c324f5f6aec6ba2c8969d7260))
