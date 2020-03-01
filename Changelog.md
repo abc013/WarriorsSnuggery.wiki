@@ -1,4 +1,5 @@
-# Release 2.1 (Current Milestone)
+# Release 2.1
+### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
 ## Major changes
 - Updated headquarters ([`a4c5ecf`](https://github.com/abc013/WarriorsSnuggery/commit/a4c5ecfa242b7eb81b33b0fcb926fbcbb26fa2a8))
 - Added a ton of new pieces and improved random maps ([`d1771c0`](https://github.com/abc013/WarriorsSnuggery/commit/d1771c050f2c72c64c10d49e8cc5e54a8e5740ca))
