@@ -1,3 +1,10 @@
+# Release 2.2 (Current Milestone)
+## Major changes
+- Reworked the user interface for better experience ([`df7d3f9`](https://github.com/abc013/WarriorsSnuggery/commit/df7d3f9b8c5a2d4e73fe195144e83d52bb7a91bc), [`4f03af3`](https://github.com/abc013/WarriorsSnuggery/commit/4f03af30b8437bfe76df90304df5bf8a1b571b63), [`bc2721e`](https://github.com/abc013/WarriorsSnuggery/commit/bc2721e629673c6c64357b2c0ed280df93a90347))
+## Minor changes
+- Fix crashing key bindings screen ([`bc2721e`](https://github.com/abc013/WarriorsSnuggery/commit/bc2721e629673c6c64357b2c0ed280df93a90347))
+- Remove bleeding edge textures ([`eea9fbc`](https://github.com/abc013/WarriorsSnuggery/commit/eea9fbcfcfa6f1547066aa025d8739912c1917e4))
+
 # Release 2.1
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
 ## Major changes
