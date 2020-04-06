@@ -7,6 +7,13 @@
 | CPos | vector in game scale. | `1024,512,64` |
 | MPos | vector in tile scale. | `3,4` |
 | Color | color with r, g, b and a channel. | `128,128,128,255` |
+## Teams
+| ID | Team |
+|----|---------|
+| 0 | Neutral |
+| 1 | Enemy |
+| 2 | Friendly |
+| 3-7 | Enemy |
 ## Constants
 | Name | Description | Value |
 |------|-------------|-------|
