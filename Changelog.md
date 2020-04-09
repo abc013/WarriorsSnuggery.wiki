@@ -10,6 +10,7 @@
 - Removed small slimes and poison eggs from the enemy list, now letting the player win without killing those ([`f6db94a`](https://github.com/abc013/WarriorsSnuggery/commit/f6db94a9b324ee8ab43a48a83a8b1fd73cb0a38e))
 - Unified `SpawnOnDeath`, `SpawnOnDamage`, `SpawnOnIdle` and `SpawnOnMove` to a single trait called `Spawn` ([`f29dc5c`](https://github.com/abc013/WarriorsSnuggery/commit/f29dc5ca71e48684de68355338d3694ba98d25a8))
 - Fixed a bug when firing a beam and an object that is in the opposite direction blocks it ([`2eb9daf`](https://github.com/abc013/WarriorsSnuggery/commit/2eb9daf147c96a5c8babd1aadfa309c8fce338cb))
+- Adjusted some weapon and actor values ([`b34de1c`](https://github.com/abc013/WarriorsSnuggery/commit/b34de1c441f66cf161107a76d8c0ccdcfaa00164))
 
 # Release 2.1
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
