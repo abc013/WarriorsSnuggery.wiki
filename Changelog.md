@@ -11,6 +11,7 @@
 - Unified `SpawnOnDeath`, `SpawnOnDamage`, `SpawnOnIdle` and `SpawnOnMove` to a single trait called `Spawn` ([`f29dc5c`](https://github.com/abc013/WarriorsSnuggery/commit/f29dc5ca71e48684de68355338d3694ba98d25a8))
 - Fixed a bug when firing a beam and an object that is in the opposite direction blocks it ([`2eb9daf`](https://github.com/abc013/WarriorsSnuggery/commit/2eb9daf147c96a5c8babd1aadfa309c8fce338cb))
 - Adjusted some weapon and actor values ([`b34de1c`](https://github.com/abc013/WarriorsSnuggery/commit/b34de1c441f66cf161107a76d8c0ccdcfaa00164))
+- Added terrain damage ([`f3c5bd1`](https://github.com/abc013/WarriorsSnuggery/commit/f3c5bd1fd1f0bc94fd5f123642754c055a16e32b))
 
 # Release 2.1
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
