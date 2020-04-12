@@ -2,6 +2,7 @@
 ## Major changes
 - Added sounds to the game and various ways to use them ([`20cec50`](https://github.com/abc013/WarriorsSnuggery/commit/20cec50861fe62503abdca72dc2035b4b498c5e5), [`282857b`](https://github.com/abc013/WarriorsSnuggery/commit/282857bee3a9502dca22ccaa8029bea44912446c), [`a77f920`](https://github.com/abc013/WarriorsSnuggery/commit/a77f92058291c5c720249cdbd12ba8b19ab6765d), [`64b463e`](https://github.com/abc013/WarriorsSnuggery/commit/64b463ec239fb16ab249cfb79dc1f5f7d3ebec36), [`d6039cc`](https://github.com/abc013/WarriorsSnuggery/commit/d6039cc9223714067fb04274c01e8b51ac6240e4), [`d965fe7`](https://github.com/abc013/WarriorsSnuggery/commit/d965fe7941c9596eca583a77800cc98e91b28df7), [`1b69a88`](https://github.com/abc013/WarriorsSnuggery/commit/1b69a888561d9bdf53a0c635c1029b13e251fad8), [`58ecb10`](https://github.com/abc013/WarriorsSnuggery/commit/58ecb10f469fe0643c914d0e131bffdec7331dc2))
 - Reworked the user interface for better experience ([`df7d3f9`](https://github.com/abc013/WarriorsSnuggery/commit/df7d3f9b8c5a2d4e73fe195144e83d52bb7a91bc), [`4f03af3`](https://github.com/abc013/WarriorsSnuggery/commit/4f03af30b8437bfe76df90304df5bf8a1b571b63), [`bc2721e`](https://github.com/abc013/WarriorsSnuggery/commit/bc2721e629673c6c64357b2c0ed280df93a90347), [`9c09d69`](https://github.com/abc013/WarriorsSnuggery/commit/9c09d696c63c3bfd2b71b822519a5ac896a2cecf), [`b555501`](https://github.com/abc013/WarriorsSnuggery/commit/b555501399cc51faa05f9e13a4fa1b54c39fcdbf))
+- Changed the "Find Exit" mode: A key must now be found to open the exit ([`7faa6b4`](https://github.com/abc013/WarriorsSnuggery/commit/7faa6b443f923e7035f33526982d15c617a3722b))
 ## Minor changes
 - Fix crashing key bindings screen ([`bc2721e`](https://github.com/abc013/WarriorsSnuggery/commit/bc2721e629673c6c64357b2c0ed280df93a90347))
 - Remove bleeding edge textures ([`eea9fbc`](https://github.com/abc013/WarriorsSnuggery/commit/eea9fbcfcfa6f1547066aa025d8739912c1917e4), [`c627152`](https://github.com/abc013/WarriorsSnuggery/commit/c62715242e55be8c589385d3314ff9817cedcddb))
@@ -12,6 +13,7 @@
 - Fixed a bug when firing a beam and an object that is in the opposite direction blocks it ([`2eb9daf`](https://github.com/abc013/WarriorsSnuggery/commit/2eb9daf147c96a5c8babd1aadfa309c8fce338cb))
 - Adjusted some weapon and actor values ([`b34de1c`](https://github.com/abc013/WarriorsSnuggery/commit/b34de1c441f66cf161107a76d8c0ccdcfaa00164))
 - Added terrain damage ([`f3c5bd1`](https://github.com/abc013/WarriorsSnuggery/commit/f3c5bd1fd1f0bc94fd5f123642754c055a16e32b))
+- Fixed a crash when map dimensions are only 1x1 ([`6a194f9`](https://github.com/abc013/WarriorsSnuggery/commit/6a194f91cee88c1223bda818666932119a83d233))
 
 # Release 2.1
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
