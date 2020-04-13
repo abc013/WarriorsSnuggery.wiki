@@ -14,6 +14,8 @@
 - Adjusted some weapon and actor values ([`b34de1c`](https://github.com/abc013/WarriorsSnuggery/commit/b34de1c441f66cf161107a76d8c0ccdcfaa00164))
 - Added terrain damage ([`f3c5bd1`](https://github.com/abc013/WarriorsSnuggery/commit/f3c5bd1fd1f0bc94fd5f123642754c055a16e32b))
 - Fixed a crash when map dimensions are only 1x1 ([`6a194f9`](https://github.com/abc013/WarriorsSnuggery/commit/6a194f91cee88c1223bda818666932119a83d233))
+- Fixed a bug when unlocking spells that should not be unlockable ([`5cbb544`](https://github.com/abc013/WarriorsSnuggery/commit/5cbb544380f98c057c17cf52c79f420f2a24de78))
+- Improved spelltree appearance ([`055b7ef`](https://github.com/abc013/WarriorsSnuggery/commit/055b7ef6c6e0a6a1db440944ed55cd6b8d0ea76c), [`b3b4310`](https://github.com/abc013/WarriorsSnuggery/commit/b3b431049b7402901e4c6fce8fcaff2034e87015))
 
 # Release 2.1
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
