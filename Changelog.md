@@ -16,6 +16,8 @@
 - Fixed a crash when map dimensions are only 1x1 ([`6a194f9`](https://github.com/abc013/WarriorsSnuggery/commit/6a194f91cee88c1223bda818666932119a83d233))
 - Fixed a bug when unlocking spells that should not be unlockable ([`5cbb544`](https://github.com/abc013/WarriorsSnuggery/commit/5cbb544380f98c057c17cf52c79f420f2a24de78))
 - Improved spelltree appearance ([`055b7ef`](https://github.com/abc013/WarriorsSnuggery/commit/055b7ef6c6e0a6a1db440944ed55cd6b8d0ea76c), [`b3b4310`](https://github.com/abc013/WarriorsSnuggery/commit/b3b431049b7402901e4c6fce8fcaff2034e87015))
+- Let camera positioning also use height ([`904770c`](https://github.com/abc013/WarriorsSnuggery/commit/904770c6bd281546e5ffbc1aa3648f87c0369cd8))
+- Added command line arguments: `-no-fullscreen` and `-new-settings` ([`2749e77`](https://github.com/abc013/WarriorsSnuggery/commit/2749e77cb274d0e51143529254dd15a5d0948647))
 
 # Release 2.1
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
