@@ -8,7 +8,7 @@
 - Remove bleeding edge textures ([`eea9fbc`](https://github.com/abc013/WarriorsSnuggery/commit/eea9fbcfcfa6f1547066aa025d8739912c1917e4), [`c627152`](https://github.com/abc013/WarriorsSnuggery/commit/c62715242e55be8c589385d3314ff9817cedcddb))
 - Added `SoundType` to the documentation ([`8b0ae93`](https://github.com/abc013/WarriorsSnuggery/commit/8b0ae939014e22dd9d9a45c4b9d76b0804719003))
 - Disabled the ability to collect HP or mana although being health / total mana already completely filled up ([`be51381`](https://github.com/abc013/WarriorsSnuggery/commit/be513816f9a807e5dcfb3e9479fe59f1a8840b25))
-- Removed small slimes and poison eggs from the enemy list, now letting the player win without killing those ([`f6db94a`](https://github.com/abc013/WarriorsSnuggery/commit/f6db94a9b324ee8ab43a48a83a8b1fd73cb0a38e))
+- Removed small slimes and poison eggs from the enemy list, now letting the player win without killing those ([`f6db94a`](https://github.com/abc013/WarriorsSnuggery/commit/f6db94a9b324ee8ab43a48a83a8b1fd73cb0a38e), [`c27c4b3`](https://github.com/abc013/WarriorsSnuggery/commit/c27c4b36f405712ba3f4e30a75e523f7c1468777))
 - Unified `SpawnOnDeath`, `SpawnOnDamage`, `SpawnOnIdle` and `SpawnOnMove` to a single trait called `Spawn` ([`f29dc5c`](https://github.com/abc013/WarriorsSnuggery/commit/f29dc5ca71e48684de68355338d3694ba98d25a8))
 - Fixed a bug when firing a beam and an object that is in the opposite direction blocks it ([`2eb9daf`](https://github.com/abc013/WarriorsSnuggery/commit/2eb9daf147c96a5c8babd1aadfa309c8fce338cb))
 - Adjusted some weapon and actor values ([`b34de1c`](https://github.com/abc013/WarriorsSnuggery/commit/b34de1c441f66cf161107a76d8c0ccdcfaa00164))
