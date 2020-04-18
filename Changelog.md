@@ -19,7 +19,9 @@
 - Let camera positioning also use height ([`904770c`](https://github.com/abc013/WarriorsSnuggery/commit/904770c6bd281546e5ffbc1aa3648f87c0369cd8))
 - Added command line arguments: `-no-fullscreen` and `-new-settings` ([`2749e77`](https://github.com/abc013/WarriorsSnuggery/commit/2749e77cb274d0e51143529254dd15a5d0948647))
 - Make patrols and waves more dependent on difficulty ([`c36deb9`](https://github.com/abc013/WarriorsSnuggery/commit/c36deb9b7d4817d5089b6c6dbf9976663430e9d6))
-- Fix circle rendering ([`41b997a`](https://github.com/abc013/WarriorsSnuggery/commit/41b997a57a54474b65e32a11bc65f8ae14f0e921))
+- Fixed circle rendering ([`41b997a`](https://github.com/abc013/WarriorsSnuggery/commit/41b997a57a54474b65e32a11bc65f8ae14f0e921))
+- Added splash damage for instantHit projectiles and nerfed shadowrunner ([`8aca6f2`](https://github.com/abc013/WarriorsSnuggery/commit/8aca6f2e27650e03ea0b215f7f2448cc3f52ba6d))
+- Fixed bots not attacking the player automatically in `WAVES`-mode ([`c27c4b3`](https://github.com/abc013/WarriorsSnuggery/commit/c27c4b36f405712ba3f4e30a75e523f7c1468777))
 
 # Release 2.1
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
