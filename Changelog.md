@@ -25,6 +25,7 @@
 - Fixed bots not attacking the player automatically in `WAVES`-mode ([`c27c4b3`](https://github.com/abc013/WarriorsSnuggery/commit/c27c4b36f405712ba3f4e30a75e523f7c1468777))
 - Fixed playing speed of animations being different on different screens ([`0cd60b0`](https://github.com/abc013/WarriorsSnuggery/commit/0cd60b0ee2dba5e8df9128f9bdd0218a6e1bf8c8))
 - Added more options to Spells ([`5f88dfe`](https://github.com/abc013/WarriorsSnuggery/commit/5f88dfef71f734e16011af8b4d05e6167c8491d3))
+- Fixed that no spread damage existed when firing against walls ([`322621b`](https://github.com/abc013/WarriorsSnuggery/commit/322621b0781331d0c938a2888b22fd5e64e986ba))
 
 # Release 2.1
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
