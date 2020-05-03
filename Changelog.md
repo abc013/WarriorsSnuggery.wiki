@@ -4,6 +4,7 @@
 - Reworked the user interface for better experience ([`df7d3f9`](https://github.com/abc013/WarriorsSnuggery/commit/df7d3f9b8c5a2d4e73fe195144e83d52bb7a91bc), [`4f03af3`](https://github.com/abc013/WarriorsSnuggery/commit/4f03af30b8437bfe76df90304df5bf8a1b571b63), [`bc2721e`](https://github.com/abc013/WarriorsSnuggery/commit/bc2721e629673c6c64357b2c0ed280df93a90347), [`9c09d69`](https://github.com/abc013/WarriorsSnuggery/commit/9c09d696c63c3bfd2b71b822519a5ac896a2cecf), [`b555501`](https://github.com/abc013/WarriorsSnuggery/commit/b555501399cc51faa05f9e13a4fa1b54c39fcdbf))
 - Changed the "Find Exit" mode: A key must now be found to open the exit ([`7faa6b4`](https://github.com/abc013/WarriorsSnuggery/commit/7faa6b443f923e7035f33526982d15c617a3722b))
 - Added Support for various `ParticleSpawner` types ([`b4834d1`](https://github.com/abc013/WarriorsSnuggery/commit/b4834d1470063625fafe691ffc7a22aafd3d127a))
+- Migrated project to .NET Core and raised the minimum bar of GL, now at GL 3.3 ([`4b4fb5a`](https://github.com/abc013/WarriorsSnuggery/commit/4b4fb5af8262dcadd48d7d72e9ceca1bb6cb5a1b), [`a075267`](https://github.com/abc013/WarriorsSnuggery/commit/a075267f129fdf876e95051c543e1d341de1dbac), [`5adf763`](https://github.com/abc013/WarriorsSnuggery/commit/5adf7631d5a235d60375627988fc8c73f826d39a) and many more)
 ## Minor changes
 - Fixed crashing key bindings screen ([`bc2721e`](https://github.com/abc013/WarriorsSnuggery/commit/bc2721e629673c6c64357b2c0ed280df93a90347))
 - Removed bleeding edge textures ([`eea9fbc`](https://github.com/abc013/WarriorsSnuggery/commit/eea9fbcfcfa6f1547066aa025d8739912c1917e4), [`c627152`](https://github.com/abc013/WarriorsSnuggery/commit/c62715242e55be8c589385d3314ff9817cedcddb))
@@ -26,6 +27,7 @@
 - Fixed playing speed of animations being different on different screens ([`0cd60b0`](https://github.com/abc013/WarriorsSnuggery/commit/0cd60b0ee2dba5e8df9128f9bdd0218a6e1bf8c8))
 - Added more options to Spells ([`5f88dfe`](https://github.com/abc013/WarriorsSnuggery/commit/5f88dfef71f734e16011af8b4d05e6167c8491d3))
 - Fixed that no spread damage existed when firing against walls ([`322621b`](https://github.com/abc013/WarriorsSnuggery/commit/322621b0781331d0c938a2888b22fd5e64e986ba))
+- Added hardcore mode, basically deleting your save when dead ([`47a476f`](https://github.com/abc013/WarriorsSnuggery/commit/47a476f45e4662e510e80b3589a7cf98d21151f1))
 
 # Release 2.1
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
