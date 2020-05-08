@@ -5,6 +5,7 @@
 - Changed the "Find Exit" mode: A key must now be found to open the exit ([`7faa6b4`](https://github.com/abc013/WarriorsSnuggery/commit/7faa6b443f923e7035f33526982d15c617a3722b))
 - Added Support for various `ParticleSpawner` types ([`b4834d1`](https://github.com/abc013/WarriorsSnuggery/commit/b4834d1470063625fafe691ffc7a22aafd3d127a))
 - Migrated project to .NET Core and raised the minimum bar of GL, now at GL 3.3 ([`4b4fb5a`](https://github.com/abc013/WarriorsSnuggery/commit/4b4fb5af8262dcadd48d7d72e9ceca1bb6cb5a1b), [`a075267`](https://github.com/abc013/WarriorsSnuggery/commit/a075267f129fdf876e95051c543e1d341de1dbac), [`5adf763`](https://github.com/abc013/WarriorsSnuggery/commit/5adf7631d5a235d60375627988fc8c73f826d39a) and many more)
+- Added `NearbyWalls` parameter to walls, adding the possibility to define wall ends ([`d4ca9b8`](https://github.com/abc013/WarriorsSnuggery/commit/d4ca9b85bfa7bd91ce1adbafac6a24a75b268587), [`7374fbe`](https://github.com/abc013/WarriorsSnuggery/commit/7374fbe4b0ddae780702e817722b797fa8ecb51f))
 ## Minor changes
 - Fixed crashing key bindings screen ([`bc2721e`](https://github.com/abc013/WarriorsSnuggery/commit/bc2721e629673c6c64357b2c0ed280df93a90347))
 - Removed bleeding edge textures ([`eea9fbc`](https://github.com/abc013/WarriorsSnuggery/commit/eea9fbcfcfa6f1547066aa025d8739912c1917e4), [`c627152`](https://github.com/abc013/WarriorsSnuggery/commit/c62715242e55be8c589385d3314ff9817cedcddb))
@@ -28,6 +29,8 @@
 - Added more options to Spells ([`5f88dfe`](https://github.com/abc013/WarriorsSnuggery/commit/5f88dfef71f734e16011af8b4d05e6167c8491d3))
 - Fixed that no spread damage existed when firing against walls ([`322621b`](https://github.com/abc013/WarriorsSnuggery/commit/322621b0781331d0c938a2888b22fd5e64e986ba))
 - Added hardcore mode, basically deleting your save when dead ([`47a476f`](https://github.com/abc013/WarriorsSnuggery/commit/47a476f45e4662e510e80b3589a7cf98d21151f1))
+- Added Beamweapon movement speed ([`786604b`](https://github.com/abc013/WarriorsSnuggery/commit/786604bef26268d63b6d196c6bf587da7c4a35c9))
+- Fixed walls taking no damage ([`a15b073`](https://github.com/abc013/WarriorsSnuggery/commit/a15b0736135441a729b442618ea4341e839e20e1))
 
 # Release 2.1
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
