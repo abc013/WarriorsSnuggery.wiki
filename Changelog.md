@@ -5,7 +5,7 @@
 - Changed the "Find Exit" mode: A key must now be found to open the exit ([`7faa6b4`](https://github.com/abc013/WarriorsSnuggery/commit/7faa6b443f923e7035f33526982d15c617a3722b))
 - Added Support for various `ParticleSpawner` types ([`b4834d1`](https://github.com/abc013/WarriorsSnuggery/commit/b4834d1470063625fafe691ffc7a22aafd3d127a))
 - Migrated project to .NET Core and raised the minimum bar of GL, now at GL 3.3 ([`4b4fb5a`](https://github.com/abc013/WarriorsSnuggery/commit/4b4fb5af8262dcadd48d7d72e9ceca1bb6cb5a1b), [`a075267`](https://github.com/abc013/WarriorsSnuggery/commit/a075267f129fdf876e95051c543e1d341de1dbac), [`5adf763`](https://github.com/abc013/WarriorsSnuggery/commit/5adf7631d5a235d60375627988fc8c73f826d39a) and many more)
-- Added `NearbyWalls` parameter to walls, adding the possibility to define wall ends ([`d4ca9b8`](https://github.com/abc013/WarriorsSnuggery/commit/d4ca9b85bfa7bd91ce1adbafac6a24a75b268587), [`7374fbe`](https://github.com/abc013/WarriorsSnuggery/commit/7374fbe4b0ddae780702e817722b797fa8ecb51f))
+- Added `NearbyWalls` parameter to walls, adding the possibility to define wall ends ([`d4ca9b8`](https://github.com/abc013/WarriorsSnuggery/commit/d4ca9b85bfa7bd91ce1adbafac6a24a75b268587), [`7374fbe`](https://github.com/abc013/WarriorsSnuggery/commit/7374fbe4b0ddae780702e817722b797fa8ecb51f), [`0164a32`](https://github.com/abc013/WarriorsSnuggery/commit/0164a32b48b5f1ab77faad86af6d52e3876b0d2e), [`69c7667`](https://github.com/abc013/WarriorsSnuggery/commit/69c7667f62b4c4131d901f9a00fe23f09d8d90f2), [`61aa84e`](https://github.com/abc013/WarriorsSnuggery/commit/61aa84e06a5ab911ddf3e25ddd0eddf14e53b984))
 ## Minor changes
 - Fixed crashing key bindings screen ([`bc2721e`](https://github.com/abc013/WarriorsSnuggery/commit/bc2721e629673c6c64357b2c0ed280df93a90347))
 - Removed bleeding edge textures ([`eea9fbc`](https://github.com/abc013/WarriorsSnuggery/commit/eea9fbcfcfa6f1547066aa025d8739912c1917e4), [`c627152`](https://github.com/abc013/WarriorsSnuggery/commit/c62715242e55be8c589385d3314ff9817cedcddb))
@@ -31,6 +31,7 @@
 - Added hardcore mode, basically deleting your save when dead ([`47a476f`](https://github.com/abc013/WarriorsSnuggery/commit/47a476f45e4662e510e80b3589a7cf98d21151f1))
 - Added Beamweapon movement speed ([`786604b`](https://github.com/abc013/WarriorsSnuggery/commit/786604bef26268d63b6d196c6bf587da7c4a35c9))
 - Fixed walls taking no damage ([`a15b073`](https://github.com/abc013/WarriorsSnuggery/commit/a15b0736135441a729b442618ea4341e839e20e1))
+- Added the conditions `SlightDamage` and `HeavyDamage` for further health control ([`3ccdd18`](https://github.com/abc013/WarriorsSnuggery/commit/3ccdd18cad61268e1a11e6a58d41f23b15d94460))
 
 # Release 2.1
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.1)
