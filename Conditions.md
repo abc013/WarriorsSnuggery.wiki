@@ -24,4 +24,6 @@ Conditions are parameters that are changed dynamically ingame depending on the g
 | `IsMoving` | Actor is moving. |
 | `IsAttacking` | Actor is attacking. |
 | `IsAlive` | Actor is alive. (if the Actor has no health, this condition is always `true`.) |
-| `IsDamaged` | Actor is alive. (if the Actor has no health, this condition is always `false`.) |
+| `IsDamaged` | Actor is damaged. (if the Actor has no health, this condition is always `false`.) |
+| `SlightDamage` | Actor is slightly damaged: HP are below 75% and over 25%. (if the Actor has no health, this condition is always `false`.) |
+| `HeavyDamage` | Actor is heavily damaged: HP are below 25%. (if the Actor has no health, this condition is always `false`.) |
