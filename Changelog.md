@@ -1,8 +1,10 @@
 # Release 2.3 (Current Milestone)
 ## Major changes
+- Added a wave countdown, now giving some time before the waves arrive ([`63bdd87`](https://github.com/abc013/WarriorsSnuggery/commit/63bdd8767fb6abc5d0a798331547b2bfbe99a436))
 - Added the actor shop, now making it necessary to buy actors before using them ([`ce3b371`](https://github.com/abc013/WarriorsSnuggery/commit/ce3b371154cdf4939652de74c941ecdd032f62de), [`bbf8bab`](https://github.com/abc013/WarriorsSnuggery/commit/bbf8baba8e9dd2d6a57cceb2340e3f761371960f))
 - Added trophies ([`d1d1867`](https://github.com/abc013/WarriorsSnuggery/commit/d1d186768a09db40e9af057705032d098b18c6fe), [`90554b1`](https://github.com/abc013/WarriorsSnuggery/commit/90554b194775f6c6fccb987402a860800b45a0cd))
 ## Minor changes
+- Added an arrow pointing to the enemy after idling/searching a bit for it ([`92b8ed2`](https://github.com/abc013/WarriorsSnuggery/commit/92b8ed29b1810e984092387448adebde2adff12d), [`eb8954e`](https://github.com/abc013/WarriorsSnuggery/commit/eb8954e7bb470860643aae0aa3919e83c8192198))
 - Edited the spell shop a bit ([`07cfad1`](https://github.com/abc013/WarriorsSnuggery/commit/07cfad1dc4c45d08151f01cfd4b38f0cad873b9e))
 - Fixed editor not recognizing the cursor on the UI, thus making it annoying to scroll and place things ([`fd32b40`](https://github.com/abc013/WarriorsSnuggery/commit/fd32b407141d5d2b1bd96eed50696c8c3036c347))
 
