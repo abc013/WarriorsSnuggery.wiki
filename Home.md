@@ -1,17 +1,16 @@
 ![logo](https://i.imgur.com/Is8gUOz.png)
 # Welcome!
 ## About the game
-The game is just about killing enemies and getting to the next level. You have different characters you can play ingame and switch anytime (if you got money for that), also having different weapons.
-The game is moddable in large part.
+_!!! The game and especially its storyline is under development. Some of the aspects mentioned here have not been implemented yet !!!_
+Warrior's Snuggery is a pixelart top-view shooter about a shapeshifter trying to free the overworld from other bad creatures, such as slimes. Therefore, the shapeshifter fights through different levels, battling with bosses and coming to the person that controls it all. During the game, new spells and creatures can be unlocked and trophies can be collected. The game environment is destructible in large parts and basically every piece ingame can be modded.
 ## Current version: Release 2.2
-[Download here](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.2)
+[Download on Github](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.2)
 ## Building WS
-For building Warrior's Snuggery, please read [the readme](https://github.com/abc013/WarriorsSnuggery/blob/master/README.md).
+[Please visit the readme](https://github.com/abc013/WarriorsSnuggery/blob/master/README.md).
 ## Bugs and Crashes
-If you are unable to play/compile the game or found any bugs, feel free to open an issue!
-## Changelog
-The changelog can be viewed [here](https://github.com/abc013/WarriorsSnuggery/wiki/Changelog).
-## Modding Guide
-The modding guide is available [here](https://github.com/abc013/WarriorsSnuggery/wiki/Modding-guide).
+If you are unable to play/compile the game or discovered any bugs, feel free to [open an issue](https://github.com/abc013/WarriorsSnuggery/issues/new)!
+## Other content
+- The changelog can be viewed [here](https://github.com/abc013/WarriorsSnuggery/wiki/Changelog).
+- The modding guide is available [here](https://github.com/abc013/WarriorsSnuggery/wiki/Modding-guide). It gives a quick overview over the modding capabilities of the game.
 
 # Please note that you run this software at your own risk!
