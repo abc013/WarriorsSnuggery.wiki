@@ -9,3 +9,5 @@ For testing, it might often be complicated, boring and annoying to work without 
 | Show perf info | `AltLeft` + `,` | Shows the performance information window. |
 | Reveal all shroud | `AltLeft` + `.` | Reveals all shroud. |
 | Toggle Editor | `AltLeft` + `X` | Toggles from normal mode to map editor and vice versa. |
+
+For more options such as starting with all tech unlocked, please visit the [[command line arguments]] section.
