@@ -7,3 +7,10 @@ The command line arguments are mainly for testing purposes.
 | `-editor` | starts the game in editor mode. |
 | `-ignore-tech` | unlocks all tech regardless of progress. |
 | `-map-type <maptype>` | starts the game with the specific maptype. |
+
+## Running with command line arguments (Windows)
+
+To run command line arguments, open the console and navigate into the Warrior's Snuggery directory. Then, run the program from there with the chosen arguments, e.g.:
+```sh
+> WarriorsSnuggery.exe -no-fullscreen -editor -map-type plains
+```
