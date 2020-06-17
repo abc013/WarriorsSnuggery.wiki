@@ -4,6 +4,7 @@
 - Added the actor shop, now making it necessary to buy actors before using them ([`ce3b371`](https://github.com/abc013/WarriorsSnuggery/commit/ce3b371154cdf4939652de74c941ecdd032f62de), [`bbf8bab`](https://github.com/abc013/WarriorsSnuggery/commit/bbf8baba8e9dd2d6a57cceb2340e3f761371960f))
 - Added trophies ([`d1d1867`](https://github.com/abc013/WarriorsSnuggery/commit/d1d186768a09db40e9af057705032d098b18c6fe), [`90554b1`](https://github.com/abc013/WarriorsSnuggery/commit/90554b194775f6c6fccb987402a860800b45a0cd), [`b447630`](https://github.com/abc013/WarriorsSnuggery/commit/b447630b5550b6d11363fb8925a18caa441f8593), [`f4529bd`](https://github.com/abc013/WarriorsSnuggery/commit/f4529bda495e0eff8da0318690fe2d15a5c74223))
 - Overhauled some game elements and added some new ([`63197d6`](https://github.com/abc013/WarriorsSnuggery/commit/63197d645027c5a471e3545705a61db49ccd8657))
+- Added a new playerswitch mechanic, now requiring to wait two seconds before the character is changed ([`951bd9d`](https://github.com/abc013/WarriorsSnuggery/commit/951bd9d69d689b1b0c13aae5aae65b6a89d6ef02))
 ## Minor changes
 - Added an arrow pointing to the enemy after idling/searching a bit for it ([`92b8ed2`](https://github.com/abc013/WarriorsSnuggery/commit/92b8ed29b1810e984092387448adebde2adff12d), [`eb8954e`](https://github.com/abc013/WarriorsSnuggery/commit/eb8954e7bb470860643aae0aa3919e83c8192198))
 - Edited the spell shop a bit ([`07cfad1`](https://github.com/abc013/WarriorsSnuggery/commit/07cfad1dc4c45d08151f01cfd4b38f0cad873b9e))
@@ -11,6 +12,7 @@
 - Added more [[command line arguments]] ([`ce04852`](https://github.com/abc013/WarriorsSnuggery/commit/ce04852c693055772392dccc3251fb3e0f3c3b14))
 - Improved visuals of water ([`9058863`](https://github.com/abc013/WarriorsSnuggery/commit/9058863583495f92f30e89ce64b65984f6ec896d))
 - Fix player movement being inaccurate when pressing multiple keys ([`9af23a3`](https://github.com/abc013/WarriorsSnuggery/commit/9af23a3f53ce5ee76c1c8438676736e3c3ae8618))
+- Fix that savegames don't save any shroud information of other teams ([`e4e8ce7`](https://github.com/abc013/WarriorsSnuggery/commit/e4e8ce7b1a415734d28b12df95d44c9256797152))
 
 # Release 2.2
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.2)
