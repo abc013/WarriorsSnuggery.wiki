@@ -10,7 +10,11 @@ _!!! The game and especially its storyline is under development. Some of the asp
 ## Bugs and Crashes
 If you are unable to play/compile the game or discovered any bugs, feel free to [open an issue](https://github.com/abc013/WarriorsSnuggery/issues/new)!
 ## Other content
-- The changelog can be viewed [here](https://github.com/abc013/WarriorsSnuggery/wiki/Changelog).
-- The modding guide is available [here](https://github.com/abc013/WarriorsSnuggery/wiki/Modding-guide). It gives a quick overview over the modding capabilities of the game.
+### Changelog
+The changelog can be viewed [here](https://github.com/abc013/WarriorsSnuggery/wiki/Changelog).
+### Modding guide
+The modding guide is available [here](https://github.com/abc013/WarriorsSnuggery/wiki/Modding-guide). It gives a quick overview over the modding capabilities of the game.
+### Scripting
+A quick setup manual about scripting is shown [here](https://github.com/abc013/WarriorsSnuggery/wiki/Scripting).
 
 # Please note that you run this software at your own risk!
