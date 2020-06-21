@@ -2,7 +2,7 @@
 | Name | Description | Example |
 |------|-------------|---------|
 | Integer | integer value. | `4` |
-| Float | floating point value. | `2,3` |
+| Float | floating point value. | `2.3` |
 | String | character string. | `Hello!` |
 | CPos | vector in game scale. | `1024,512,64` |
 | MPos | vector in tile scale. | `3,4` |
