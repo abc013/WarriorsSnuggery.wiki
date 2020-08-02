@@ -1,6 +1,10 @@
 # Release 2.4 (Current Milestone)
 ## Major changes
+- Improved savegame support, now saving weapons, particles, and current actor stances ([`e09d3cd`](https://github.com/abc013/WarriorsSnuggery/commit/e09d3cdea4eac8f69c38692c120bcfa34c0d21f8), [`2bdc7eb`](https://github.com/abc013/WarriorsSnuggery/commit/2bdc7ebccf20da6aff63b9424ce76168cf044e89), [`823d621`](https://github.com/abc013/WarriorsSnuggery/commit/823d6210e8986fc0519cb6238bb51b76dfa7e2ac))
 ## Minor changes
+- Fixed stun being annoying ([`183631e`](https://github.com/abc013/WarriorsSnuggery/commit/183631e7bf7d63b27bf0526c8cd97a8dcde7b326)
+- Fixed maximum waves getting lower than 1, resulting in no end of the game ([`b5b0b90`](https://github.com/abc013/WarriorsSnuggery/commit/b5b0b9099d12fed9450674edd254bdd1fc2e89b4))
+- Allow actors to be hidden in editor selection ([`6432962`](https://github.com/abc013/WarriorsSnuggery/commit/643296242cce98204e7434969db0539dfb92941e))
 
 # Release 2.3
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.3)
