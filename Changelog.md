@@ -1,10 +1,13 @@
 # Release 2.4 (Current Milestone)
 ## Major changes
-- Improved savegame support, now saving weapons, particles, and current actor stances ([`e09d3cd`](https://github.com/abc013/WarriorsSnuggery/commit/e09d3cdea4eac8f69c38692c120bcfa34c0d21f8), [`2bdc7eb`](https://github.com/abc013/WarriorsSnuggery/commit/2bdc7ebccf20da6aff63b9424ce76168cf044e89), [`823d621`](https://github.com/abc013/WarriorsSnuggery/commit/823d6210e8986fc0519cb6238bb51b76dfa7e2ac))
+- Improved savegame support, now saving weapons, particles, current actor stances and effects ([`e09d3cd`](https://github.com/abc013/WarriorsSnuggery/commit/e09d3cdea4eac8f69c38692c120bcfa34c0d21f8), [`2bdc7eb`](https://github.com/abc013/WarriorsSnuggery/commit/2bdc7ebccf20da6aff63b9424ce76168cf044e89), [`823d621`](https://github.com/abc013/WarriorsSnuggery/commit/823d6210e8986fc0519cb6238bb51b76dfa7e2ac), [`e988c2e`](https://github.com/abc013/WarriorsSnuggery/commit/e988c2e709873cf2e5e52c26f73839ab3626d656), [`5305f5a`](https://github.com/abc013/WarriorsSnuggery/commit/5305f5a131d34cebdf485957b4eb567eab86459e))
 ## Minor changes
 - Fixed stun being annoying ([`183631e`](https://github.com/abc013/WarriorsSnuggery/commit/183631e7bf7d63b27bf0526c8cd97a8dcde7b326))
 - Fixed maximum waves getting lower than 1, resulting in no end of the game ([`b5b0b90`](https://github.com/abc013/WarriorsSnuggery/commit/b5b0b9099d12fed9450674edd254bdd1fc2e89b4))
 - Allow actors to be hidden in editor selection ([`6432962`](https://github.com/abc013/WarriorsSnuggery/commit/643296242cce98204e7434969db0539dfb92941e))
+- Reworked UI backend, which results in better tooltips & selection boxes ([`a929030`](https://github.com/abc013/WarriorsSnuggery/commit/a9290305094e9bb2f0677fa236ce994f49d1e0ac), [`bbd74ff`](https://github.com/abc013/WarriorsSnuggery/commit/bbd74ff731a1890415f356ecc5f884c32c9a9f1e))
+- Fix a bug in the raytracing physics which was responsible for weapons exploding above things without colliding ([`e86cf42`](https://github.com/abc013/WarriorsSnuggery/commit/e86cf42b028be8784052d6b3e6a2a99a38808e8b))
+- Added possibility to modify and vary sprite colors and make use of it ([`6457e2`](https://github.com/abc013/WarriorsSnuggery/commit/6457e294eed5056697385a1e47def39f2d4a5972), [`0f6372e`](https://github.com/abc013/WarriorsSnuggery/commit/0f6372ef8a3d100cd2c62694fe284bae44133d27))
 
 # Release 2.3
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.3)
