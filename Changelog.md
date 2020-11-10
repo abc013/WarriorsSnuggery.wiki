@@ -3,6 +3,7 @@
 - Improved savegame support, now saving weapons, particles, current actor stances and effects ([`e09d3cd`](https://github.com/abc013/WarriorsSnuggery/commit/e09d3cdea4eac8f69c38692c120bcfa34c0d21f8), [`2bdc7eb`](https://github.com/abc013/WarriorsSnuggery/commit/2bdc7ebccf20da6aff63b9424ce76168cf044e89), [`823d621`](https://github.com/abc013/WarriorsSnuggery/commit/823d6210e8986fc0519cb6238bb51b76dfa7e2ac), [`e988c2e`](https://github.com/abc013/WarriorsSnuggery/commit/e988c2e709873cf2e5e52c26f73839ab3626d656), [`5305f5a`](https://github.com/abc013/WarriorsSnuggery/commit/5305f5a131d34cebdf485957b4eb567eab86459e))
 - Added physical Armor ([`1481bb0`](https://github.com/abc013/WarriorsSnuggery/commit/1481bb08442054bfb0c862a62ff17eaee8ced64d))
 - Overhauled map generation, now supporting noisemaps and definable ranges for terrain generations ([`bb5ea2f`](https://github.com/abc013/WarriorsSnuggery/commit/bb5ea2f36eb32d5e487217a7280f51a140b6f148), [`bb474b8`](https://github.com/abc013/WarriorsSnuggery/commit/bb474b88da2069a45ae0c057fe19a6e778b3b237))
+- Added proper action system, making attack animations functional (pre-attack, during attack and post-attack). Also block walking while firing ([`0d2ecf9`](https://github.com/abc013/WarriorsSnuggery/commit/0d2ecf9edfade737446890b1b9d6d115864674e1))
 ## Minor changes
 - Fixed stun being annoying ([`183631e`](https://github.com/abc013/WarriorsSnuggery/commit/183631e7bf7d63b27bf0526c8cd97a8dcde7b326))
 - Fixed maximum waves getting lower than 1, resulting in no end of the game ([`b5b0b90`](https://github.com/abc013/WarriorsSnuggery/commit/b5b0b9099d12fed9450674edd254bdd1fc2e89b4))
@@ -14,6 +15,13 @@
 - Fixed walls not disappearing after destruction ([`8c1a199`](https://github.com/abc013/WarriorsSnuggery/commit/8c1a199e8701131b72a8cc807d89c971211da29d))
 - Improved keyboard input methods, fixed duplicate keyboard input in text boxes ([`ce05482`](https://github.com/abc013/WarriorsSnuggery/commit/ce054822bafff85995bb9cb294f4de42c0794df5), [`6e3c4ae`](https://github.com/abc013/WarriorsSnuggery/commit/6e3c4aee849e2a412eae42919a23f34f2302da3a))
 - Fixed buggy wall neighborstate calculations ([`bea795e`](https://github.com/abc013/WarriorsSnuggery/commit/bea795e853c06f72481d28fd71ea595ec97765e0))
+- Added team parameter to PatrolGenerator ([`c3000ca`](https://github.com/abc013/WarriorsSnuggery/commit/c3000ca1cc6c202b58aaf841eb834da66178736a))
+- Improved debug view performance ([`b8a02fd`](https://github.com/abc013/WarriorsSnuggery/commit/b8a02fdb5da423ceb116746e52ee4c539b7cabe9))
+- Improved stability when loading custom rules ([`56bf772`](https://github.com/abc013/WarriorsSnuggery/commit/56bf772038e57926e2039882c8bf55351c9d121f))
+- Added ability to define pieces with a variable grid size in the GridGenerator ([`90d9587`](https://github.com/abc013/WarriorsSnuggery/commit/90d9587b8dd0c8bd94160e3633c875feed8e1efe))
+- Bumped OpenTK version to 4.1 ([`172a948`](https://github.com/abc013/WarriorsSnuggery/commit/172a948184ae846c064816aba099898cc4bbd61c), [`adb6bfe`](https://github.com/abc013/WarriorsSnuggery/commit/adb6bfee1081e432606a62046a0f8ae8d10b2b99))
+- Fixed not being able to unpause ([`eb6c58f`](https://github.com/abc013/WarriorsSnuggery/commit/eb6c58ff2afa240cfb73069a1f6752f4d3dd2fcc))
+- Moved and renamed `ShootDuration` from Beamweapons into the generic weapons section ([`2d39d7f`](https://github.com/abc013/WarriorsSnuggery/commit/2d39d7f56c604c3cab763091528030f1f0d84c59))
 
 # Release 2.3
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.3)
