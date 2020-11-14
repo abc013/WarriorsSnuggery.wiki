@@ -22,7 +22,9 @@ Conditions are parameters that are changed dynamically ingame depending on the g
 | `IsBot` | Actor is a bot. |
 | `IsIdling` | Actor is idling. |
 | `IsMoving` | Actor is moving. |
+| `StartsAttacking` | Actor starts attacking. This is condition is only true during the Weapon's `PreparationDelay`. |
 | `IsAttacking` | Actor is attacking. |
+| `EndsAttacking` | Actor stops attacking. This is condition is only true during the Weapon's `CooldownDelay`. |
 | `IsAlive` | Actor is alive. (if the Actor has no health, this condition is always `true`.) |
 | `IsDamaged` | Actor is damaged. (if the Actor has no health, this condition is always `false`.) |
 | `SlightDamage` | Actor is slightly damaged: HP are below 75% and over 25%. (if the Actor has no health, this condition is always `false`.) |
