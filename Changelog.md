@@ -35,6 +35,11 @@
 - Fixed inaccurate movement ([`d0ca73a`](https://github.com/abc013/WarriorsSnuggery/commit/d0ca73afa1ac3fef20800c31a5bec8574530f8b3))
 - Disable console when building in release mode ([`af6906a`](https://github.com/abc013/WarriorsSnuggery/commit/af6906ac20bbf030126ace84b6fcc44282d4a44b))
 - Added new weapons to slimes ([`f5257b55`](https://github.com/abc013/WarriorsSnuggery/commit/f5257b5583311a89ad7fb8353a91e2086216597a))
+- Fixed bots not attacking when changing actor ([`6ec745a`](https://github.com/abc013/WarriorsSnuggery/commit/6ec745a8b4fcee5b46e3cb9bb4e380487c7d7e0b))
+- Added option do disable shroud via start arguments ([`5bb587c`](https://github.com/abc013/WarriorsSnuggery/commit/5bb587cd4c51beb6680d2baa7f516856daa547d1))
+- Split up `GameMode` and `GameType` to `ObjectiveType`, `MissionType` and `InteractionMode` for better code oversight and understandability ([`83bfa6c`](https://github.com/abc013/WarriorsSnuggery/commit/83bfa6cc647ce21a023ac658931b2e9fd52899bf))
+- Simplified `MapInfo`, which means that generators now have their own parent `Generators` and Noisemaps their parent `NoiseMaps` ([`88aa3fb`](https://github.com/abc013/WarriorsSnuggery/commit/88aa3fb3c167ae33beb26823e6557771d0ce10c8))
+- Improved the DocWriter in various ways, now being a lot more useful ([`23f2cbb`](https://github.com/abc013/WarriorsSnuggery/commit/23f2cbbf761a138422d61954409837cd91e08749), [`8854649`](https://github.com/abc013/WarriorsSnuggery/commit/88546492ddc0a0538fc9c5d24187a941092fa55f), [`eff790e`](https://github.com/abc013/WarriorsSnuggery/commit/eff790e0a807d786d09cdf7ba9e7fa74e239656d), [`8568838`](https://github.com/abc013/WarriorsSnuggery/commit/85688381e0faf446c62c2b3c1fc3f238f17b5f8d))
 
 # Release 2.3
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.3)
