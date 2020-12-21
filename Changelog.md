@@ -6,6 +6,7 @@
 - Added more options to `ImportantMapGenerator` for `GameMode`s and `Noisemap`s ([`38c4ff5`](https://github.com/abc013/WarriorsSnuggery/commit/38c4ff577d451d3aed7c4cf9ffaabf52d6615b05))
 - Added proper action system, making attack animations functional (pre-attack, during attack and post-attack). Also block walking while firing ([`0d2ecf9`](https://github.com/abc013/WarriorsSnuggery/commit/0d2ecf9edfade737446890b1b9d6d115864674e1), [`3ddbdbe`](https://github.com/abc013/WarriorsSnuggery/commit/3ddbdbe20348e71fd91c8eebbcfc43f0d2510485))
 - Added a new human character ([`0862705`](https://github.com/abc013/WarriorsSnuggery/commit/086270532dcc14e9639d531a73e7e8ac5ae898c0))
+- Updated runtime from .NET core 3.1 to .NET 5.0 ([`5e8868f`](https://github.com/abc013/WarriorsSnuggery/commit/5e8868fb1a543cebd31380aa658a76d76d5a2e22))
 ## Minor changes
 - Fixed stun being annoying ([`183631e`](https://github.com/abc013/WarriorsSnuggery/commit/183631e7bf7d63b27bf0526c8cd97a8dcde7b326))
 - Fixed maximum waves getting lower than 1, resulting in no end of the game ([`b5b0b90`](https://github.com/abc013/WarriorsSnuggery/commit/b5b0b9099d12fed9450674edd254bdd1fc2e89b4))
@@ -24,7 +25,7 @@
 - Bumped OpenTK version to 4.1 ([`172a948`](https://github.com/abc013/WarriorsSnuggery/commit/172a948184ae846c064816aba099898cc4bbd61c), [`adb6bfe`](https://github.com/abc013/WarriorsSnuggery/commit/adb6bfee1081e432606a62046a0f8ae8d10b2b99))
 - Fixed not being able to unpause ([`eb6c58f`](https://github.com/abc013/WarriorsSnuggery/commit/eb6c58ff2afa240cfb73069a1f6752f4d3dd2fcc))
 - Moved and renamed `ShootDuration` from Beamweapons into the generic weapons section ([`2d39d7f`](https://github.com/abc013/WarriorsSnuggery/commit/2d39d7f56c604c3cab763091528030f1f0d84c59))
-- Improved shroud performance ([`fde16b64`](https://github.com/abc013/WarriorsSnuggery/commit/fde16b64b2456c711e5a609e45c92466f97bb259))
+- Improved shroud performance ([`fde16b64`](https://github.com/abc013/WarriorsSnuggery/commit/fde16b64b2456c711e5a609e45c92466f97bb259), [`27bbd1d`](https://github.com/abc013/WarriorsSnuggery/commit/27bbd1da8eb04a204229c73dace39469dc9eea65), [`cdc1e22`](https://github.com/abc013/WarriorsSnuggery/commit/cdc1e22813464b9227dc2d29218272eb25185463), [`7b2583d`](https://github.com/abc013/WarriorsSnuggery/commit/7b2583d3a068cfeef09c62dd1e82b06f0aa530d6), [`f34c1db`](https://github.com/abc013/WarriorsSnuggery/commit/f34c1dbfb4f10447acca80e2b21600e2b3662024))
 - Split CollectionPart into two more parts: PortalPart (for world changes) and OpenScreenPart (for UI interaction) ([`0152061`](https://github.com/abc013/WarriorsSnuggery/commit/0152061ef85746dd92d65d13797ef93093365de4), [`38d8096`](https://github.com/abc013/WarriorsSnuggery/commit/38d8096549f145b5d82add0300bd9303d4fc2f14))
 - Added chat panel for future use ([`ec34871`](https://github.com/abc013/WarriorsSnuggery/commit/ec348710c85c088281b67fd86c21aa57ebdfa17f))
 - Add configurable terrain edge and corner scales to further increase performance ([`5400b8f`](https://github.com/abc013/WarriorsSnuggery/commit/5400b8faf44f48c0014fa608ea5456049fc94b3f))
