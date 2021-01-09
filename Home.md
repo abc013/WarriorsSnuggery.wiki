@@ -16,5 +16,3 @@ The changelog can be viewed [here](https://github.com/abc013/WarriorsSnuggery/wi
 The modding guide is available [here](https://github.com/abc013/WarriorsSnuggery/wiki/Modding-guide). It gives a quick overview over the modding capabilities of the game.
 ### Scripting
 A quick setup manual about scripting is shown [here](https://github.com/abc013/WarriorsSnuggery/wiki/Scripting).
-
-# Please note that you run this software at your own risk!
