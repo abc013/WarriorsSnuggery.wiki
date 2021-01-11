@@ -13,6 +13,6 @@ If you are unable to play/compile the game or discovered any bugs, feel free to 
 ### Changelog
 The changelog can be viewed [here](https://github.com/abc013/WarriorsSnuggery/wiki/Changelog).
 ### Modding guide
-The modding guide is available [here](https://github.com/abc013/WarriorsSnuggery/wiki/Modding-guide). It gives a quick overview over the modding capabilities of the game.
+The modding guide is available [here](https://github.com/abc013/WarriorsSnuggery/wiki/Modding-guide). It gives a quick overview of the modding capabilities of the game.
 ### Scripting
-A quick setup manual about scripting is shown [here](https://github.com/abc013/WarriorsSnuggery/wiki/Scripting).
+A quick setup manual about scripting is located [here](https://github.com/abc013/WarriorsSnuggery/wiki/Scripting).
