@@ -7,6 +7,8 @@
 - Added proper action system, making attack animations functional (pre-attack, during attack and post-attack). Also block walking while firing ([`0d2ecf9`](https://github.com/abc013/WarriorsSnuggery/commit/0d2ecf9edfade737446890b1b9d6d115864674e1), [`3ddbdbe`](https://github.com/abc013/WarriorsSnuggery/commit/3ddbdbe20348e71fd91c8eebbcfc43f0d2510485))
 - Added a new human character ([`0862705`](https://github.com/abc013/WarriorsSnuggery/commit/086270532dcc14e9639d531a73e7e8ac5ae898c0))
 - Updated runtime from .NET core 3.1 to .NET 5.0 ([`5e8868f`](https://github.com/abc013/WarriorsSnuggery/commit/5e8868fb1a543cebd31380aa658a76d76d5a2e22))
+- Added the MIT license ([`a16ee4f`](https://github.com/abc013/WarriorsSnuggery/commit/a16ee4fb21d6540c6f7032db9acaedd96ddf9b38))
+- Added shroud raycasting, which means that actors can't see over walls anymore and revealing shroud is more logical ([`24743db`](https://github.com/abc013/WarriorsSnuggery/commit/24743dbc92e9fc132aa6c0c1fff34a212448554d), [`902f2a2`](https://github.com/abc013/WarriorsSnuggery/commit/902f2a2f3f8552b07a5c51e8c0030cbcb646d7b8), [`bd432cb`](https://github.com/abc013/WarriorsSnuggery/commit/bd432cb184e2b31aa924e3e0d5e6e8bc93c7a4de), [`84fc5270`](https://github.com/abc013/WarriorsSnuggery/commit/84fc52704ecb678f96b46424d5dc137b8d2f0f75), [`03498f2`](https://github.com/abc013/WarriorsSnuggery/commit/03498f2a9b75de7e5d4e0f92fb10f25808591449), [`a9c0ff3`](https://github.com/abc013/WarriorsSnuggery/commit/a9c0ff3533b2489b0e6d8849b79f52d8a8768d68), [`24743db`](https://github.com/abc013/WarriorsSnuggery/commit/24743dbc92e9fc132aa6c0c1fff34a212448554d))
 ## Minor changes
 - Fixed stun being annoying ([`183631e`](https://github.com/abc013/WarriorsSnuggery/commit/183631e7bf7d63b27bf0526c8cd97a8dcde7b326))
 - Fixed maximum waves getting lower than 1, resulting in no end of the game ([`b5b0b90`](https://github.com/abc013/WarriorsSnuggery/commit/b5b0b9099d12fed9450674edd254bdd1fc2e89b4))
@@ -42,6 +44,10 @@
 - Simplified `MapInfo`, which means that generators now have their own parent `Generators` and Noisemaps their parent `NoiseMaps` ([`88aa3fb`](https://github.com/abc013/WarriorsSnuggery/commit/88aa3fb3c167ae33beb26823e6557771d0ce10c8))
 - Improved the DocWriter in various ways, now being a lot more useful ([`23f2cbb`](https://github.com/abc013/WarriorsSnuggery/commit/23f2cbbf761a138422d61954409837cd91e08749), [`8854649`](https://github.com/abc013/WarriorsSnuggery/commit/88546492ddc0a0538fc9c5d24187a941092fa55f), [`eff790e`](https://github.com/abc013/WarriorsSnuggery/commit/eff790e0a807d786d09cdf7ba9e7fa74e239656d), [`8568838`](https://github.com/abc013/WarriorsSnuggery/commit/85688381e0faf446c62c2b3c1fc3f238f17b5f8d))
 - greatly decreased memory usage for music playback ([`0e7a5a6`](https://github.com/abc013/WarriorsSnuggery/commit/0e7a5a64f129ccc9f50122b51512833b0d6f5270))
+- add a script for the main menu ([`d39aa70`](https://github.com/abc013/WarriorsSnuggery/commit/d39aa70cfe139854adef74dfbbb7030def37c18b))
+- split start screens for normal and story game modes ([`d39aa70`](https://github.com/abc013/WarriorsSnuggery/commit/d39aa70cfe139854adef74dfbbb7030def37c18b))
+- improve plains and stones map types ([`8c8adcb`](https://github.com/abc013/WarriorsSnuggery/commit/8c8adcb16e5750be94c95b701342534d9ee6c87a), [`ab843d1`](https://github.com/abc013/WarriorsSnuggery/commit/ab843d14dd84fd630f3877713c50114f7a240bca))
+- Allow disabled shroud checks to be enabled again ([`26d1491`](https://github.com/abc013/WarriorsSnuggery/commit/26d14914ebba3e85a31f5d3d09fdeea33d5bc9d7)
 
 # Release 2.3
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.3)
