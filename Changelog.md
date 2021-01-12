@@ -47,7 +47,7 @@
 - add a script for the main menu ([`d39aa70`](https://github.com/abc013/WarriorsSnuggery/commit/d39aa70cfe139854adef74dfbbb7030def37c18b))
 - split start screens for normal and story game modes ([`d39aa70`](https://github.com/abc013/WarriorsSnuggery/commit/d39aa70cfe139854adef74dfbbb7030def37c18b))
 - improve plains and stones map types ([`8c8adcb`](https://github.com/abc013/WarriorsSnuggery/commit/8c8adcb16e5750be94c95b701342534d9ee6c87a), [`ab843d1`](https://github.com/abc013/WarriorsSnuggery/commit/ab843d14dd84fd630f3877713c50114f7a240bca))
-- Allow disabled shroud checks to be enabled again ([`26d1491`](https://github.com/abc013/WarriorsSnuggery/commit/26d14914ebba3e85a31f5d3d09fdeea33d5bc9d7)
+- Allow disabled shroud checks to be enabled again ([`26d1491`](https://github.com/abc013/WarriorsSnuggery/commit/26d14914ebba3e85a31f5d3d09fdeea33d5bc9d7))
 
 # Release 2.3
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.3)
