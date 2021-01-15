@@ -43,11 +43,12 @@
 - Split up `GameMode` and `GameType` to `ObjectiveType`, `MissionType` and `InteractionMode` for better code oversight and understandability ([`83bfa6c`](https://github.com/abc013/WarriorsSnuggery/commit/83bfa6cc647ce21a023ac658931b2e9fd52899bf))
 - Simplified `MapInfo`, which means that generators now have their own parent `Generators` and Noisemaps their parent `NoiseMaps` ([`88aa3fb`](https://github.com/abc013/WarriorsSnuggery/commit/88aa3fb3c167ae33beb26823e6557771d0ce10c8))
 - Improved the DocWriter in various ways, now being a lot more useful ([`23f2cbb`](https://github.com/abc013/WarriorsSnuggery/commit/23f2cbbf761a138422d61954409837cd91e08749), [`8854649`](https://github.com/abc013/WarriorsSnuggery/commit/88546492ddc0a0538fc9c5d24187a941092fa55f), [`eff790e`](https://github.com/abc013/WarriorsSnuggery/commit/eff790e0a807d786d09cdf7ba9e7fa74e239656d), [`8568838`](https://github.com/abc013/WarriorsSnuggery/commit/85688381e0faf446c62c2b3c1fc3f238f17b5f8d))
-- greatly decreased memory usage for music playback ([`0e7a5a6`](https://github.com/abc013/WarriorsSnuggery/commit/0e7a5a64f129ccc9f50122b51512833b0d6f5270))
-- add a script for the main menu ([`d39aa70`](https://github.com/abc013/WarriorsSnuggery/commit/d39aa70cfe139854adef74dfbbb7030def37c18b))
-- split start screens for normal and story game modes ([`d39aa70`](https://github.com/abc013/WarriorsSnuggery/commit/d39aa70cfe139854adef74dfbbb7030def37c18b))
-- improve plains and stones map types ([`8c8adcb`](https://github.com/abc013/WarriorsSnuggery/commit/8c8adcb16e5750be94c95b701342534d9ee6c87a), [`ab843d1`](https://github.com/abc013/WarriorsSnuggery/commit/ab843d14dd84fd630f3877713c50114f7a240bca))
-- Allow disabled shroud checks to be enabled again ([`26d1491`](https://github.com/abc013/WarriorsSnuggery/commit/26d14914ebba3e85a31f5d3d09fdeea33d5bc9d7))
+- Greatly decreased memory usage for music playback ([`0e7a5a6`](https://github.com/abc013/WarriorsSnuggery/commit/0e7a5a64f129ccc9f50122b51512833b0d6f5270))
+- Added a script for the main menu ([`d39aa70`](https://github.com/abc013/WarriorsSnuggery/commit/d39aa70cfe139854adef74dfbbb7030def37c18b))
+- Split start screens for normal and story game modes ([`d39aa70`](https://github.com/abc013/WarriorsSnuggery/commit/d39aa70cfe139854adef74dfbbb7030def37c18b))
+- Improved plains and stones map types ([`8c8adcb`](https://github.com/abc013/WarriorsSnuggery/commit/8c8adcb16e5750be94c95b701342534d9ee6c87a), [`ab843d1`](https://github.com/abc013/WarriorsSnuggery/commit/ab843d14dd84fd630f3877713c50114f7a240bca))
+- Allowed disabled shroud checks to be enabled again ([`26d1491`](https://github.com/abc013/WarriorsSnuggery/commit/26d14914ebba3e85a31f5d3d09fdeea33d5bc9d7))
+- Add ability to add multiple effects to one spell and to define spells once and use them multiple times ([`3faf8aa`](https://github.com/abc013/WarriorsSnuggery/commit/3faf8aaf499d515452c280ba6d8ad3046cee50d2))
 
 # Release 2.3
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.3)
