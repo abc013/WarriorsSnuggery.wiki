@@ -8,6 +8,7 @@ The command line arguments are mainly for testing purposes.
 | `-ignore-tech` | unlocks all tech regardless of progress. |
 | `-map-type <maptype>` | starts the game with the specific maptype. |
 | `-no-shroud` | disables shroud checks on all maps. |
+| `-enable-cheats` | enables the cheat hotkeys. |
 
 ## Running with command line arguments (Windows)
 
