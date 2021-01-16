@@ -1,5 +1,7 @@
 For testing, it might often be complicated, boring and annoying to work without any cheats. Here's a small list of commands that are built-in to improve testing. Please be aware that by using these commands, you may be able to crash or break the game.
 
+Please note: To enable cheats you have to either run a command line argument (for more information, head over to the [[command line arguments]]) or enable cheats in the settings (`Settings.yaml`) via adding `EnableCheats=1`.
+
 | Name | Hotkey | Description |
 |------|--------|-------------|
 | Kill self | `AltLeft` + `V` | Kills the player immediately. |
