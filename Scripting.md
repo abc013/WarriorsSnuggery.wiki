@@ -54,7 +54,7 @@ namespace Mission
 Take a look at existing scripts to see how things are written. For more functions, feel free to browse in the source code of Warrior's Snuggery or enable autocompletion.
 ### Autocompletion
 #### Visual Studio
-Autocompletion that works for all functions is active when using the source code of Warrior's Snuggery in Visual Studio. There is a project called `WarriorsSnuggeryScripts`, in which the scripts of the `maps\scripts\` folder are listed.
+Autocompletion that works for all functions is active when using the source code of Warrior's Snuggery in Visual Studio. There is a project called `WarriorsSnuggery.Scripts`, in which the scripts of the `maps\scripts\` folder are listed.
 #### Visual Studio Code
 Autocompletion can be enabled when loading the source code in the workspace and also loading the `.cs` script you want to edit. Please make sure to have installed [Intellisense for c#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp).
 ## Attaching the script to a map type
