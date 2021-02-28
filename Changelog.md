@@ -49,6 +49,9 @@
 - Improved plains and stones map types ([`8c8adcb`](https://github.com/abc013/WarriorsSnuggery/commit/8c8adcb16e5750be94c95b701342534d9ee6c87a), [`ab843d1`](https://github.com/abc013/WarriorsSnuggery/commit/ab843d14dd84fd630f3877713c50114f7a240bca))
 - Allowed disabled shroud checks to be enabled again ([`26d1491`](https://github.com/abc013/WarriorsSnuggery/commit/26d14914ebba3e85a31f5d3d09fdeea33d5bc9d7))
 - Add ability to add multiple effects to one spell and to define spells once and use them multiple times ([`3faf8aa`](https://github.com/abc013/WarriorsSnuggery/commit/3faf8aaf499d515452c280ba6d8ad3046cee50d2))
+- Cheats now have to be enabled via settings or command line argument ([`953fd90`](https://github.com/abc013/WarriorsSnuggery/commit/953fd905e766ff371d1fba9c9a969f7042b4366b))
+- Renamed `PatrolGenerator` to `PatrolPlacer` and make them an own category ([`7f5178b`](https://github.com/abc013/WarriorsSnuggery/commit/7f5178b2d18a29c294f73a2639cbe7c84e5e4bfc))
+- Added a PhysicsType object which saves relevant information ([`3d4113f`](https://github.com/abc013/WarriorsSnuggery/commit/3d4113fc69977575031a314c5593b3aef4faaca2))
 
 # Release 2.3
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.3)
