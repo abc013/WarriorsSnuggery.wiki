@@ -7,6 +7,7 @@ The command line arguments are mainly for testing purposes.
 | `-editor` | starts the game in editor mode. |
 | `-ignore-tech` | unlocks all tech regardless of progress. |
 | `-map-type <maptype>` | starts the game with the specific maptype. |
+| `-use-piece <piece>` | loads a piece as map type. This argument superseeds the `-map-type` argument. |
 | `-no-shroud` | disables shroud checks on all maps. |
 | `-enable-cheats` | enables the cheat hotkeys. |
 
