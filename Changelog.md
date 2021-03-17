@@ -52,6 +52,7 @@
 - Cheats now have to be enabled via settings or command line argument ([`953fd90`](https://github.com/abc013/WarriorsSnuggery/commit/953fd905e766ff371d1fba9c9a969f7042b4366b))
 - Renamed `PatrolGenerator` to `PatrolPlacer` and make them an own category ([`7f5178b`](https://github.com/abc013/WarriorsSnuggery/commit/7f5178b2d18a29c294f73a2639cbe7c84e5e4bfc))
 - Added a PhysicsType object which saves relevant information ([`3d4113f`](https://github.com/abc013/WarriorsSnuggery/commit/3d4113fc69977575031a314c5593b3aef4faaca2))
+- Fixed leaving a level and rejoining it not having the same map type ([`4ab3f38`](https://github.com/abc013/WarriorsSnuggery/commit/4ab3f38ac59e827d8c94bc2539dd109cf1a64388))
 
 # Release 2.3
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.3)
