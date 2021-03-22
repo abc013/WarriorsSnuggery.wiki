@@ -53,6 +53,14 @@
 - Renamed `PatrolGenerator` to `PatrolPlacer` and make them an own category ([`7f5178b`](https://github.com/abc013/WarriorsSnuggery/commit/7f5178b2d18a29c294f73a2639cbe7c84e5e4bfc))
 - Added a PhysicsType object which saves relevant information ([`3d4113f`](https://github.com/abc013/WarriorsSnuggery/commit/3d4113fc69977575031a314c5593b3aef4faaca2))
 - Fixed leaving a level and rejoining it not having the same map type ([`4ab3f38`](https://github.com/abc013/WarriorsSnuggery/commit/4ab3f38ac59e827d8c94bc2539dd109cf1a64388))
+- Group bots spawned via `PatrolPlacer`s and let them have a single target ([`372ad6a`](https://github.com/abc013/WarriorsSnuggery/commit/372ad6ade4aca5b1a9c0df93c6f61408216e766e))
+- Added predictive aiming for bots, considering the velocity of the target ([`6858afb`](https://github.com/abc013/WarriorsSnuggery/commit/6858afb073db00a3ffe384740ffb1d2836c29409))
+- Fixed longstanding issue with wrong-colored text ([`9ab31da`](https://github.com/abc013/WarriorsSnuggery/commit/9ab31da39bb58fe0b39771cd2d7d7b45a204e4e9))
+- Fixed particles always flying on ground when influenced ([`5e8c844`](https://github.com/abc013/WarriorsSnuggery/commit/5e8c844a6e41a98db50bc98bb73beb68d18314b0))
+- Fixed pause key being different in pause screen and improve camera lock system switch ([`7e90821`](https://github.com/abc013/WarriorsSnuggery/commit/7e9082104e84ec37ee08f0bd7eedcf7875cea296))
+- Use the name of the statistic in the new save screen ([`0e5ca9a`](https://github.com/abc013/WarriorsSnuggery/commit/0e5ca9a1815337a8b2a73c6ef33dc149fc1c751d))
+- Added `BeamParticle` and additional values for that ([`93dd69a`](https://github.com/abc013/WarriorsSnuggery/commit/93dd69a58178d6a650fa94c18b3636ada11bc53e))
+- Improved balance ([`0b73147`](https://github.com/abc013/WarriorsSnuggery/commit/0b7314701b64ccf86db6fda98dde8552bf31dea7))
 
 # Release 2.3
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.3)
