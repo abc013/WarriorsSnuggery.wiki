@@ -1,4 +1,8 @@
-# Release 2.4 (Current Milestone)
+# Release 2.5 (Current Milestone)
+## Major changes
+## Minor changes
+
+# Release 2.4
 ## Major changes
 - Improved savegame support, now saving weapons, particles, current actor stances and effects ([`e09d3cd`](https://github.com/abc013/WarriorsSnuggery/commit/e09d3cdea4eac8f69c38692c120bcfa34c0d21f8), [`2bdc7eb`](https://github.com/abc013/WarriorsSnuggery/commit/2bdc7ebccf20da6aff63b9424ce76168cf044e89), [`823d621`](https://github.com/abc013/WarriorsSnuggery/commit/823d6210e8986fc0519cb6238bb51b76dfa7e2ac), [`e988c2e`](https://github.com/abc013/WarriorsSnuggery/commit/e988c2e709873cf2e5e52c26f73839ab3626d656), [`5305f5a`](https://github.com/abc013/WarriorsSnuggery/commit/5305f5a131d34cebdf485957b4eb567eab86459e))
 - Added physical Armor ([`1481bb0`](https://github.com/abc013/WarriorsSnuggery/commit/1481bb08442054bfb0c862a62ff17eaee8ced64d), [`863dfdf`](https://github.com/abc013/WarriorsSnuggery/commit/863dfdfb10e93e4036309725e70c3d353c895931))
