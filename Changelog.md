@@ -9,6 +9,7 @@
 - Updated runtime from .NET core 3.1 to .NET 5.0 ([`5e8868f`](https://github.com/abc013/WarriorsSnuggery/commit/5e8868fb1a543cebd31380aa658a76d76d5a2e22))
 - Added the MIT license ([`a16ee4f`](https://github.com/abc013/WarriorsSnuggery/commit/a16ee4fb21d6540c6f7032db9acaedd96ddf9b38))
 - Added shroud raycasting, which means that actors can't see over walls anymore and revealing shroud is more logical ([`24743db`](https://github.com/abc013/WarriorsSnuggery/commit/24743dbc92e9fc132aa6c0c1fff34a212448554d), [`902f2a2`](https://github.com/abc013/WarriorsSnuggery/commit/902f2a2f3f8552b07a5c51e8c0030cbcb646d7b8), [`bd432cb`](https://github.com/abc013/WarriorsSnuggery/commit/bd432cb184e2b31aa924e3e0d5e6e8bc93c7a4de), [`84fc5270`](https://github.com/abc013/WarriorsSnuggery/commit/84fc52704ecb678f96b46424d5dc137b8d2f0f75), [`03498f2`](https://github.com/abc013/WarriorsSnuggery/commit/03498f2a9b75de7e5d4e0f92fb10f25808591449), [`a9c0ff3`](https://github.com/abc013/WarriorsSnuggery/commit/a9c0ff3533b2489b0e6d8849b79f52d8a8768d68), [`24743db`](https://github.com/abc013/WarriorsSnuggery/commit/24743dbc92e9fc132aa6c0c1fff34a212448554d))
+- Added more map diversity in addition to a new boss ([`bed7670`](https://github.com/abc013/WarriorsSnuggery/commit/bed7670fbee58a71903533b53da18b58c30ea02b), [`42b052d`](https://github.com/abc013/WarriorsSnuggery/commit/42b052d33e461c1e3cb0112d379efc79c4360782), [`3abde6b`](https://github.com/abc013/WarriorsSnuggery/commit/3abde6b87f2cbf892ec8ba1a4e0a2bfb8b6b0711))
 ## Minor changes
 - Fixed stun being annoying ([`183631e`](https://github.com/abc013/WarriorsSnuggery/commit/183631e7bf7d63b27bf0526c8cd97a8dcde7b326))
 - Fixed maximum waves getting lower than 1, resulting in no end of the game ([`b5b0b90`](https://github.com/abc013/WarriorsSnuggery/commit/b5b0b9099d12fed9450674edd254bdd1fc2e89b4))
@@ -60,7 +61,8 @@
 - Fixed pause key being different in pause screen and improve camera lock system switch ([`7e90821`](https://github.com/abc013/WarriorsSnuggery/commit/7e9082104e84ec37ee08f0bd7eedcf7875cea296))
 - Use the name of the statistic in the new save screen ([`0e5ca9a`](https://github.com/abc013/WarriorsSnuggery/commit/0e5ca9a1815337a8b2a73c6ef33dc149fc1c751d))
 - Added `BeamParticle` and additional values for that ([`93dd69a`](https://github.com/abc013/WarriorsSnuggery/commit/93dd69a58178d6a650fa94c18b3636ada11bc53e))
-- Improved balance ([`0b73147`](https://github.com/abc013/WarriorsSnuggery/commit/0b7314701b64ccf86db6fda98dde8552bf31dea7))
+- Improved game balance ([`0b73147`](https://github.com/abc013/WarriorsSnuggery/commit/0b7314701b64ccf86db6fda98dde8552bf31dea7), [`f8f0d20`](https://github.com/abc013/WarriorsSnuggery/commit/f8f0d2081cc13a30e75139becc743010d2c4b1cb), [`c5f21ef`](https://github.com/abc013/WarriorsSnuggery/commit/c5f21efd46ed82748a48e9048cd603063fde6180), [`807e993`](https://github.com/abc013/WarriorsSnuggery/commit/807e9936bcfd940428c55cc32a1c815394f271d3))
+- Improved editor remove and add functions and add more information ([`313710a`](https://github.com/abc013/WarriorsSnuggery/commit/313710ad1ace95c9749a61ad79e4089ea3d14c92))
 
 # Release 2.3
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.3)
