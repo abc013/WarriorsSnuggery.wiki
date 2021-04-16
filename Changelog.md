@@ -1,6 +1,15 @@
 # Release 2.5 (Current Milestone)
 ## Major changes
 ## Minor changes
+- Added ability to disable weapon shadows ([`c390a75`](https://github.com/abc013/WarriorsSnuggery/commit/c390a75de2327514fa25116f53654d9fbbe22d55))
+- Fixed maze noisemaps and add Maze level ([`982e207`](https://github.com/abc013/WarriorsSnuggery/commit/982e207b84c39c7a61efb77e05267a9945181ba7))
+- Fixed terrain borders behaving weirdly ([`2cf5006`](https://github.com/abc013/WarriorsSnuggery/commit/2cf500600d6b0e44c57f13aa485a0361647971bf))
+- Added transfer countdown to all game modes ([`39c461b`](https://github.com/abc013/WarriorsSnuggery/commit/39c461b6a394a6b6a1090ff806d72a6021de0630))
+- Improved positioning of tooltips ([`91fa3ac`](https://github.com/abc013/WarriorsSnuggery/commit/91fa3ac857bd92a8306508255a07ebbaa6225492))
+- Added instant victory hotkey ([`a2b33dd`](https://github.com/abc013/WarriorsSnuggery/commit/a2b33dd5591bb87535e75773983316a493f75236))
+- Improved sheet packing algorithm ([`bfea2fc`](https://github.com/abc013/WarriorsSnuggery/commit/bfea2fc30e470acce179db135c2bdcbdfd30f03e))
+- Fixed actor actions and effects ticking in editor ([`a601689`](https://github.com/abc013/WarriorsSnuggery/commit/a60168973fb2c458fdfab341167ef56121eed016))
+
 
 # Release 2.4
 ## Major changes
