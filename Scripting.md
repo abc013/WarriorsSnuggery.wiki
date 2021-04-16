@@ -26,6 +26,11 @@ namespace Mission
 			// Script will be called every tick here
 		}
 
+		public override void OnFinish()
+		{
+			// The script will be called here when the game ends
+		}
+
 		public override void OnWin()
 		{
 			// The script will be called here when the player won
