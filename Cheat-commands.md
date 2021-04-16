@@ -4,7 +4,8 @@ Please note: To enable cheats you have to either run a command line argument (fo
 
 | Name | Hotkey | Description |
 |------|--------|-------------|
-| Kill self | `AltLeft` + `V` | Kills the player immediately. |
+| Victory | `AltLeft` + `C` | Wins the level immediately. |
+| Defeat | `AltLeft` + `V` | Loses the level immediately. |
 | Give health | `AltLeft` + `B` | Gives 100 HP. |
 | Give mana | `AltLeft` + `N` | Gives 100 MP. |
 | Give money | `AltLeft` + `M` | Gives 100 Coins. |
