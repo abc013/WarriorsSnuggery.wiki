@@ -1,5 +1,7 @@
 # Release 2.5 (Current Milestone)
 ## Major changes
+- Added a credits scrren ([`14eaf65`](https://github.com/abc013/WarriorsSnuggery/commit/14eaf655a78ca8ac9f6811e51922f48f3ce1fbd6))
+- Added weather effects ([`6b58847`](https://github.com/abc013/WarriorsSnuggery/commit/6b58847155114a60fea5be3b2d1c6c555211138d))
 ## Minor changes
 - Added ability to disable weapon shadows ([`c390a75`](https://github.com/abc013/WarriorsSnuggery/commit/c390a75de2327514fa25116f53654d9fbbe22d55))
 - Fixed maze noisemaps and add Maze level ([`982e207`](https://github.com/abc013/WarriorsSnuggery/commit/982e207b84c39c7a61efb77e05267a9945181ba7))
@@ -9,6 +11,9 @@
 - Added instant victory hotkey ([`a2b33dd`](https://github.com/abc013/WarriorsSnuggery/commit/a2b33dd5591bb87535e75773983316a493f75236))
 - Improved sheet packing algorithm ([`bfea2fc`](https://github.com/abc013/WarriorsSnuggery/commit/bfea2fc30e470acce179db135c2bdcbdfd30f03e))
 - Fixed actor actions and effects ticking in editor ([`a601689`](https://github.com/abc013/WarriorsSnuggery/commit/a60168973fb2c458fdfab341167ef56121eed016))
+- Display rasterized position in editor while rasterization is active ([`f9bcf91`](https://github.com/abc013/WarriorsSnuggery/commit/f9bcf91cecefdbb9932d49ba9d63c69db942d7a9))
+- Added sounds for effects ([`2e51f8e`](https://github.com/abc013/WarriorsSnuggery/commit/2e51f8e16bdceec12b49fff97217e9d3cf58b57c))
+- Hugely improve memory usage on startup ([`7c44f16`](https://github.com/abc013/WarriorsSnuggery/commit/7c44f16518c83769d7b68435df615d3c4506b831))
 
 
 # Release 2.4
