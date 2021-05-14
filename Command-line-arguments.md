@@ -10,6 +10,7 @@ The command line arguments are mainly for testing purposes.
 | `-use-piece <piece>` | loads a piece as map type. This argument superseeds the `-map-type` argument. |
 | `-no-shroud` | disables shroud checks on all maps. |
 | `-enable-cheats` | enables the cheat hotkeys. |
+| `-disable-scripts` | disables all map scripts. |
 
 ## Running with command line arguments (Windows)
 
