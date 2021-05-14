@@ -2,6 +2,8 @@
 ## Major changes
 - Added a credits screen ([`14eaf65`](https://github.com/abc013/WarriorsSnuggery/commit/14eaf655a78ca8ac9f6811e51922f48f3ce1fbd6))
 - Added weather effects ([`6b58847`](https://github.com/abc013/WarriorsSnuggery/commit/6b58847155114a60fea5be3b2d1c6c555211138d))
+- Added spell/actor activation keys, using the keyboard numbers ([`3e6157f`](https://github.com/abc013/WarriorsSnuggery/commit/3e6157f99ceb476682fb3fe9e4d6b12c31b7cb64))
+- Added multiple life support and a life shop ([`c02108d`](https://github.com/abc013/WarriorsSnuggery/commit/c02108dca28f0f4ef80717d8ff2d74839b5f7bb9), [`d86da3d`](https://github.com/abc013/WarriorsSnuggery/commit/d86da3d0202bd7c728fc159f79203ce5b89e9fa4), [`0e5d47d`](https://github.com/abc013/WarriorsSnuggery/commit/0e5d47d4e6c619f1ef5a8545480155597a35fc7f))
 ## Minor changes
 - Added ability to disable weapon shadows ([`c390a75`](https://github.com/abc013/WarriorsSnuggery/commit/c390a75de2327514fa25116f53654d9fbbe22d55))
 - Fixed maze noisemaps and add Maze level ([`982e207`](https://github.com/abc013/WarriorsSnuggery/commit/982e207b84c39c7a61efb77e05267a9945181ba7))
@@ -14,7 +16,12 @@
 - Display rasterized position in editor while rasterization is active ([`f9bcf91`](https://github.com/abc013/WarriorsSnuggery/commit/f9bcf91cecefdbb9932d49ba9d63c69db942d7a9))
 - Added sounds for effects ([`2e51f8e`](https://github.com/abc013/WarriorsSnuggery/commit/2e51f8e16bdceec12b49fff97217e9d3cf58b57c))
 - Hugely improved memory usage on startup ([`7c44f16`](https://github.com/abc013/WarriorsSnuggery/commit/7c44f16518c83769d7b68435df615d3c4506b831))
-
+- Fixed transparency view not working correctly in editor ([`336f030`](https://github.com/abc013/WarriorsSnuggery/commit/336f0308253d69836b16c5061ce027691fee649e))
+- Prevent saving over the default save ([`3eee9e0`](https://github.com/abc013/WarriorsSnuggery/commit/3eee9e0e7c6b6a0540d60de1d867def6b3ff6a08))
+- Updated the water texture ([`749a917`](https://github.com/abc013/WarriorsSnuggery/commit/749a917a1264a8770972f2c37ef4022d48e777b7))
+- Added a command line argument to enable scripts ([`f931815`](https://github.com/abc013/WarriorsSnuggery/commit/f93181529489fd4ae4015436dfcd9fcc3fcdc88b))
+- Updated and unified perf and debug logs into one ([`a5d9392`](https://github.com/abc013/WarriorsSnuggery/commit/a5d93925f1f9ed781d0748a96424c131520d9877))
+- Implemented thread sleeping for improved CPU usage, disabled by default because of possible lag ([`df200fa`](https://github.com/abc013/WarriorsSnuggery/commit/df200fad706c35eaba4b04a2c7a2e0f30a15d85b))
 
 # Release 2.4
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.4)
