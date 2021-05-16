@@ -1,5 +1,8 @@
+_!!! parts of this guide are outdated. This guide was written for Release 2.1. !!!_
 # Introduction
 Welcome to the modding guide of Warrior’s Snuggery. In here, you will find a brief summary of modding and how to do it. Please notice that most knowledge will come by doing practice, not by reading this guide. That’s why it does not investigate every feature but only the basics.
+
+Furthermore, please note that currently, with every new version modded rules will probably break.
 
 ## Quick oversight
 Basically the most parts of the game can be changed. The following table depicts the different aspects of the game and where to find their definitions.
