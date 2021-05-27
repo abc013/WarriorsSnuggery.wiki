@@ -11,6 +11,7 @@ The command line arguments are mainly for testing purposes.
 | `-no-shroud` | disables shroud checks on all maps. |
 | `-enable-cheats` | enables the cheat hotkeys. |
 | `-disable-scripts` | disables all map scripts. |
+| `-only-load` | exits the game immediately after loading. |
 
 ## Running with command line arguments (Windows)
 
