@@ -4,6 +4,7 @@
 - Added weather effects ([`6b58847`](https://github.com/abc013/WarriorsSnuggery/commit/6b58847155114a60fea5be3b2d1c6c555211138d))
 - Added spell/actor activation keys, using the keyboard numbers ([`3e6157f`](https://github.com/abc013/WarriorsSnuggery/commit/3e6157f99ceb476682fb3fe9e4d6b12c31b7cb64))
 - Added multiple life support and a life shop ([`c02108d`](https://github.com/abc013/WarriorsSnuggery/commit/c02108dca28f0f4ef80717d8ff2d74839b5f7bb9), [`d86da3d`](https://github.com/abc013/WarriorsSnuggery/commit/d86da3d0202bd7c728fc159f79203ce5b89e9fa4), [`0e5d47d`](https://github.com/abc013/WarriorsSnuggery/commit/0e5d47d4e6c619f1ef5a8545480155597a35fc7f))
+- Added ability to inherit from node trees and to remove specific nodes via using a `-` in front of it. This process will be explained detailled in the wiki ([`fde01d5`](https://github.com/abc013/WarriorsSnuggery/commit/fde01d5bd81d9416057b6d6f7e4b0a3a045bf59c))
 ## Minor changes
 - Added ability to disable weapon shadows ([`c390a75`](https://github.com/abc013/WarriorsSnuggery/commit/c390a75de2327514fa25116f53654d9fbbe22d55))
 - Fixed maze noisemaps and add Maze level ([`982e207`](https://github.com/abc013/WarriorsSnuggery/commit/982e207b84c39c7a61efb77e05267a9945181ba7))
@@ -22,6 +23,11 @@
 - Added a command line argument to enable scripts ([`f931815`](https://github.com/abc013/WarriorsSnuggery/commit/f93181529489fd4ae4015436dfcd9fcc3fcdc88b))
 - Updated and unified perf and debug logs into one ([`a5d9392`](https://github.com/abc013/WarriorsSnuggery/commit/a5d93925f1f9ed781d0748a96424c131520d9877))
 - Implemented thread sleeping for improved CPU usage, disabled by default because of possible lag ([`df200fa`](https://github.com/abc013/WarriorsSnuggery/commit/df200fad706c35eaba4b04a2c7a2e0f30a15d85b))
+- Replaced the old 'Papyrus' font with a new one called 'Adventurer' made by Brian J Smith ([`efa3d6b`](https://github.com/abc013/WarriorsSnuggery/commit/efa3d6b3b13ed40e6c189502514a9f044e1fc6d0))
+- Prioritize `AND` before `OR` operations in conditions ([`aba0411`](https://github.com/abc013/WarriorsSnuggery/commit/aba041126acf1bf541219e7b8d7aa1331ab59c1e))
+- Refactored text offset and scale calculations to improve display but also downscale all texts by factor 2 ([`863d3c0`](https://github.com/abc013/WarriorsSnuggery/commit/863d3c090f8d98185a9fa795c779662234bc5665))
+- Added additional 'Specification' for all rule nodes. This will be explained detailled in the wiki ([`49bf83d`](https://github.com/abc013/WarriorsSnuggery/commit/49bf83d8f6e15c423c97e015abe7e365e912a81a))
+- Enabled GitHub Actions to check commits and possibly publish builds if requested ([`8b18a91`](https://github.com/abc013/WarriorsSnuggery/commit/8b18a91f4ba6b392ccd314e641de4b8cfc26912d) and following)
 
 # Release 2.4
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.4)
