@@ -5,6 +5,7 @@
 - Added spell/actor activation keys, using the keyboard numbers ([`3e6157f`](https://github.com/abc013/WarriorsSnuggery/commit/3e6157f99ceb476682fb3fe9e4d6b12c31b7cb64))
 - Added multiple life support and a life shop ([`c02108d`](https://github.com/abc013/WarriorsSnuggery/commit/c02108dca28f0f4ef80717d8ff2d74839b5f7bb9), [`d86da3d`](https://github.com/abc013/WarriorsSnuggery/commit/d86da3d0202bd7c728fc159f79203ce5b89e9fa4), [`0e5d47d`](https://github.com/abc013/WarriorsSnuggery/commit/0e5d47d4e6c619f1ef5a8545480155597a35fc7f))
 - Added ability to inherit from node trees and to remove specific nodes via using a `-` in front of it. This process will be explained detailled in the wiki ([`fde01d5`](https://github.com/abc013/WarriorsSnuggery/commit/fde01d5bd81d9416057b6d6f7e4b0a3a045bf59c))
+- Added messages for story elements ([`1881052`](https://github.com/abc013/WarriorsSnuggery/commit/1881052ebfe9282218d0d109b9aa374c76677a0a))
 ## Minor changes
 - Added ability to disable weapon shadows ([`c390a75`](https://github.com/abc013/WarriorsSnuggery/commit/c390a75de2327514fa25116f53654d9fbbe22d55))
 - Fixed maze noisemaps and add Maze level ([`982e207`](https://github.com/abc013/WarriorsSnuggery/commit/982e207b84c39c7a61efb77e05267a9945181ba7))
@@ -28,6 +29,9 @@
 - Refactored text offset and scale calculations to improve display but also downscale all texts by factor 2 ([`863d3c0`](https://github.com/abc013/WarriorsSnuggery/commit/863d3c090f8d98185a9fa795c779662234bc5665))
 - Added additional 'Specification' for all rule nodes. This will be explained detailled in the wiki ([`49bf83d`](https://github.com/abc013/WarriorsSnuggery/commit/49bf83d8f6e15c423c97e015abe7e365e912a81a))
 - Enabled GitHub Actions to check commits and possibly publish builds if requested ([`8b18a91`](https://github.com/abc013/WarriorsSnuggery/commit/8b18a91f4ba6b392ccd314e641de4b8cfc26912d) and following)
+- Reworked actions to be more robust and added `start_move` and `end_move` actions ([`cf28bda`](https://github.com/abc013/WarriorsSnuggery/commit/cf28bdaacac4e3c3bdedc2e8fdf0b8b43624d3f7), [`6b2933b`](https://github.com/abc013/WarriorsSnuggery/commit/6b2933be2aedc187c8822d31a8c356c00d7c1c2c), [`ed3abf6`](https://github.com/abc013/WarriorsSnuggery/commit/ed3abf619a347381d9c38e1413e5ff53dd3d1726), [`06d6823`](https://github.com/abc013/WarriorsSnuggery/commit/06d682338d9bca91cf1fd072c4af8274c8997ab3))
+- Added inset terrain borders and terrain-based patrol spawn denial ([`cbd981c`](https://github.com/abc013/WarriorsSnuggery/commit/cbd981cc20ee3a7aaedd4e5f3d89af44012ba45d))
+- Slightly improve graphics performance ([`2d04d66`](https://github.com/abc013/WarriorsSnuggery/commit/2d04d661206d6386635d3ae66b09587f95b3067c))
 
 # Release 2.4
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.4)
