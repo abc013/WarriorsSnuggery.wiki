@@ -1,4 +1,9 @@
-# Release 2.5 (Current Milestone)
+# Release 2.6 (Current Milestone)
+## Major changes
+## Minor changes
+
+# Release 2.5
+### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.5)
 ## Major changes
 - Added a credits screen ([`14eaf65`](https://github.com/abc013/WarriorsSnuggery/commit/14eaf655a78ca8ac9f6811e51922f48f3ce1fbd6))
 - Added weather effects ([`6b58847`](https://github.com/abc013/WarriorsSnuggery/commit/6b58847155114a60fea5be3b2d1c6c555211138d))
