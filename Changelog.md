@@ -31,7 +31,9 @@
 - Enabled GitHub Actions to check commits and possibly publish builds if requested ([`8b18a91`](https://github.com/abc013/WarriorsSnuggery/commit/8b18a91f4ba6b392ccd314e641de4b8cfc26912d) and following)
 - Reworked actions to be more robust and added `start_move` and `end_move` actions ([`cf28bda`](https://github.com/abc013/WarriorsSnuggery/commit/cf28bdaacac4e3c3bdedc2e8fdf0b8b43624d3f7), [`6b2933b`](https://github.com/abc013/WarriorsSnuggery/commit/6b2933be2aedc187c8822d31a8c356c00d7c1c2c), [`ed3abf6`](https://github.com/abc013/WarriorsSnuggery/commit/ed3abf619a347381d9c38e1413e5ff53dd3d1726), [`06d6823`](https://github.com/abc013/WarriorsSnuggery/commit/06d682338d9bca91cf1fd072c4af8274c8997ab3))
 - Added inset terrain borders and terrain-based patrol spawn denial ([`cbd981c`](https://github.com/abc013/WarriorsSnuggery/commit/cbd981cc20ee3a7aaedd4e5f3d89af44012ba45d))
-- Slightly improve graphics performance ([`2d04d66`](https://github.com/abc013/WarriorsSnuggery/commit/2d04d661206d6386635d3ae66b09587f95b3067c))
+- Slightly improved graphics performance ([`2d04d66`](https://github.com/abc013/WarriorsSnuggery/commit/2d04d661206d6386635d3ae66b09587f95b3067c))
+- Improved list selection and hover visibility ([`6c7724e`](https://github.com/abc013/WarriorsSnuggery/commit/6c7724e909ba7ee0afd20367e7735ed138725a42), [`7d3d19e`](https://github.com/abc013/WarriorsSnuggery/commit/7d3d19eec287b56f8e3f3c53ebe4c94c38328aba), [`5b1597e`](https://github.com/abc013/WarriorsSnuggery/commit/5b1597e4e37929e81d0be700dfc1f7e931adaf64))
+- Improved visibility of spell duration ([`7a6761a`](https://github.com/abc013/WarriorsSnuggery/commit/7a6761a22d577495903bdcf006c9a8b261ed92a6))
 
 # Release 2.4
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.4)
