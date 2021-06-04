@@ -3,8 +3,8 @@
 ## About the game
 _!!! The game and especially its storyline is under development. Some of the aspects mentioned here have not been implemented yet !!!_
 > Warrior's Snuggery is a pixelart top-view shooter about a shapeshifter trying to free the overworld from other bad creatures, such as slimes. Therefore, the shapeshifter fights through different levels, battling with bosses and coming to the person that controls it all. During the game, new spells and creatures can be unlocked and trophies can be collected. The game environment is destructible in large parts and basically every piece ingame can be modded.
-## Current version: Release 2.4
-[Download on Github](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.4)
+## Current version: Release 2.5
+[Download on Github](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.5)
 ## Building WS
 [Please visit the readme](https://github.com/abc013/WarriorsSnuggery/blob/master/README.md).
 ## Bugs and Crashes
