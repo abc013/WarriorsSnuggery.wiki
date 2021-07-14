@@ -1,6 +1,20 @@
 # Release 2.6 (Current Milestone)
 ## Major changes
+- Added a pathfinder which improves bot behavior when following the player ([`b8fa040`](https://github.com/abc013/WarriorsSnuggery/commit/b8fa0405f7c13ff2a54fe3cf4e6864e5f7dcd36f))
+- Improved bot behaviors ([`b349bdd`](https://github.com/abc013/WarriorsSnuggery/commit/b349bdd96cffcbcdaf022b8d631e98d046080fcd))
 ## Minor changes
+- Allow manual lifting and lowering of flying characters only in developermode ([`0ef2805`](https://github.com/abc013/WarriorsSnuggery/commit/0ef28055aba1b882ef7be4dd5701dc922722c136))
+- Set default zoom state to 12 (Before: 16, which was a bit further away) ([`9a47ad6`](https://github.com/abc013/WarriorsSnuggery/commit/9a47ad6fbda600f095e9a28b8fb0102146677ab4))
+- Changed camera zoom key to `tab` ([`5bf291d`](https://github.com/abc013/WarriorsSnuggery/commit/5bf291da8a766e5413b6f444e889bf731c79f37c))
+- Added support for variable wall texture sizes ([`78cf607`](https://github.com/abc013/WarriorsSnuggery/commit/78cf60776a963fc0ecf17d0fb4cb3f6a511f35bc))
+- Renamed some wall attributes to be more straight-forward ([`c22520e`](https://github.com/abc013/WarriorsSnuggery/commit/c22520e9cbefc08d390945a1ecc60f6784c675d4))
+- Separate `BotPart` options from the `WorldPart` ([`5836b2a`](https://github.com/abc013/WarriorsSnuggery/commit/5836b2aecf112c3f574dba4eeb0654c6cf80f511))
+- Moved `Targetable` out of `WorldPart` into its own part, `TargetablePart` ([`0a1f953`](https://github.com/abc013/WarriorsSnuggery/commit/0a1f9537876653994d236a9e5be0ba9f4c5a6939))
+- Moved `PlayerSwitchActor` out of `WorldPart` to `PlayablePart` ([`cc221c8`](https://github.com/abc013/WarriorsSnuggery/commit/cc221c824956ca932d0faad7a7213f222cfb1e1a))
+- Moved `Height` options out of `WorldPart` into its own part, `HoverPart` ([`4733c05`](https://github.com/abc013/WarriorsSnuggery/commit/4733c05c085b720b63e8e3a44003107bdded2569))
+- Moved `IdleSound` out of `WorldPart` into its own part, `IdleSoundPart` ([`3224859`](https://github.com/abc013/WarriorsSnuggery/commit/32248593502f448251a30c8d222c69596c1d213a))
+- Fixed missing program cleanup when exiting the program via the close button ([`0852930`](https://github.com/abc013/WarriorsSnuggery/commit/08529303ccef32eb9f281bc78231454991c20b4b))
+
 
 # Release 2.5
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.5)
