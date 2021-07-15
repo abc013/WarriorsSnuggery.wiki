@@ -1,7 +1,8 @@
 # Release 2.6 (Current Milestone)
 ## Major changes
-- Added a pathfinder which improves bot behavior when following the player ([`b8fa040`](https://github.com/abc013/WarriorsSnuggery/commit/b8fa0405f7c13ff2a54fe3cf4e6864e5f7dcd36f))
+- Added a pathfinder which improves bot behavior when following the player ([`b8fa040`](https://github.com/abc013/WarriorsSnuggery/commit/b8fa0405f7c13ff2a54fe3cf4e6864e5f7dcd36f), [`1e361a4`](https://github.com/abc013/WarriorsSnuggery/commit/1e361a4eb7d59952f4cc3b9b4e519c1e08632c0a))
 - Improved bot behaviors ([`b349bdd`](https://github.com/abc013/WarriorsSnuggery/commit/b349bdd96cffcbcdaf022b8d631e98d046080fcd))
+- Added new music and playback system which plays intense music during battle ([`50e5327`](https://github.com/abc013/WarriorsSnuggery/commit/50e5327c37095532d4b108ca2fa39dc45ff9f293), [`467d0cc`](https://github.com/abc013/WarriorsSnuggery/commit/467d0cc421c9e4a38ccaf35ecbe492de51fcda50), [`4b21549`](https://github.com/abc013/WarriorsSnuggery/commit/4b21549525509dc07868f88155a372fc8cfbcbe3), [`5064a02`](https://github.com/abc013/WarriorsSnuggery/commit/5064a028b99d44ebc93c2a54500dd24424490ef7), [`01dfce9`](https://github.com/abc013/WarriorsSnuggery/commit/01dfce988080c2fba5080925bfeaa1dcd0c00bdb), [`5d78294`](https://github.com/abc013/WarriorsSnuggery/commit/5d782946560a84e773bca141ce04da6599f7565c), [`630cf98`](https://github.com/abc013/WarriorsSnuggery/commit/630cf987dd42ace8e528d8f557099f3737b4465c))
 ## Minor changes
 - Allow manual lifting and lowering of flying characters only in developermode ([`0ef2805`](https://github.com/abc013/WarriorsSnuggery/commit/0ef28055aba1b882ef7be4dd5701dc922722c136))
 - Set default zoom state to 12 (Before: 16, which was a bit further away) ([`9a47ad6`](https://github.com/abc013/WarriorsSnuggery/commit/9a47ad6fbda600f095e9a28b8fb0102146677ab4))
@@ -14,7 +15,12 @@
 - Moved `Height` options out of `WorldPart` into its own part, `HoverPart` ([`4733c05`](https://github.com/abc013/WarriorsSnuggery/commit/4733c05c085b720b63e8e3a44003107bdded2569))
 - Moved `IdleSound` out of `WorldPart` into its own part, `IdleSoundPart` ([`3224859`](https://github.com/abc013/WarriorsSnuggery/commit/32248593502f448251a30c8d222c69596c1d213a))
 - Fixed missing program cleanup when exiting the program via the close button ([`0852930`](https://github.com/abc013/WarriorsSnuggery/commit/08529303ccef32eb9f281bc78231454991c20b4b))
-
+- Added separate height acceleration parameter to `ForceWarhead` ([`0fd4bbb`](https://github.com/abc013/WarriorsSnuggery/commit/0fd4bbb8547ce677eb8b5d4429e01323530161da))
+- Fixed editor actor team textbox not working ([`a744533`](https://github.com/abc013/WarriorsSnuggery/commit/a744533060143d07fb066cf754919ae0cbd036a0))
+- Reworked movement, split `Mobility` into `Mobile` and `Motor` and added friction ([`ac6e89b`](https://github.com/abc013/WarriorsSnuggery/commit/ac6e89b6e30d7b1ca2a17f836c1b5f15dc4834f3), [`a42c192`](https://github.com/abc013/WarriorsSnuggery/commit/a42c192f5ba20e0e00b17098b6dfccfea3dd9037), [`d9542da`](https://github.com/abc013/WarriorsSnuggery/commit/d9542daf2ae41fac518e1c1fb33d5b26124d06da), [`fc18526`](https://github.com/abc013/WarriorsSnuggery/commit/fc185261f935fb1659c70e27c2c3f5c4a7f30118))
+- Added possibility to block terrain overlaps with walls ([`10eeba7`](https://github.com/abc013/WarriorsSnuggery/commit/10eeba70481b27897580777fc4a9e3824f1a412e))
+- Give patrol spawning more selectable spots ([`1288604`](https://github.com/abc013/WarriorsSnuggery/commit/1288604b600a71c38bb0df0109c1b934432195f9))
+- Slightly improve default and start screen UI ([`aec9144`](https://github.com/abc013/WarriorsSnuggery/commit/aec914461004b923b1ba1cd6af89e04d5200dff6), [`07c0c95`](https://github.com/abc013/WarriorsSnuggery/commit/07c0c956832c7667a45b8d6a1d58b2dfd582a223))
 
 # Release 2.5
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.5)
