@@ -1,4 +1,8 @@
-# Release 2.6 (Current Milestone)
+# Release 2.7 (Current Milestone)
+## Major changes
+## Minor changes
+# Release 2.6
+### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.6)
 ## Major changes
 - Added a pathfinder which improves bot behavior when following the player ([`b8fa040`](https://github.com/abc013/WarriorsSnuggery/commit/b8fa0405f7c13ff2a54fe3cf4e6864e5f7dcd36f), [`1e361a4`](https://github.com/abc013/WarriorsSnuggery/commit/1e361a4eb7d59952f4cc3b9b4e519c1e08632c0a), [`06e0c50`](https://github.com/abc013/WarriorsSnuggery/commit/06e0c50e6af82a6f5fa2b2a9ec31f1ba4e85ca28), [`6e4edef`](https://github.com/abc013/WarriorsSnuggery/commit/6e4edef09eb526b1adce1ad81cc77872a6fa907d))
 - Improved bot behaviors ([`b349bdd`](https://github.com/abc013/WarriorsSnuggery/commit/b349bdd96cffcbcdaf022b8d631e98d046080fcd), [`2a2e970`](https://github.com/abc013/WarriorsSnuggery/commit/2a2e970e44043fd5d7327c63454a9f5fafc057bd))
