@@ -5,6 +5,7 @@
 - Added new music and playback system which plays intense music during battle ([`50e5327`](https://github.com/abc013/WarriorsSnuggery/commit/50e5327c37095532d4b108ca2fa39dc45ff9f293), [`467d0cc`](https://github.com/abc013/WarriorsSnuggery/commit/467d0cc421c9e4a38ccaf35ecbe492de51fcda50), [`4b21549`](https://github.com/abc013/WarriorsSnuggery/commit/4b21549525509dc07868f88155a372fc8cfbcbe3), [`5064a02`](https://github.com/abc013/WarriorsSnuggery/commit/5064a028b99d44ebc93c2a54500dd24424490ef7), [`01dfce9`](https://github.com/abc013/WarriorsSnuggery/commit/01dfce988080c2fba5080925bfeaa1dcd0c00bdb), [`5d78294`](https://github.com/abc013/WarriorsSnuggery/commit/5d782946560a84e773bca141ce04da6599f7565c), [`630cf98`](https://github.com/abc013/WarriorsSnuggery/commit/630cf987dd42ace8e528d8f557099f3737b4465c))
 - Added the Ninja ([`00d56b1`](https://github.com/abc013/WarriorsSnuggery/commit/00d56b1864a05d4d35e3b32c1d13599e2134306f))
 - Upgrade framework to .NET 6 ([`08ddc45`](https://github.com/abc013/WarriorsSnuggery/commit/08ddc456811de880f0e99a5127824f89bebcf392), [`16adb1ad`](https://github.com/abc013/WarriorsSnuggery/commit/16adb1ad4e92361edc8d910e438df5fc41e72a4c))
+- Added 4 brand new tutorials ([`696d5ee`](https://github.com/abc013/WarriorsSnuggery/commit/696d5ee55427adf1c1fa187f6d86fd3fd7768c7e))
 ## Minor changes
 - Allow manual lifting and lowering of flying characters only in developermode ([`0ef2805`](https://github.com/abc013/WarriorsSnuggery/commit/0ef28055aba1b882ef7be4dd5701dc922722c136))
 - Set default zoom state to 12 (Before: 16, which was a bit further away) ([`9a47ad6`](https://github.com/abc013/WarriorsSnuggery/commit/9a47ad6fbda600f095e9a28b8fb0102146677ab4))
@@ -48,6 +49,10 @@
 - Added an `IncreaseLevel` Modifier to `PortalPart` ([`d96a11e`](https://github.com/abc013/WarriorsSnuggery/commit/d96a11e444cd35f76fc559abfcf1305599c927ab))
 - Added rectangular shroud reveal function for scripts ([`8a8c327`](https://github.com/abc013/WarriorsSnuggery/commit/8a8c3272b0523ead50630902a3b2de6a98821b9d))
 - Added soulless bot behavior primarily for scripts ([`cf35ff8`](https://github.com/abc013/WarriorsSnuggery/commit/cf35ff8ab4cf27c881d69c67692a0e307d593339))
+- Show `MissionText` only in `Campaign` and `Normal` gamemode ([`b4169db`](https://github.com/abc013/WarriorsSnuggery/commit/b4169db200ff384c4dc8ecaec9a61db7652aca5a))
+- Display a "shielded" text instead of inflicted damage when an actor with a shield gets attacked ([`21984e8`](https://github.com/abc013/WarriorsSnuggery/commit/21984e89a68d2e32af32a0a7d1e8d33c9b0ba4d3))
+- Added another wall type, the iron fence ([`a48bb78`](https://github.com/abc013/WarriorsSnuggery/commit/a48bb7838386acbc284745051d0ab9c12c41e6b0))
+- Fix crash when closing the game via the OS close button ([`6a0d2f7`](https://github.com/abc013/WarriorsSnuggery/commit/6a0d2f700cbdc1f24cbaabb9b1d3b495486c5ec9))
 
 # Release 2.5
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.5)
