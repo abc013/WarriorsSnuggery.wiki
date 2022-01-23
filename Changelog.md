@@ -25,7 +25,7 @@
 - Give patrol spawning more selectable spots ([`1288604`](https://github.com/abc013/WarriorsSnuggery/commit/1288604b600a71c38bb0df0109c1b934432195f9))
 - Slightly improve default and start screen UI ([`aec9144`](https://github.com/abc013/WarriorsSnuggery/commit/aec914461004b923b1ba1cd6af89e04d5200dff6), [`07c0c95`](https://github.com/abc013/WarriorsSnuggery/commit/07c0c956832c7667a45b8d6a1d58b2dfd582a223))
 - Add glowing border to list selection decoration ([`5dc887e`](https://github.com/abc013/WarriorsSnuggery/commit/5dc887e47c68e4459bb0d608df6402903fefa6d8))
-- Add various activation methods for effects ([`9bbaebb`](https://github.com/abc013/WarriorsSnuggery/commit/9bbaebb763dd78b4d646a35687fdcfa43855afc4), [`b590b5b`](https://github.com/abc013/WarriorsSnuggery/commit/b590b5bbff4b9d54628c48ae01534be3ee30f1cb), [`c154184`](https://github.com/abc013/WarriorsSnuggery/commit/c1541842ad9ba02a49416bf2afd229e2c8cbbb1b))
+- Add various activation methods for effects and use them ([`9bbaebb`](https://github.com/abc013/WarriorsSnuggery/commit/9bbaebb763dd78b4d646a35687fdcfa43855afc4), [`b590b5b`](https://github.com/abc013/WarriorsSnuggery/commit/b590b5bbff4b9d54628c48ae01534be3ee30f1cb), [`c154184`](https://github.com/abc013/WarriorsSnuggery/commit/c1541842ad9ba02a49416bf2afd229e2c8cbbb1b), [`35fc597`](https://github.com/abc013/WarriorsSnuggery/commit/35fc5970bdb1f9ad5462aea6b196a19ba904285c))
 - Improved spell descriptions ([`efce669`](https://github.com/abc013/WarriorsSnuggery/commit/efce66994257beb370cb443626d806fcb6f02802))
 - Added ability to invert mouse scroll direction ([`5a650c9`](https://github.com/abc013/WarriorsSnuggery/commit/5a650c9214f38339e4614f4afd79a9991483202e))
 - Fixed crash if no audio device has been found ([`86d7fa0`](https://github.com/abc013/WarriorsSnuggery/commit/86d7fa0fb0b9a952822f43f5a64333e91d0b017a))
@@ -53,6 +53,7 @@
 - Display a "shielded" text instead of inflicted damage when an actor with a shield gets attacked ([`21984e8`](https://github.com/abc013/WarriorsSnuggery/commit/21984e89a68d2e32af32a0a7d1e8d33c9b0ba4d3))
 - Added another wall type, the iron fence ([`a48bb78`](https://github.com/abc013/WarriorsSnuggery/commit/a48bb7838386acbc284745051d0ab9c12c41e6b0))
 - Fix crash when closing the game via the OS close button ([`6a0d2f7`](https://github.com/abc013/WarriorsSnuggery/commit/6a0d2f700cbdc1f24cbaabb9b1d3b495486c5ec9))
+- Place mana sources across various pieces ([`39e56df`](https://github.com/abc013/WarriorsSnuggery/commit/39e56df19dd08dd8dc64792199aec0d9856758ac))
 
 # Release 2.5
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.5)
