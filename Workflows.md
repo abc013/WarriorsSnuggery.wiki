@@ -8,5 +8,5 @@
 ## Upgrading to new .NET version
 1. Upgrade to new .NET Version
 2. Update `Readme` accordingly
-3. Make sure to also update all `PublishProfile`s
+3. Make sure to also update all `PublishProfile`s (both in `WarriorsSnuggery.Game` and `WarriorsSnuggery.Docs`)
 4. Make sure building and publishing still works
