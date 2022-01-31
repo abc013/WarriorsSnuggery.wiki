@@ -10,3 +10,4 @@
 2. Update `Readme` accordingly
 3. Make sure to also update all `PublishProfile`s (both in `WarriorsSnuggery.Game` and `WarriorsSnuggery.Docs`)
 4. Make sure building and publishing still works
+5. Update the GitHub Actions Workflows
