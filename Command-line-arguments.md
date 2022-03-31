@@ -11,11 +11,16 @@ The command line arguments are mainly for testing purposes.
 | `-no-shroud` | disables shroud checks on all maps. |
 | `-enable-cheats` | enables the cheat hotkeys. |
 | `-disable-scripts` | disables all map scripts. |
+| `-reload-scripts` | force reloads map script every time the map is switched. This is useful for scripting. |
 | `-only-load` | exits the game immediately after loading. |
 
-## Running with command line arguments (Windows)
+## Running with command line arguments
 
 To run command line arguments, open the console and navigate into the Warrior's Snuggery directory. Then, run the program from there with the chosen arguments, e.g.:
-```sh
+```powershell
 > WarriorsSnuggery.exe -no-fullscreen -editor -map-type plains
+```
+or, using the `dotnet` command, e.g.:
+```powershell
+> dotnet WarriorsSnuggery.dll -no-fullscreen -no-shroud -reload-scripts
 ```
