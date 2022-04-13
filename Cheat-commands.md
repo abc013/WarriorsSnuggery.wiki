@@ -12,5 +12,6 @@ Please note: To enable cheats you have to either run a command line argument (fo
 | Show perf info | `AltLeft` + `,` | Shows the performance information window. |
 | Reveal all shroud | `AltLeft` + `.` | Reveals all shroud. |
 | Toggle Editor | `AltLeft` + `X` | Toggles from normal mode to map editor and vice versa. |
+| Reload Map | `AltLeft` + `R` | Quickly saves the game to the `temp` savegame and reloads it. |
 
 For more options such as starting with all tech unlocked, please visit the [[command line arguments]] section.
