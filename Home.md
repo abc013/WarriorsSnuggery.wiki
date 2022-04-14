@@ -1,8 +1,11 @@
 ![logo](https://i.imgur.com/Is8gUOz.png)
 # Welcome!
 ## About the game
-_!!! The game and especially its storyline is under development. Some of the aspects mentioned here have not been implemented yet !!!_
-> Warrior's Snuggery is a pixelart top-view shooter about a shapeshifter trying to free the overworld from other bad creatures, such as slimes. Therefore, the shapeshifter fights through different levels, battling with bosses and coming to the person that controls it all. During the game, new spells and creatures can be unlocked and trophies can be collected. The game environment is destructible in large parts and basically every piece ingame can be modded.
+### The story
+_!!! The story line is not implemented. !!!_
+> Warrior's Snuggery is a pixelart top-view shooter about a shapeshifter trying to free the overworld from other bad creatures. The player fights through different levels, battling with bosses, slowly approaching the one that controls it all. During gameplay, new spells and creatures can be unlocked and trophies are to be collected. Almost every part of the world can be destroyed and the game is completely moddable.
+### Background
+Warrior's Snuggery originally was a tiny experiment to learn about programming, graphics and creating games. However, it developed to a fully moddable game with a lot of features. Every release, new mechanics get added or old ones get improved. If you want to participate, really don't hesitate to ask questions!
 ## Current version: Release 2.6
 [Download on Github](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.6)
 ## Building WS
@@ -11,9 +14,6 @@ _!!! The game and especially its storyline is under development. Some of the asp
 If you are unable to play/compile the game or discovered any bugs, feel free to [open an issue](https://github.com/abc013/WarriorsSnuggery/issues/new)!
 ## Other content
 Please note that this pages are frequently updated to current `master` and mechanics may have changed since last release.
-### Changelog
-The changelog can be viewed [here](https://github.com/abc013/WarriorsSnuggery/wiki/Changelog).
-### Modding guide
-The modding guide is available [here](https://github.com/abc013/WarriorsSnuggery/wiki/Modding-guide). It gives a quick overview of the modding capabilities of the game.
-### Scripting
-A quick setup manual about scripting is located [here](https://github.com/abc013/WarriorsSnuggery/wiki/Scripting).
+### [[Changelog]]
+### [[Modding guide]]
+### [[Scripting]]
