@@ -1,9 +1,5 @@
 <html>
-<head>
-<title>Warrior's Snuggery - Rule Documentation</title>
-</head>
 <body>
-<img src="core/contents/graphics/UI/logo.png" width=100%/>
 <h1 id="Table of Contents"> Table of Contents </h1>
 <hr>
 
@@ -3668,6 +3664,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.5 at 04/14/2022 16:36:29.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.5 at 04/14/2022 16:40:51.</p>
 </body>
 </html>
