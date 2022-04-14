@@ -10,6 +10,8 @@ Warrior's Snuggery originally was a tiny experiment to learn about programming, 
 [Download on Github](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.6)
 ## Building WS
 [Please visit the readme](https://github.com/abc013/WarriorsSnuggery/blob/master/README.md).
+## Future plans
+Please have a look at the [Projects Page](https://github.com/abc013/WarriorsSnuggery/projects)!
 ## Bugs and Crashes
 If you are unable to play/compile the game or discovered any bugs, feel free to [open an issue](https://github.com/abc013/WarriorsSnuggery/issues/new)!
 ## Other content
