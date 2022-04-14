@@ -19,3 +19,13 @@ imaparent=
 	imachild@2=hi
 	imachild@3=hello
 ```
+## Addendum: Packages (alias Mods) and finding files
+Mods are packages that are loaded after the core game files are loaded. One problem is that the game has to know where files referenced by the package or the core game are. Therefore, every package has their own name, which can be used to give the game a clue where to look. In this example, we want to get `myimage` from the package `mypackage`:
+```
+image=mypackage|myimage
+```
+If you leave out the package, the core game assets will be searched for the image. Our generic structure for rules now looks like this (where `[]` means the part in braces is optional):
+```
+<key>[@<specification>]=[[<package>|]<value>]
+```
+Now you might wonder whether you can load assets and rules from other mods as well. Yes, you can! As long as that mod is loaded before yours. The loading order is determined by the sequence of string in the `settings.yaml` and can also be seen in the mod chooser screen.
