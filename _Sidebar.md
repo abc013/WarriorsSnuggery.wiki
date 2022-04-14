@@ -8,6 +8,7 @@
   * [[Conditions]]
   * [[Rules]]
 * [[Scripting]]
+* [[Documentation]]
 ***
 * [[Cheat commands]]
 * [[Command line arguments]]
