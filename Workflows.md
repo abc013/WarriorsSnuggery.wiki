@@ -1,10 +1,11 @@
 # Workflows
 ## Creating a new Release
 1. Update the release number in the `settings.cs`
-2. Draft a release containing the binaries for `windows`, `linux` and `mac`
-3. Make sure the [[Changelog]] is up to date
-4. Update wiki [[Home]] accordingly
-5. Publish!
+2. Update mod package versions
+3. Draft a release containing the binaries for `windows`, `linux` and `mac`
+4. Make sure the [[Changelog]] is up to date
+5. Update wiki [[Home]] accordingly
+6. Publish!
 ## Upgrading to new .NET version
 1. Upgrade to new .NET Version
 2. Update `Readme` accordingly
