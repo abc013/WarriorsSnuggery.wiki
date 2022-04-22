@@ -2807,13 +2807,6 @@ Apart from static attributes, there are also NoiseMaps and Generators. Those are
 </tr>
 
 <tr>
-<td>TerrainGenerationBase</td>
-<td>TerrainGeneratorInfo</td>
-<td>Terrain Generator as basis. Required for the game to function. This is the first generator to be used.</td>
-<td>Not given</td>
-</tr>
-
-<tr>
 <td>Generators</td>
 <td>IMapGeneratorInfo[]</td>
 <td>Generators that determine how the map should look like<br>The generators are used in the order in which they are written, which means from top to bottom.</td>
@@ -2849,13 +2842,6 @@ Apart from static attributes, there are also NoiseMaps and Generators. Those are
 </tr>
 
 <tr>
-<td>IsSave</td>
-<td>Boolean</td>
-<td>Variable used to determine wether this map comes from an save. DO NOT ALTER.</td>
-<td>False</td>
-</tr>
-
-<tr>
 <td>Music</td>
 <td>PackageFile</td>
 <td>Song looping while being in the level.<br>If left empty, music will cycle.</td>
@@ -2865,7 +2851,7 @@ Apart from static attributes, there are also NoiseMaps and Generators. Those are
 <tr>
 <td>IntenseMusic</td>
 <td>PackageFile</td>
-<td>Battle song looping while being low life or in combat.<br>If left empty, there will be no battle music.<br>Warning: do not choose the same song as battle song again. This will crash the game.</td>
+<td>Battle song looping while being low life or in combat.<br>If left empty, there will be no battle music and normal music keeps playing.<br>Warning: do not choose the same song as battle song again. This will crash the game.</td>
 <td>Not given</td>
 </tr>
 </table>
@@ -3664,6 +3650,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.5 at 04/17/2022 09:28:26.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.5 at 04/22/2022 11:41:55.</p>
 </body>
 </html>
