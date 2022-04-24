@@ -371,6 +371,13 @@ Attach this to an actor to make it vulnerable and to have health.<br><br>
 <td>Health when the actor is spawned.</td>
 <td>0</td>
 </tr>
+
+<tr>
+<td>ImmuneToVampirism</td>
+<td>Boolean</td>
+<td>Determines whether damage dealt to this actor can be received by another.</td>
+<td>True</td>
+</tr>
 </table>
 
 
@@ -2080,14 +2087,14 @@ Spawns all particles at one point.<br><br>
 <tr>
 <td>TurnSpeed</td>
 <td>Integer</td>
-<td>Turnspeed of the warhead.</td>
+<td>Turnspeed of the warhead in degrees.</td>
 <td>32</td>
 </tr>
 
 <tr>
 <td>Turbulence</td>
 <td>Integer</td>
-<td>Turbulence to build in.</td>
+<td>Turbulence to build in in degrees.</td>
 <td>0</td>
 </tr>
 </table>
@@ -3487,7 +3494,7 @@ Generator used for generating random flocks of terrain or actors on the map.<br>
 <tr>
 <td>Type</td>
 <td>EffectType</td>
-<td>Available options: NONE, RANGE, INACCURACY, DAMAGE, DAMAGERANGE, COOLDOWN, HEALTH, MANA, SPEED, SHIELD, STUN, INVISIBILITY<br></td>
+<td>Available options: NONE, RANGE, INACCURACY, DAMAGE, DAMAGERANGE, COOLDOWN, HEALTH, VAMPIRISM, MANA, SPEED, SHIELD, STUN, INVISIBILITY<br></td>
 <td>NONE</td>
 </tr>
 
@@ -3650,6 +3657,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.5 at 04/24/2022 19:31:12.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.5 at 04/24/2022 21:08:17.</p>
 </body>
 </html>
