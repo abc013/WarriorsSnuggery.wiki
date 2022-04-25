@@ -1,4 +1,8 @@
-# Release 2.7 (Current Milestone)
+# Release 2.8 (Current Milestone)
+## Major changes
+## Minor changes
+# Release 2.7
+### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.7)
 ## Major changes
 - Added screenshaking for e.g. explosions ([`fe2b2c5`](https://github.com/abc013/WarriorsSnuggery/commit/b8dae00e913ffb39b20821502282b3ce5fe2b2c5))
 - Added "glow-in-the-dark" effects, meaning that sprites aren't affected by global illumination ([`777fb9f`](https://github.com/abc013/WarriorsSnuggery/commit/cb8570f2cabee55b2625c18b638a25690777fb9f), [`a0cb7a0`](https://github.com/abc013/WarriorsSnuggery/commit/9ae00fac7c3cd71d823b7ad1b3abf4314a0cb7a0), [`62b64dd`](https://github.com/abc013/WarriorsSnuggery/commit/6abade951834297282c1483fd8881d39c62b64dd), [`fc788b3`](https://github.com/abc013/WarriorsSnuggery/commit/eb360189eba47a80cfbd1468c6a3ec631fc788b3))
