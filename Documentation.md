@@ -660,7 +660,7 @@ Attach to an actor to open a screen when an actor gets near.<br><br>
 <tr>
 <td>Type</td>
 <td>ScreenType</td>
-<td>Available options: NEW_STORY_GAME, NEW_NORMAL_GAME, SPELL_SHOP, ACTOR_SHOP, LIFE_SHOP, TROPHY_COLLECTION, CREDITS<br></td>
+<td>Available options: NEW_STORY_GAME, NEW_NORMAL_GAME, SPELL_SHOP, ACTOR_SHOP, LIFE_SHOP, TROPHY_COLLECTION, CREDITS, JOIN_NETWORK_GAME<br></td>
 <td>TROPHY_COLLECTION</td>
 </tr>
 
@@ -3657,6 +3657,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 04/25/2022 14:08:15.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 04/30/2022 00:39:14.</p>
 </body>
 </html>
