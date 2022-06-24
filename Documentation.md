@@ -660,7 +660,7 @@ Attach to an actor to open a screen when an actor gets near.<br><br>
 <tr>
 <td>Type</td>
 <td>ScreenType</td>
-<td>Available options: NEW_STORY_GAME, NEW_NORMAL_GAME, SPELL_SHOP, ACTOR_SHOP, LIFE_SHOP, TROPHY_COLLECTION, CREDITS<br></td>
+<td>Available options: NEW_STORY_GAME, NEW_NORMAL_GAME, SPELL_SHOP, ACTOR_SHOP, LIFE_SHOP, TROPHY_COLLECTION, CREDITS, JOIN_NETWORK_GAME<br></td>
 <td>TROPHY_COLLECTION</td>
 </tr>
 
@@ -2472,6 +2472,13 @@ Spawns all particles at one point.<br><br>
 <td>Range steps used for falloff.<br>Defines at which range the falloff points are defined.</td>
 <td>0, 256, 512, 1024, 2048, 3096</td>
 </tr>
+
+<tr>
+<td>ArmorModifiers</td>
+<td>Dictionary`2</td>
+<td>Probabilites for each armor.<br>The higher the value, the more likely it is for the spell to be casted. This value will be multiplied on top of the others.</td>
+<td>System.Collections.Generic.Dictionary`2[System.String,System.Single]</td>
+</tr>
 </table>
 
 
@@ -3657,6 +3664,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 06/20/2022 19:03:17.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 06/24/2022 22:14:58.</p>
 </body>
 </html>
