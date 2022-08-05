@@ -660,7 +660,7 @@ Attach to an actor to open a screen when an actor gets near.<br><br>
 <tr>
 <td>Type</td>
 <td>ScreenType</td>
-<td>Available options: NEW_STORY_GAME, NEW_NORMAL_GAME, SPELL_SHOP, ACTOR_SHOP, LIFE_SHOP, TROPHY_COLLECTION, CREDITS, JOIN_NETWORK_GAME<br></td>
+<td>Available options: NEW_STORY_GAME, NEW_NORMAL_GAME, SPELL_SHOP, ACTOR_SHOP, LIFE_SHOP, TROPHY_COLLECTION, CREDITS<br></td>
 <td>TROPHY_COLLECTION</td>
 </tr>
 
@@ -1478,6 +1478,13 @@ Spawns all particles in an defined area.<br><br>
 <td>Available options: RANDOM, CIRCLE, BOX<br></td>
 <td>RANDOM</td>
 </tr>
+
+<tr>
+<td>InitialVelocity</td>
+<td>CPos</td>
+<td>Initial velocity of the particles.</td>
+<td>0, 0, 0</td>
+</tr>
 </table>
 
 
@@ -1522,6 +1529,13 @@ Spawns all particles in a line.<br><br>
 <td>Integer</td>
 <td>Angle of line in degrees.</td>
 <td>0</td>
+</tr>
+
+<tr>
+<td>InitialVelocity</td>
+<td>CPos</td>
+<td>Initial velocity of the particles.</td>
+<td>0, 0, 0</td>
 </tr>
 </table>
 
@@ -1583,6 +1597,13 @@ Spawns all particles at one point.<br><br>
 <td>Offset</td>
 <td>CPos</td>
 <td>Offset of the spawning point.</td>
+<td>0, 0, 0</td>
+</tr>
+
+<tr>
+<td>InitialVelocity</td>
+<td>CPos</td>
+<td>Initial velocity of the particles.</td>
 <td>0, 0, 0</td>
 </tr>
 </table>
@@ -3664,6 +3685,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 06/24/2022 22:14:58.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 08/05/2022 14:11:40.</p>
 </body>
 </html>
