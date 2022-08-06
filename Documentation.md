@@ -1344,6 +1344,20 @@ Basic information about the object.<br><br>
 <td>Adds this actor the the selection list in the editor.</td>
 <td>True</td>
 </tr>
+
+<tr>
+<td>SpawnDelay</td>
+<td>Integer</td>
+<td>Amount of time to pass until the actor is fully spawned.<br>If you want to have a spawn animation, you need to set this to the desired delay.</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>DespawnDelay</td>
+<td>Integer</td>
+<td>Amount of time to pass until the actor is fully disposed.<br>If you want to have a despawn/death animation, you need to set this to the desired delay.</td>
+<td>0</td>
+</tr>
 </table>
 
 
@@ -3692,6 +3706,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 08/06/2022 03:32:18.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 08/06/2022 08:57:00.</p>
 </body>
 </html>
