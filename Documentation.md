@@ -1781,6 +1781,13 @@ Spawns all particles at one point.<br><br>
 </tr>
 
 <tr>
+<td>BurstCount</td>
+<td>Integer</td>
+<td>Amount of weapons to fire during the attack.</td>
+<td>1</td>
+</tr>
+
+<tr>
 <td>CooldownDelay</td>
 <td>Integer</td>
 <td>Time to wait after the weapon is fired.<br>This parameter has to be set in order to use the EndsAttacking condition.</td>
@@ -3685,6 +3692,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 08/05/2022 14:16:13.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 08/06/2022 01:58:21.</p>
 </body>
 </html>
