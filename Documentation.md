@@ -399,7 +399,7 @@ Allows an actor to hover above the ground.<br><br>
 <tr>
 <td>Height</td>
 <td>Integer</td>
-<td>Height of the actor.<br><i style='color: #d22'>This field must be declared.</i></td>
+<td>Default height of the actor.<br><i style='color: #d22'>This field must be declared.</i></td>
 <td>0</td>
 </tr>
 
@@ -1261,15 +1261,8 @@ Adds a weapon to the object.<br><br>
 <tr>
 <td>Offset</td>
 <td>CPos</td>
-<td>Offset of the shoot point relative to the object's center.</td>
+<td>Offset of the shoot point relative to the object's center.<br>Z-Coordinate will be used for height.</td>
 <td>0, 0, 0</td>
-</tr>
-
-<tr>
-<td>Height</td>
-<td>Integer</td>
-<td>Height of the shoot point.</td>
-<td>0</td>
 </tr>
 
 <tr>
@@ -1391,15 +1384,8 @@ Basic information about the object.<br><br>
 <tr>
 <td>Offset</td>
 <td>CPos</td>
-<td>Offset based of the position of the object the physics are attached to.</td>
+<td>Offset based of the position of the object the physics are attached to.<br>Z-Coordinate is used for height.</td>
 <td>0, 0, 0</td>
-</tr>
-
-<tr>
-<td>HeightOffset</td>
-<td>Integer</td>
-<td>Height offset base of the height of the object the physics are attached to.</td>
-<td>0</td>
 </tr>
 </table>
 
@@ -1494,6 +1480,13 @@ Spawns all particles in an defined area.<br><br>
 </tr>
 
 <tr>
+<td>Offset</td>
+<td>CPos</td>
+<td>Offset of the spawning point.</td>
+<td>0, 0, 0</td>
+</tr>
+
+<tr>
 <td>InitialVelocity</td>
 <td>CPos</td>
 <td>Initial velocity of the particles.</td>
@@ -1543,6 +1536,13 @@ Spawns all particles in a line.<br><br>
 <td>Integer</td>
 <td>Angle of line in degrees.</td>
 <td>0</td>
+</tr>
+
+<tr>
+<td>Offset</td>
+<td>CPos</td>
+<td>Offset of the spawning point.</td>
+<td>0, 0, 0</td>
 </tr>
 
 <tr>
@@ -3706,6 +3706,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 08/06/2022 08:57:00.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 08/09/2022 11:28:44.</p>
 </body>
 </html>
