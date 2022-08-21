@@ -1,6 +1,23 @@
 # Release 2.8 (Current Milestone)
 ## Major changes
+- Implemented weapon bursts ([`f8eaad5`](https://github.com/abc013/WarriorsSnuggery/commit/f8eaad554a4571f56fd6118a740ac322a2636b20), [`f85e3fd`](https://github.com/abc013/WarriorsSnuggery/commit/f85e3fd3088595ee896c57783c2d14777a69436a))
+- Improved and reworked the actions system, now being a bit more robust and allowing for death and spawn sprites ([`9538cbd`](https://github.com/abc013/WarriorsSnuggery/commit/9538cbd7bed7b0304f8efe171a336b118be6c45e), [`80ecfdd`](https://github.com/abc013/WarriorsSnuggery/commit/80ecfdd018c2842c7bb8850b01dd4beb786a9c9e), [`c3c6d633`](https://github.com/abc013/WarriorsSnuggery/commit/c3c6d633b2c666814b76818f8eaac0dcff164925), [`67144ce`](https://github.com/abc013/WarriorsSnuggery/commit/67144ce302b62375955f0d1b454d3e32b852f83a))
+- Improved overall raytracing performance for weapons and movement ([`5931bba`](https://github.com/abc013/WarriorsSnuggery/commit/5931bba031fbcb7dfbfc0de3c33bf2456dc1a855))
+- Removed all music from the core game, it will be reintroduced as separate mod package ([`9ee6ec6`](https://github.com/abc013/WarriorsSnuggery/commit/9ee6ec690d73f34a2b1c1a0ad766aeacf7c5c5cb))
 ## Minor changes
+- Added armor probability for spell warheads ([`8f7e579`](https://github.com/abc013/WarriorsSnuggery/commit/8f7e5794d0c074ca64ed6c692fd693d97c2861f9))
+- Added new primitive types to reduce confusion in the code ([`92d110d`](https://github.com/abc013/WarriorsSnuggery/commit/92d110dc23b89667f8c779de7eea4b9efeddf3db), [`e4130e9`](https://github.com/abc013/WarriorsSnuggery/commit/e4130e9869b2118563a06cf641bc6ee7325ef446))
+- Allow particles to have initial velocity ([`4c867ae`](https://github.com/abc013/WarriorsSnuggery/commit/4c867ae6d59848857e7a6e005852257a4a157c94))
+- Automatically refit screens when resizing game ([`061dc74`](https://github.com/abc013/WarriorsSnuggery/commit/061dc74970215c3ed0f4d8efd11043dba431afcd))
+- Cleaned up UI code ([`9480eea`](https://github.com/abc013/WarriorsSnuggery/commit/9480eea4feafeb27825a337eed313e09c5cc19d2), [`3360bca`](https://github.com/abc013/WarriorsSnuggery/commit/3360bca3b68702b36d01fa7b332fcf1df14522d6), [`eb1b51d`](https://github.com/abc013/WarriorsSnuggery/commit/eb1b51df14040ae0b960f5322a9bf0a70d8efd63))
+- Fixed broken particle colors when rendering with shadows ([`27130ee`](https://github.com/abc013/WarriorsSnuggery/commit/27130eeb3c14647cb113340369213f7c6f6b35ac))
+- Fixed crash while typing colors into textboxes ([`1c08b65`](https://github.com/abc013/WarriorsSnuggery/commit/1c08b65a7a5e8230cff0f57c2ed038638b30f29a))
+- Fixed screenshots being saved incorrectly ([`50bba1f`](https://github.com/abc013/WarriorsSnuggery/commit/50bba1f1c334d03dd04b5db064f9b926de65991b))
+- Fixed crash while trying to calculate wall penetration damage ([`09db0e0`](https://github.com/abc013/WarriorsSnuggery/commit/09db0e0503e526b0aeba79e5a0147678363dcb37))
+- Improved hideable graphics quality ([`f78fff1`](https://github.com/abc013/WarriorsSnuggery/commit/f78fff10eba99c3418fe00a07e2bd88fc3475cdb))
+- Improved visuals of the game ([`91457f2`](https://github.com/abc013/WarriorsSnuggery/commit/91457f2d80eda7de7254699830a5c650a3faf78b), [`846e195`](https://github.com/abc013/WarriorsSnuggery/commit/846e195aad8418eb09cb0a316c7c46c25a63ffd4), [`3c48a2b`](https://github.com/abc013/WarriorsSnuggery/commit/3c48a2b06431607eaf8cec8c6246bbe6b71a3b6d))
+- Incorporate `Height` into `Position` attribute ([`a445bef`](https://github.com/abc013/WarriorsSnuggery/commit/a445beffcc8160110983323d23a05eb5d7e918e9), [`86036c5`](https://github.com/abc013/WarriorsSnuggery/commit/86036c505db9578542d4d4d6b8fb32d255bfa428), [`39a3f13`](https://github.com/abc013/WarriorsSnuggery/commit/39a3f1362999145010a73c0cf2538e1dc15ae03e), [`9c56c33`](https://github.com/abc013/WarriorsSnuggery/commit/9c56c3387561b4f28da2d66d93a6fb1430e5cedd))
+- Some exceptions are now a lot clearer ([`bc3baa3`](https://github.com/abc013/WarriorsSnuggery/commit/bc3baa3b0c214179dcb6fbcaf9687efaa692c360))
 # Release 2.7
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.7)
 ## Major changes
