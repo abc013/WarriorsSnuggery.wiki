@@ -6,10 +6,12 @@
 - Removed all music from the core game, it will be reintroduced as separate mod package ([`9ee6ec6`](https://github.com/abc013/WarriorsSnuggery/commit/9ee6ec690d73f34a2b1c1a0ad766aeacf7c5c5cb))
 ## Minor changes
 - Added armor probability for spell warheads ([`8f7e579`](https://github.com/abc013/WarriorsSnuggery/commit/8f7e5794d0c074ca64ed6c692fd693d97c2861f9))
+- Added list of mods to every save game ([`35ab113`](https://github.com/abc013/WarriorsSnuggery/commit/35ab113486d2fa0909e7a4f5b02c6b1f14838b38))
 - Added new primitive types to reduce confusion in the code ([`92d110d`](https://github.com/abc013/WarriorsSnuggery/commit/92d110dc23b89667f8c779de7eea4b9efeddf3db), [`e4130e9`](https://github.com/abc013/WarriorsSnuggery/commit/e4130e9869b2118563a06cf641bc6ee7325ef446))
 - Allow particles to have initial velocity ([`4c867ae`](https://github.com/abc013/WarriorsSnuggery/commit/4c867ae6d59848857e7a6e005852257a4a157c94))
 - Automatically refit screens when resizing game ([`061dc74`](https://github.com/abc013/WarriorsSnuggery/commit/061dc74970215c3ed0f4d8efd11043dba431afcd))
 - Cleaned up UI code ([`9480eea`](https://github.com/abc013/WarriorsSnuggery/commit/9480eea4feafeb27825a337eed313e09c5cc19d2), [`3360bca`](https://github.com/abc013/WarriorsSnuggery/commit/3360bca3b68702b36d01fa7b332fcf1df14522d6), [`eb1b51d`](https://github.com/abc013/WarriorsSnuggery/commit/eb1b51df14040ae0b960f5322a9bf0a70d8efd63))
+- Fixed an issue with physics where dead, moving actors would still physically exist ([`cf6ce4d`](https://github.com/abc013/WarriorsSnuggery/commit/cf6ce4d79c61ebb70d04174410593693c756a455))
 - Fixed broken particle colors when rendering with shadows ([`27130ee`](https://github.com/abc013/WarriorsSnuggery/commit/27130eeb3c14647cb113340369213f7c6f6b35ac))
 - Fixed crash while typing colors into textboxes ([`1c08b65`](https://github.com/abc013/WarriorsSnuggery/commit/1c08b65a7a5e8230cff0f57c2ed038638b30f29a))
 - Fixed screenshots being saved incorrectly ([`50bba1f`](https://github.com/abc013/WarriorsSnuggery/commit/50bba1f1c334d03dd04b5db064f9b926de65991b))
@@ -17,6 +19,7 @@
 - Improved hideable graphics quality ([`f78fff1`](https://github.com/abc013/WarriorsSnuggery/commit/f78fff10eba99c3418fe00a07e2bd88fc3475cdb))
 - Improved visuals of the game ([`91457f2`](https://github.com/abc013/WarriorsSnuggery/commit/91457f2d80eda7de7254699830a5c650a3faf78b), [`846e195`](https://github.com/abc013/WarriorsSnuggery/commit/846e195aad8418eb09cb0a316c7c46c25a63ffd4), [`3c48a2b`](https://github.com/abc013/WarriorsSnuggery/commit/3c48a2b06431607eaf8cec8c6246bbe6b71a3b6d))
 - Incorporate `Height` into `Position` attribute ([`a445bef`](https://github.com/abc013/WarriorsSnuggery/commit/a445beffcc8160110983323d23a05eb5d7e918e9), [`86036c5`](https://github.com/abc013/WarriorsSnuggery/commit/86036c505db9578542d4d4d6b8fb32d255bfa428), [`39a3f13`](https://github.com/abc013/WarriorsSnuggery/commit/39a3f1362999145010a73c0cf2538e1dc15ae03e), [`9c56c33`](https://github.com/abc013/WarriorsSnuggery/commit/9c56c3387561b4f28da2d66d93a6fb1430e5cedd))
+- Minor performance improvements across the board ([`ab1c567`](https://github.com/abc013/WarriorsSnuggery/commit/ab1c56703cb5ba1759b11f4ef5695644125fea52), [`31ff12c`](https://github.com/abc013/WarriorsSnuggery/commit/31ff12c923199a8daf7054496f4da475d460e84c), [`4b3c944`](https://github.com/abc013/WarriorsSnuggery/commit/4b3c944b9d0d92dfac4195c845e37597b978d0ac), [`368c8c0`](https://github.com/abc013/WarriorsSnuggery/commit/368c8c0f965182e58e8bc977575f296364baacd6))
 - Some exceptions are now a lot clearer ([`bc3baa3`](https://github.com/abc013/WarriorsSnuggery/commit/bc3baa3b0c214179dcb6fbcaf9687efaa692c360))
 # Release 2.7
 ### [Download](https://github.com/abc013/WarriorsSnuggery/releases/tag/2.7)
