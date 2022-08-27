@@ -832,9 +832,16 @@ Attach this to an actor to make it playable by the player.<br><br>
 </tr>
 
 <tr>
+<td>ShortDescription</td>
+<td>String[]</td>
+<td>Description of the actor as shown in the tooltip ingame.</td>
+<td>Not given</td>
+</tr>
+
+<tr>
 <td>Description</td>
-<td>String</td>
-<td>Description of the actor.</td>
+<td>String[]</td>
+<td>Description of the actor in the actor shop.</td>
 <td>Not given</td>
 </tr>
 
@@ -1064,7 +1071,7 @@ Without the health rule, this rule is useless.<br><br>
 <td>Type</td>
 <td>SpawnPartTypes</td>
 <td>Available options: ACTOR, PARTICLE, WEAPON, NONE<br></td>
-<td>ACTOR</td>
+<td>NONE</td>
 </tr>
 
 <tr>
@@ -1078,7 +1085,7 @@ Without the health rule, this rule is useless.<br><br>
 <td>Occasion</td>
 <td>Occasion</td>
 <td>Available options: DAMAGE, DEATH, TICK<br></td>
-<td>DAMAGE</td>
+<td>TICK</td>
 </tr>
 
 <tr>
@@ -1106,6 +1113,13 @@ Without the health rule, this rule is useless.<br><br>
 <td>Sound</td>
 <td>SoundType</td>
 <td>Sound to play when spawning.</td>
+<td>Not given</td>
+</tr>
+
+<tr>
+<td>Particles</td>
+<td>ParticleSpawner</td>
+<td>Particles to emit when spawning.</td>
 <td>Not given</td>
 </tr>
 
@@ -3005,13 +3019,6 @@ Generator used for generating grid-based towns or structures.<br><br>
 </tr>
 
 <tr>
-<td>Rectangular</td>
-<td>Boolean</td>
-<td>Decides wether the grid is aligned rectangular or has random roads.</td>
-<td>True</td>
-</tr>
-
-<tr>
 <td>MinimumDimensions</td>
 <td>Integer</td>
 <td>Minimum dimensions of the grid in tiles.</td>
@@ -3706,6 +3713,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 08/26/2022 00:53:29.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 08/27/2022 00:32:43.</p>
 </body>
 </html>
