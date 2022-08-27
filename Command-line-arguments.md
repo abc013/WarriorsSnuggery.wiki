@@ -13,6 +13,7 @@ The command line arguments are mainly for testing purposes.
 | `-disable-scripts` | disables all map scripts. |
 | `-reload-scripts` | force reloads map script every time the map is switched. This is useful for scripting. |
 | `-only-load` | exits the game immediately after loading. |
+| `-use-monitor <number>` | moves the game window to the specified monitor. |
 
 ## Running with command line arguments
 
