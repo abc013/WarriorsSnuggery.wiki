@@ -27,6 +27,7 @@
 <li><a href="#Regeneration">Regeneration</a></li>
 <li><a href="#RevealsShroud">RevealsShroud</a></li>
 <li><a href="#Spawn">Spawn</a></li>
+<li><a href="#SpawnParticles">SpawnParticles</a></li>
 <li><a href="#Sprite">Sprite</a></li>
 <li><a href="#Targetable">Targetable</a></li>
 <li><a href="#Weapon">Weapon</a></li>
@@ -161,7 +162,7 @@ This will add a sprite to an actor which will be rendered upon call.<br><br>
 <td>Condition</td>
 <td>Condition</td>
 <td>Activate only by the following Condition.</td>
-<td>True</td>
+<td>Not given</td>
 </tr>
 
 <tr>
@@ -1070,7 +1071,7 @@ Without the health rule, this rule is useless.<br><br>
 <tr>
 <td>Type</td>
 <td>SpawnPartTypes</td>
-<td>Available options: ACTOR, PARTICLE, WEAPON, NONE<br></td>
+<td>Available options: ACTOR, WEAPON, NONE<br></td>
 <td>NONE</td>
 </tr>
 
@@ -1117,6 +1118,31 @@ Without the health rule, this rule is useless.<br><br>
 </tr>
 
 <tr>
+<td>AtCenter</td>
+<td>Boolean</td>
+<td>Spawn object at center of actor, not random.</td>
+<td>False</td>
+</tr>
+</table>
+
+
+<h3 id="SpawnParticles"> SpawnParticles </h3>
+<hr>
+
+Spawns objects when the object takes damage.<br><br>
+Without the health rule, this rule is useless.<br><br>
+
+
+<table>
+
+<tr>
+<th style="background-color:#DDDDDD;" >Name</td>
+<th style="background-color:#DDDDDD;" >Type</td>
+<th style="background-color:#DDDDDD;" >Description</td>
+<th style="background-color:#DDDDDD;" >Default Value</td>
+</tr>
+
+<tr>
 <td>Particles</td>
 <td>ParticleSpawner</td>
 <td>Particles to emit when spawning.</td>
@@ -1124,10 +1150,31 @@ Without the health rule, this rule is useless.<br><br>
 </tr>
 
 <tr>
-<td>AtCenter</td>
-<td>Boolean</td>
-<td>Spawn object at center of actor, not random.</td>
-<td>False</td>
+<td>Condition</td>
+<td>Condition</td>
+<td>Condition to spawn.</td>
+<td>Not given</td>
+</tr>
+
+<tr>
+<td>Occasion</td>
+<td>Occasion</td>
+<td>Available options: DAMAGE, DEATH, TICK<br></td>
+<td>TICK</td>
+</tr>
+
+<tr>
+<td>DamageThreshold</td>
+<td>Integer</td>
+<td>Threshold for damage concerning the DAMAGE occasion.</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Tick</td>
+<td>Integer</td>
+<td>Time distance between spawn of the particles in ticks.<br>Used for the TICK occasion.</td>
+<td>0</td>
 </tr>
 </table>
 
@@ -3713,6 +3760,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 08/27/2022 10:50:54.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 09/04/2022 23:04:00.</p>
 </body>
 </html>
