@@ -2924,6 +2924,13 @@ Apart from static attributes, there are also NoiseMaps and Generators. Those are
 </tr>
 
 <tr>
+<td>WorldBorder</td>
+<td>Integer</td>
+<td>Amount of terrain cells to use for a world border.<br>This border can't be accessed and fades out into black visually.</td>
+<td>0</td>
+</tr>
+
+<tr>
 <td>Generators</td>
 <td>IMapGeneratorInfo[]</td>
 <td>Generators that determine how the map should look like<br>The generators are used in the order in which they are written, which means from top to bottom.</td>
@@ -3158,6 +3165,13 @@ Generator used to generate pieces that must be on the map.<br><br>
 <td>Allows this piece to be a waypoint as well. This means that any PathGenerator will take the piece under consideration for pathing.</td>
 <td>False</td>
 </tr>
+
+<tr>
+<td>DenyPatrols</td>
+<td>Boolean</td>
+<td>Denies spawning patrols where the piece is situated.</td>
+<td>True</td>
+</tr>
 </table>
 
 
@@ -3297,6 +3311,13 @@ It is not guaranteed that the MinimumCount can be fullfilled.<br><br>
 <td>Integer</td>
 <td>Maximum count of pieces on the map per 32x32 field.</td>
 <td>4</td>
+</tr>
+
+<tr>
+<td>DenyPatrols</td>
+<td>Boolean</td>
+<td>Denies spawning patrols where the piece is situated.</td>
+<td>False</td>
 </tr>
 </table>
 
@@ -3760,6 +3781,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 09/04/2022 23:04:00.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 09/10/2022 22:21:22.</p>
 </body>
 </html>
