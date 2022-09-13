@@ -2689,6 +2689,20 @@ Spawns all particles at one point.<br><br>
 <td>If true, weapons will leave behind smudge on impact.</td>
 <td>True</td>
 </tr>
+
+<tr>
+<td>Particles</td>
+<td>ParticleSpawner</td>
+<td>Particles to spawn on this terrain.</td>
+<td>Not given</td>
+</tr>
+
+<tr>
+<td>ParticleProbability</td>
+<td>Float</td>
+<td>Probability to spawn particles each tick.</td>
+<td>1</td>
+</tr>
 </table>
 
 
@@ -2914,6 +2928,20 @@ Apart from static attributes, there are also NoiseMaps and Generators. Those are
 <td>Color</td>
 <td>Ambient color of the map.<br>Note: lowering this factor to below a quarter of strength will get weird results with lights.</td>
 <td>1, 1, 1, 1</td>
+</tr>
+
+<tr>
+<td>AmbientVariance</td>
+<td>Float</td>
+<td>Varying ambient color of the map that will be randomized and added upon the normal Ambient.<br>Note: lowering this factor to below a quarter of strength will get weird results with lights.</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>AmbientColorVariance</td>
+<td>Color</td>
+<td>Varying ambient color of the map that will be randomized per-channel and added upon the normal Ambient.<br>Note: lowering this factor to below a quarter of strength will get weird results with lights.</td>
+<td>0, 0, 0, 1</td>
 </tr>
 
 <tr>
@@ -3781,6 +3809,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 09/10/2022 22:21:22.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 09/13/2022 13:09:16.</p>
 </body>
 </html>
