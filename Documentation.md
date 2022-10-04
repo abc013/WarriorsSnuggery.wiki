@@ -8,7 +8,6 @@
 <ul>
 <li><a href="#Parts">Parts</a></li>
 <ul>
-<li><a href="#AnimatedSprite">AnimatedSprite</a></li>
 <li><a href="#Armor">Armor</a></li>
 <li><a href="#Bot">Bot</a></li>
 <li><a href="#Collectable">Collectable</a></li>
@@ -100,6 +99,7 @@
 </ul>
 <li><a href="#8. Trophies">8. Trophies</a></li>
 <li><a href="#9. Sounds">9. Sounds</a></li>
+<li><a href="#10. Textures">10. Textures</a></li>
 </ul>
 
 <h1 id="1. Actors"> 1. Actors </h1>
@@ -107,100 +107,6 @@
 
 <h2 id="Parts"> Parts </h2>
 <hr>
-
-<h3 id="AnimatedSprite"> AnimatedSprite </h3>
-<hr>
-
-This will add a sprite to an actor which will be rendered upon call.<br><br>
-
-
-<table>
-
-<tr>
-<th style="background-color:#DDDDDD;" >Name</td>
-<th style="background-color:#DDDDDD;" >Type</td>
-<th style="background-color:#DDDDDD;" >Description</td>
-<th style="background-color:#DDDDDD;" >Default Value</td>
-</tr>
-
-<tr>
-<td>Name</td>
-<td>PackageFile</td>
-<td>Name of the texture file.<br><i style='color: #d22'>This field must be declared.</i></td>
-<td>Not given</td>
-</tr>
-
-<tr>
-<td>Dimensions</td>
-<td>MPos</td>
-<td>Size of a single frame.<br><i style='color: #d22'>This field must be declared.</i></td>
-<td>0, 0</td>
-</tr>
-
-<tr>
-<td>Facings</td>
-<td>Integer</td>
-<td>Count of facings that the animation has.</td>
-<td>1</td>
-</tr>
-
-<tr>
-<td>Tick</td>
-<td>Integer</td>
-<td>Frame rate (Speed of animation).</td>
-<td>20</td>
-</tr>
-
-<tr>
-<td>StartRandom</td>
-<td>Boolean</td>
-<td>If true, a random start frame of the animation will be picked.</td>
-<td>False</td>
-</tr>
-
-<tr>
-<td>Condition</td>
-<td>Condition</td>
-<td>Activate only by the following Condition.</td>
-<td>Not given</td>
-</tr>
-
-<tr>
-<td>Offset</td>
-<td>CPos</td>
-<td>Offset of the sprite.</td>
-<td>0, 0, 0</td>
-</tr>
-
-<tr>
-<td>UseAsPreview</td>
-<td>Boolean</td>
-<td>Use Sprite as preview in e.g. the editor.</td>
-<td>False</td>
-</tr>
-
-<tr>
-<td>Color</td>
-<td>Color</td>
-<td>Color to multiply the sprite with.</td>
-<td>1, 1, 1, 1</td>
-</tr>
-
-<tr>
-<td>ColorVariation</td>
-<td>Color</td>
-<td>Random Color to add to the sprite.<br>Alpha will not be applied.</td>
-<td>0, 0, 0, 1</td>
-</tr>
-
-<tr>
-<td>IgnoreAmbience</td>
-<td>Boolean</td>
-<td>Determines whether to ignore ambient light.<br>This can be used for 'glow in the dark' effects.</td>
-<td>False</td>
-</tr>
-</table>
-
 
 <h3 id="Armor"> Armor </h3>
 <hr>
@@ -812,6 +718,13 @@ Attach this to an actor to make it playable by the player.<br><br>
 </tr>
 
 <tr>
+<td>TrophyRequirements</td>
+<td>String[]</td>
+<td>Trophies that are required to unlock this actor.</td>
+<td>Not given</td>
+</tr>
+
+<tr>
 <td>UnlockCost</td>
 <td>Integer</td>
 <td>Cost to unlock this actor.</td>
@@ -1195,17 +1108,17 @@ This will add a sprite to an actor which will be rendered upon call.<br><br>
 </tr>
 
 <tr>
-<td>Name</td>
-<td>PackageFile</td>
-<td>Name of the texture file.<br><i style='color: #d22'>This field must be declared.</i></td>
+<td>Texture</td>
+<td>TextureInfo</td>
+<td>The texture details.<br><i style='color: #d22'>This field must be declared.</i></td>
 <td>Not given</td>
 </tr>
 
 <tr>
-<td>Dimensions</td>
-<td>MPos</td>
-<td>Size of a single frame.<br><i style='color: #d22'>This field must be declared.</i></td>
-<td>0, 0</td>
+<td>StartRandom</td>
+<td>Boolean</td>
+<td>If true, a random start frame of the animation will be picked.</td>
+<td>False</td>
 </tr>
 
 <tr>
@@ -1227,13 +1140,6 @@ This will add a sprite to an actor which will be rendered upon call.<br><br>
 <td>CPos</td>
 <td>Offset of the sprite.</td>
 <td>0, 0, 0</td>
-</tr>
-
-<tr>
-<td>Random</td>
-<td>Boolean</td>
-<td>use a random image in the sprite sequence.</td>
-<td>False</td>
 </tr>
 
 <tr>
@@ -3567,6 +3473,13 @@ Generator used for generating random flocks of terrain or actors on the map.<br>
 </tr>
 
 <tr>
+<td>TrophyRequirements</td>
+<td>String[]</td>
+<td>Trophies that are required to unlock this spell.</td>
+<td>Not given</td>
+</tr>
+
+<tr>
 <td>Cost</td>
 <td>Integer</td>
 <td>Determines the amount of money which has to be spent in order to buy this spell.</td>
@@ -3801,14 +3714,71 @@ Needed to play sound on specific events.<br><br>
 <tr>
 <td>Name</td>
 <td>PackageFile</td>
-<td>Name of the audio file.</td>
+<td>Name of the audio file.<br><i style='color: #d22'>This field must be declared.</i></td>
 <td>Not given</td>
 </tr>
 </table>
 
 
 
+<h1 id="10. Textures"> 10. Textures </h1>
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 09/19/2022 16:07:22.</p>
+
+<table>
+
+<tr>
+<th style="background-color:#DDDDDD;" >Name</td>
+<th style="background-color:#DDDDDD;" >Type</td>
+<th style="background-color:#DDDDDD;" >Description</td>
+<th style="background-color:#DDDDDD;" >Default Value</td>
+</tr>
+
+<tr>
+<td>Name</td>
+<td>PackageFile</td>
+<td>Name of the sprite file.<br><i style='color: #d22'>This field must be declared.</i></td>
+<td>Not given</td>
+</tr>
+
+<tr>
+<td>Dimensions</td>
+<td>MPos</td>
+<td>Dimensions of the sprite.<br><i style='color: #d22'>This field must be declared.</i></td>
+<td>0, 0</td>
+</tr>
+
+<tr>
+<td>Randomized</td>
+<td>Boolean</td>
+<td>Use if you want to select a random texture out of the range.</td>
+<td>False</td>
+</tr>
+
+<tr>
+<td>Tick</td>
+<td>Integer</td>
+<td>Sets the time it takes to change texture sprites.</td>
+<td>20</td>
+</tr>
+
+<tr>
+<td>AnimationIndeces</td>
+<td>Integer[]</td>
+<td>Use if you want to customize the animation sequence.<br>If no customization is done, indeces will be 0,1,2,...,n.</td>
+<td>Not given</td>
+</tr>
+
+<tr>
+<td>ReverseAnimation</td>
+<td>Boolean</td>
+<td>Reverses the animation sequence.</td>
+<td>False</td>
+</tr>
+</table>
+
+
+
+<hr>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 10/04/2022 11:58:38.</p>
 </body>
 </html>
