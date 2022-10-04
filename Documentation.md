@@ -3779,6 +3779,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 10/04/2022 11:58:38.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 10/04/2022 22:13:08.</p>
 </body>
 </html>
