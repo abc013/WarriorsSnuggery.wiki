@@ -1143,6 +1143,13 @@ This will add a sprite to an actor which will be rendered upon call.<br><br>
 </tr>
 
 <tr>
+<td>ZOffset</td>
+<td>Integer</td>
+<td>Offset of the sprite regarding depth.</td>
+<td>0</td>
+</tr>
+
+<tr>
 <td>UseAsPreview</td>
 <td>Boolean</td>
 <td>Use Sprite as preview in e.g. the editor.</td>
@@ -3779,6 +3786,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 03/16/2023 23:37:48.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 03/20/2023 19:34:16.</p>
 </body>
 </html>
