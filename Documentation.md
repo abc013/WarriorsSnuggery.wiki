@@ -21,6 +21,7 @@
 <li><a href="#ParticleForce">ParticleForce</a></li>
 <li><a href="#Physics">Physics</a></li>
 <li><a href="#Playable">Playable</a></li>
+<li><a href="#Player">Player</a></li>
 <li><a href="#PlayerSwitch">PlayerSwitch</a></li>
 <li><a href="#Portal">Portal</a></li>
 <li><a href="#Regeneration">Regeneration</a></li>
@@ -746,6 +747,13 @@ Attach this to an actor to make it playable by the player.<br><br>
 </tr>
 
 <tr>
+<td>InternalName</td>
+<td>String</td>
+<td>Internal name of the actor.</td>
+<td>Not given</td>
+</tr>
+
+<tr>
 <td>ShortDescription</td>
 <td>String[]</td>
 <td>Description of the actor as shown in the tooltip ingame.</td>
@@ -766,6 +774,13 @@ Attach this to an actor to make it playable by the player.<br><br>
 <td></td>
 </tr>
 </table>
+
+
+<h3 id="Player"> Player </h3>
+<hr>
+
+Only used for internal purposes. Do not use.<br><br>
+
 
 
 <h3 id="PlayerSwitch"> PlayerSwitch </h3>
@@ -3786,6 +3801,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 03/30/2023 16:14:34.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 04/01/2023 11:42:41.</p>
 </body>
 </html>
