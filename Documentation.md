@@ -9,7 +9,11 @@
 <li><a href="#Parts">Parts</a></li>
 <ul>
 <li><a href="#Armor">Armor</a></li>
-<li><a href="#Bot">Bot</a></li>
+<li><a href="#HitAndRunBotBehavior">HitAndRunBotBehavior</a></li>
+<li><a href="#MoralBotBehavior">MoralBotBehavior</a></li>
+<li><a href="#MothBotBehavior">MothBotBehavior</a></li>
+<li><a href="#PanicBotBehavior">PanicBotBehavior</a></li>
+<li><a href="#SoullessBotBehavior">SoullessBotBehavior</a></li>
 <li><a href="#Collectable">Collectable</a></li>
 <li><a href="#Health">Health</a></li>
 <li><a href="#Hover">Hover</a></li>
@@ -34,14 +38,6 @@
 <li><a href="#World">World</a></li>
 </ul>
 <li><a href="#SimplePhysics">SimplePhysics</a></li>
-<li><a href="#BotBehaviors">BotBehaviors</a></li>
-<ul>
-<li><a href="#HitAndRun">HitAndRun</a></li>
-<li><a href="#Moral">Moral</a></li>
-<li><a href="#Moth">Moth</a></li>
-<li><a href="#Panic">Panic</a></li>
-<li><a href="#Soulless">Soulless</a></li>
-</ul>
 </ul>
 <li><a href="#2. Particles">2. Particles</a></li>
 <ul>
@@ -133,28 +129,39 @@ This part enables actors to have armor.<br><br>
 </table>
 
 
-<h3 id="Bot"> Bot </h3>
+<h3 id="HitAndRunBotBehavior"> HitAndRunBotBehavior </h3>
 <hr>
 
-Attach this to the actor type to activate bot functions.<br><br>
+Bot-Behavior type that aims to reproduce a "hit and run" technique.<br><br>
 
 
-<table>
 
-<tr>
-<th style="background-color:#DDDDDD;" >Name</td>
-<th style="background-color:#DDDDDD;" >Type</td>
-<th style="background-color:#DDDDDD;" >Description</td>
-<th style="background-color:#DDDDDD;" >Default Value</td>
-</tr>
+<h3 id="MoralBotBehavior"> MoralBotBehavior </h3>
+<hr>
 
-<tr>
-<td>Behavior</td>
-<td>BotBehaviorType</td>
-<td>Behavior of the bot.<br><i style='color: #d22'>This field must be declared.</i></td>
-<td>Not given</td>
-</tr>
-</table>
+Bot-Behavior type uses a moral system to determine its strategy.<br><br>
+
+
+
+<h3 id="MothBotBehavior"> MothBotBehavior </h3>
+<hr>
+
+Bot-Behavior type that aims to reproduce moth behavior.<br><br>
+
+
+
+<h3 id="PanicBotBehavior"> PanicBotBehavior </h3>
+<hr>
+
+Bot-Behavior type that aims to reproduce moth behavior.<br><br>
+
+
+
+<h3 id="SoullessBotBehavior"> SoullessBotBehavior </h3>
+<hr>
+
+Bot-Behavior type that shows no self-initialized behavior at all. Used for testing purposes, serves no benefit otherwise.<br><br>
+
 
 
 <h3 id="Collectable"> Collectable </h3>
@@ -1377,45 +1384,6 @@ Basic information about the object.<br><br>
 <td>0, 0, 0</td>
 </tr>
 </table>
-
-
-<h2 id="BotBehaviors"> BotBehaviors </h2>
-<hr>
-
-<h3 id="HitAndRun"> HitAndRun </h3>
-<hr>
-
-Type that aims to reproduce a "hit and run" technique.<br><br>
-
-
-
-<h3 id="Moral"> Moral </h3>
-<hr>
-
-Type uses a moral system to determine its strategy.<br><br>
-
-
-
-<h3 id="Moth"> Moth </h3>
-<hr>
-
-Type that aims to reproduce moth behavior.<br><br>
-
-
-
-<h3 id="Panic"> Panic </h3>
-<hr>
-
-Type that aims to reproduce moth behavior.<br><br>
-
-
-
-<h3 id="Soulless"> Soulless </h3>
-<hr>
-
-Type that shows no self-initialized behavior at all.<br><br>
-
-
 
 
 
@@ -3801,6 +3769,6 @@ Needed to play sound on specific events.<br><br>
 
 
 <hr>
-<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 04/07/2023 23:12:09.</p>
+<p>Warrior's Snuggery - Rule Documentation. Generated for (Release) 2.7 at 04/09/2023 18:25:05.</p>
 </body>
 </html>
